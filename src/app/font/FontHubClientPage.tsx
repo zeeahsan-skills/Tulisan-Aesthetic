@@ -227,13 +227,13 @@ export default function FontHubClientPage() {
   ];
 
   return (
-    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-950 text-white font-sans">
+    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-50/50 dark:bg-slate-950/50 font-sans">
       <Toast message={toastMessage} />
       <Navbar />
 
       <main className="flex-1">
         {/* Hero & Live Generator */}
-        <section className="relative pt-6 pb-12 bg-gradient-to-b from-slate-900 via-slate-900/80 to-slate-950 border-b border-slate-800/80">
+        <section className="relative pt-6 pb-12 bg-gradient-to-b from-slate-900 via-slate-900/80 to-slate-950 border-b border-slate-200/80 dark:border-slate-800/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <FontGenerator
               title="Ubah Font Aesthetic — Direktori 18+ Gaya Huruf"
@@ -248,14 +248,14 @@ export default function FontHubClientPage() {
         {/* Directory Explorer Section */}
         <section className="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-10">
-            <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-400 inline-flex items-center gap-1.5">
+            <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 inline-flex items-center gap-1.5">
               <Layers className="w-3.5 h-3.5" />
               Katalog Lengkap Gaya Huruf
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins heading-gradient-soft-bright">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Pilih Koleksi Font Sesuai Karaktermu
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-300">
+            <p className="mt-3 text-sm sm:text-base text-slate-700 dark:text-slate-300">
               Setiap kategori font di bawah ini memiliki generator khusus dengan opsi kustomisasi lengkap. Temukan gaya tulisan yang paling pas untuk kebutuhan profil Anda.
             </p>
           </div>
@@ -264,13 +264,13 @@ export default function FontHubClientPage() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mb-10">
             {/* Search Input */}
             <div className="relative w-full sm:w-80">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <Search className="w-4 h-4 text-slate-600 dark:text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="text"
                 placeholder="Cari gaya font (tebal, gothic, tiny)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition"
               />
             </div>
 
@@ -283,7 +283,7 @@ export default function FontHubClientPage() {
                   className={`px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                     selectedCategory === cat
                       ? 'bg-purple-600 text-white shadow-md shadow-purple-600/30'
-                      : 'bg-slate-900 text-slate-400 hover:text-white border border-slate-800'
+                      : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border border-slate-200 dark:border-slate-800'
                   }`}
                 >
                   {cat}
@@ -297,17 +297,17 @@ export default function FontHubClientPage() {
             {filteredStyles.map((item) => (
               <div
                 key={item.slug}
-                className="group p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-purple-500/50 hover:shadow-xl hover:shadow-purple-500/5 transition-all flex flex-col justify-between"
+                className="group p-6 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 hover:shadow-xl hover:shadow-purple-500/5 transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20">
                       {item.category}
                     </span>
                     <button
                       onClick={() => handleCopySample(item.sample, item.slug)}
                       title="Salin contoh teks"
-                      className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition"
+                      className="p-1.5 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-slate-700 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition"
                     >
                       {copiedSlug === item.slug ? (
                         <Check className="w-4 h-4 text-emerald-400" />
@@ -317,27 +317,27 @@ export default function FontHubClientPage() {
                     </button>
                   </div>
 
-                  <h3 className="text-lg font-bold text-white font-poppins group-hover:text-purple-300 transition-colors">
+                  <h3 className="text-lg font-bold text-slate-900 dark:text-white font-poppins group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors">
                     {item.title}
                   </h3>
 
                   {/* Sample box */}
-                  <div className="my-3.5 p-3 rounded-xl bg-slate-950 border border-slate-800/80 font-mono text-sm text-purple-300 truncate">
+                  <div className="my-3.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800/80 font-mono text-sm text-purple-600 dark:text-purple-300 truncate">
                     {item.sample}
                   </div>
 
-                  <p className="text-xs text-slate-400 leading-relaxed">
+                  <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                  <span className="text-xs text-slate-400 group-hover:text-slate-300">
+                <div className="mt-5 pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between">
+                  <span className="text-xs text-slate-600 dark:text-slate-400 group-hover:text-slate-300">
                     Buka Generator
                   </span>
                   <Link
                     href={`/font/${item.slug}`}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-400 group-hover:text-purple-300 group-hover:translate-x-0.5 transition-all"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-purple-400 group-hover:text-purple-500 dark:group-hover:text-purple-300 group-hover:translate-x-0.5 transition-all"
                   >
                     <span>Eksplorasi</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -348,7 +348,7 @@ export default function FontHubClientPage() {
           </div>
 
           {filteredStyles.length === 0 && (
-            <div className="text-center py-16 text-slate-400">
+            <div className="text-center py-16 text-slate-600 dark:text-slate-400">
               <p className="text-base font-semibold">Tidak ada gaya font yang cocok dengan pencarian Anda.</p>
               <button
                 onClick={() => {
@@ -364,44 +364,44 @@ export default function FontHubClientPage() {
         </section>
 
         {/* SEO Educational Guide Section */}
-        <section className="py-14 bg-slate-900/60 border-t border-b border-slate-800">
+        <section className="py-14 bg-slate-50 dark:bg-slate-900/60 border-t border-b border-slate-200 dark:border-slate-800">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-10">
             <div className="text-center max-w-3xl mx-auto">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white font-poppins heading-gradient-soft-bright">
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                 Panduan Memilih & Menggunakan Font Aesthetic
               </h2>
-              <p className="mt-2 text-sm text-slate-300">
+              <p className="mt-2 text-sm text-slate-700 dark:text-slate-300">
                 Pahami cara kerja teknologi Unicode dan tips memaksimalkan gaya teks pada profil online Anda.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
-              <div className="p-6 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
-                <div className="p-3 w-fit rounded-xl bg-purple-500/10 text-purple-400">
+              <div className="p-6 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div className="p-3 w-fit rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400">
                   <Zap className="w-5 h-5" />
                 </div>
-                <h3 className="text-base font-bold text-white">Standar Unicode Resmi</h3>
-                <p className="text-slate-400 leading-relaxed text-xs">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">Standar Unicode Resmi</h3>
+                <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-xs">
                   Semua tulisan yang dihasilkan berasal dari blok <em>Mathematical Alphanumeric Symbols</em> standar Unicode konsorsium internasional, bukan font TTF/OTF. Hasilnya bisa dicopy-paste layaknya teks biasa.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
-                <div className="p-3 w-fit rounded-xl bg-emerald-500/10 text-emerald-400">
+              <div className="p-6 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div className="p-3 w-fit rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <Smartphone className="w-5 h-5" />
                 </div>
-                <h3 className="text-base font-bold text-white">Kompatibel Semua Platform</h3>
-                <p className="text-slate-400 leading-relaxed text-xs">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">Kompatibel Semua Platform</h3>
+                <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-xs">
                   Dapat digunakan di bio & caption Instagram, TikTok, nama grup WhatsApp, deskripsi server Discord, postingan Facebook, hingga nickname game seperti Free Fire dan Mobile Legends.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
-                <div className="p-3 w-fit rounded-xl bg-pink-500/10 text-pink-400">
+              <div className="p-6 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
+                <div className="p-3 w-fit rounded-xl bg-pink-500/10 text-pink-600 dark:text-pink-400">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
-                <h3 className="text-base font-bold text-white">100% Aman & Tanpa Aplikasi</h3>
-                <p className="text-slate-400 leading-relaxed text-xs">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">100% Aman & Tanpa Aplikasi</h3>
+                <p className="text-slate-600 dark:text-slate-400 leading-relaxed text-xs">
                   Tidak memerlukan install aplikasi tambahan yang memakan memori ponsel. Akses langsung melalui browser web secara cepat, ringan, aman, dan tanpa iklan pop-up yang mengganggu.
                 </p>
               </div>
@@ -427,11 +427,11 @@ export default function FontHubClientPage() {
         {/* FAQs Accordion */}
         <section className="py-16 max-w-4xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-10">
-            <span className="px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-400 inline-flex items-center gap-1.5">
+            <span className="px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 inline-flex items-center gap-1.5">
               <HelpCircle className="w-3.5 h-3.5" />
               Pertanyaan Umum
             </span>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white font-poppins heading-gradient-soft-bright">
+            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               FAQ Seputar Direktori Font
             </h2>
           </div>
@@ -440,13 +440,13 @@ export default function FontHubClientPage() {
             {faqs.map((faq, index) => (
               <div
                 key={index}
-                className="rounded-2xl bg-slate-900 border border-slate-800 overflow-hidden transition"
+                className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden transition"
               >
                 <button
                   onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
                   className="w-full text-left p-5 flex items-center justify-between gap-4 focus:outline-none"
                 >
-                  <span className="text-sm sm:text-base font-bold text-white">
+                  <span className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
                     {faq.q}
                   </span>
                   <span className="text-purple-400 text-lg font-bold">
@@ -454,7 +454,7 @@ export default function FontHubClientPage() {
                   </span>
                 </button>
                 {openFaqIndex === index && (
-                  <div className="px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
+                  <div className="px-5 pb-5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed border-t border-slate-200/60 dark:border-slate-800/60 pt-3">
                     {faq.a}
                   </div>
                 )}

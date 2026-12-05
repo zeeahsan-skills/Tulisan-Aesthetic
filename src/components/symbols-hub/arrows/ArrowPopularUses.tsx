@@ -65,13 +65,13 @@ export const ArrowPopularUses: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-white dark:bg-slate-900 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Penggunaan Populer Simbol Panah
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Inspirasi penggunaan simbol panah Unicode untuk sosial media, antarmuka UI website, slide presentasi, dan dokumen.
           </p>
         </div>
@@ -84,23 +84,23 @@ export const ArrowPopularUses: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: idx * 0.04 }}
-              className="bg-slate-950/80 border border-slate-800 rounded-2xl p-5 shadow-lg flex flex-col justify-between hover:border-cyan-500/40 transition-all"
+              className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-lg flex flex-col justify-between hover:border-cyan-500/40 transition-all"
             >
               <div>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                     {item.icon}
                   </div>
-                  <h3 className="text-base font-bold text-slate-100">{item.title}</h3>
+                  <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">{item.title}</h3>
                 </div>
-                <p className="text-xs text-slate-400 leading-relaxed mb-4">
+                <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
                   {item.desc}
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-slate-800/60">
+              <div className="pt-3 border-t border-slate-200/60 dark:border-slate-800/60">
                 <span className="text-[10px] text-slate-500 font-semibold uppercase tracking-wider">Contoh:</span>
-                <div className="text-xs font-mono text-cyan-300 mt-1 truncate bg-slate-900 px-2 py-1 rounded border border-slate-800">
+                <div className="text-xs font-mono text-cyan-300 mt-1 truncate bg-white dark:bg-slate-900 px-2 py-1 rounded border border-slate-200 dark:border-slate-800">
                   {item.example}
                 </div>
               </div>

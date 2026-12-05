@@ -34,13 +34,13 @@ export const RobloxTips: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-white dark:bg-slate-900 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Tips Membuat Roblox Display Name Keren
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Panduan lengkap agar Roblox Display Name Anda terlihat unik, tidak kena sensor filter, dan mudah diingat oleh pemain lain.
           </p>
         </div>
@@ -53,16 +53,16 @@ export const RobloxTips: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: idx * 0.05 }}
-              className="bg-slate-950/80 border border-slate-800 rounded-2xl p-6 shadow-lg flex flex-col justify-between hover:border-emerald-500/40 transition-all"
+              className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-lg flex flex-col justify-between hover:border-emerald-500/40 transition-all"
             >
               <div>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                     {tip.icon}
                   </div>
-                  <h3 className="text-base font-bold text-slate-100">{tip.title}</h3>
+                  <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">{tip.title}</h3>
                 </div>
-                <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                   {tip.desc}
                 </p>
               </div>

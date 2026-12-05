@@ -23,7 +23,7 @@ export default function WhatsAppArticleClientPage() {
   };
 
   return (
-    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-950 text-white">
+    <div className="relative flex flex-col min-h-screen overflow-x-hidden">
       {/* Top Reading Progress Bar */}
       <ReadingProgressBar />
 

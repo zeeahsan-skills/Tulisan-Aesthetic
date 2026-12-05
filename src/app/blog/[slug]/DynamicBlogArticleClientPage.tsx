@@ -71,14 +71,14 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
   };
 
   return (
-    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-950 text-white font-sans">
+    <div className="relative flex flex-col min-h-screen overflow-x-hidden font-sans">
       <ReadingProgressBar />
       <Toast message={toastMessage} />
       <Navbar />
 
       <main className="flex-1">
         {/* Hero Header */}
-        <section className="pt-10 pb-12 bg-gradient-to-b from-slate-900 via-slate-900/90 to-slate-950 text-white relative border-b border-slate-800">
+        <section className="pt-10 pb-12 bg-gradient-to-b from-slate-900 via-slate-900/90 to-slate-950 text-white relative border-b border-slate-200 dark:border-slate-800">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-64 bg-purple-500/10 blur-[100px] pointer-events-none rounded-full" />
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
@@ -125,7 +125,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
             </p>
 
             {/* Metadata Strip */}
-            <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-800/80 text-xs text-slate-400">
+            <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-200/80 dark:border-slate-800/80 text-xs text-slate-400">
               <div className="flex items-center gap-4 flex-wrap">
                 <span className="flex items-center gap-1.5 font-semibold text-slate-200">
                   <User className="w-4 h-4 text-purple-400" />
@@ -160,12 +160,12 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               </div>
 
               {/* Introduction Card */}
-              <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-4 leading-relaxed">
-                <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
+              <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 space-y-4 leading-relaxed">
+                <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                   Pengantar & Latar Belakang
                 </h2>
                 {richData.introParagraphs.map((paragraph, idx) => (
-                  <p key={idx} className="text-slate-300 text-base leading-relaxed">
+                  <p key={idx} className="text-slate-700 dark:text-slate-300 text-base leading-relaxed">
                     {paragraph}
                   </p>
                 ))}
@@ -173,15 +173,15 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* Cheatsheet / Reference Table if available */}
               {richData.table && (
-                <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-4">
-                  <h2 className="text-xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
+                <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+                  <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-2 heading-gradient-soft">
                     <Sparkles className="w-5 h-5 text-purple-400" />
                     Tabel Referensi & Panduan Sintaks
                   </h2>
                   <div className="overflow-x-auto">
-                    <table className="w-full text-left text-sm text-slate-300 border-collapse">
+                    <table className="w-full text-left text-sm text-slate-700 dark:text-slate-300 border-collapse">
                       <thead>
-                        <tr className="border-b border-slate-800 bg-slate-950/70 text-purple-300 font-semibold">
+                        <tr className="border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/70 text-purple-300 font-semibold">
                           {richData.table.headers.map((header, hIdx) => (
                             <th key={hIdx} className="p-3.5">
                               {header}
@@ -209,13 +209,13 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               {richData.sections.map((section, sIdx) => (
                 <div
                   key={sIdx}
-                  className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-5 leading-relaxed"
+                  className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 space-y-5 leading-relaxed"
                 >
-                  <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
+                  <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                     {section.heading}
                   </h2>
                   {section.paragraphs.map((para, pIdx) => (
-                    <p key={pIdx} className="text-slate-300 text-base leading-relaxed">
+                    <p key={pIdx} className="text-slate-700 dark:text-slate-300 text-base leading-relaxed">
                       {para}
                     </p>
                   ))}
@@ -223,7 +223,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
                   {section.bullets && (
                     <ul className="space-y-2.5 pt-2">
                       {section.bullets.map((bullet, bIdx) => (
-                        <li key={bIdx} className="flex items-start gap-2.5 text-sm sm:text-base text-slate-300">
+                        <li key={bIdx} className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
                           <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                           <span>{bullet}</span>
                         </li>
@@ -259,31 +259,31 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* Copyable Presets Section */}
               {richData.copyablePresets && richData.copyablePresets.length > 0 && (
-                <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
+                <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                  <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-2 heading-gradient-soft">
                     <Sparkles className="w-6 h-6 text-purple-400" />
                     Preset & Contoh Teks Siap Salin (1-Klik)
                   </h2>
-                  <p className="text-slate-400 text-sm">
+                  <p className="text-slate-600 dark:text-slate-400 text-sm">
                     Klik tombol salin di samping teks untuk langsung menempelkannya ke aplikasi atau media sosial pilihan Anda:
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                     {richData.copyablePresets.map((item, idx) => (
                       <div
                         key={idx}
-                        className="p-4 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3 hover:border-purple-500/40 transition-colors"
+                        className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3 hover:border-purple-500/40 transition-colors"
                       >
                         <div className="min-w-0 flex-1">
                           <span className="text-xs font-bold uppercase tracking-wider text-purple-400 block mb-1">
                             {item.label}
                           </span>
-                          <span className="text-white font-mono text-sm block truncate">
+                          <span className="text-slate-900 dark:text-white font-mono text-sm block truncate">
                             {item.text}
                           </span>
                         </div>
                         <button
                           onClick={() => handleCopySample(item.text)}
-                          className="p-2.5 rounded-xl bg-slate-900 hover:bg-purple-600 text-slate-300 hover:text-white border border-slate-700/60 transition-colors shrink-0"
+                          className="p-2.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-purple-600 text-slate-700 dark:text-slate-300 hover:text-white border border-slate-300/60 dark:border-slate-700/60 transition-colors shrink-0"
                           title="Salin ke clipboard"
                         >
                           {copiedSample === item.text ? (
@@ -300,8 +300,8 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* Step-by-Step Tutorial */}
               {richData.stepByStep && richData.stepByStep.length > 0 && (
-                <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
+                <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                  <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-2 heading-gradient-soft">
                     <ListOrdered className="w-6 h-6 text-purple-400" />
                     Panduan Langkah demi Langkah
                   </h2>
@@ -309,16 +309,16 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
                     {richData.stepByStep.map((stepItem, idx) => (
                       <div
                         key={idx}
-                        className="p-4 sm:p-5 rounded-2xl bg-slate-950 border border-slate-800 flex items-start gap-4"
+                        className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-start gap-4"
                       >
                         <div className="w-8 h-8 rounded-full bg-purple-600/30 text-purple-300 border border-purple-500/40 flex items-center justify-center font-bold text-sm shrink-0">
                           {stepItem.step}
                         </div>
                         <div className="space-y-1">
-                          <h3 className="text-base font-bold text-white">
+                          <h3 className="text-base font-bold text-slate-900 dark:text-white">
                             {stepItem.title}
                           </h3>
-                          <p className="text-slate-300 text-sm leading-relaxed">
+                          <p className="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
                             {stepItem.instruction}
                           </p>
                         </div>
@@ -330,18 +330,18 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* FAQ Section */}
               {richData.faqs && richData.faqs.length > 0 && (
-                <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
+                <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                  <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-2 heading-gradient-soft">
                     <HelpCircle className="w-6 h-6 text-purple-400" />
                     Pertanyaan yang Sering Diajukan (FAQ)
                   </h2>
                   <div className="space-y-3.5">
                     {richData.faqs.map((faq, idx) => (
-                      <div key={idx} className="p-4 sm:p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
-                        <h3 className="text-base font-bold text-white flex items-center gap-2">
+                      <div key={idx} className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2">
+                        <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                           <span className="text-purple-400">Q:</span> {faq.q}
                         </h3>
-                        <p className="text-slate-300 text-sm leading-relaxed pl-6">
+                        <p className="text-slate-700 dark:text-slate-300 text-sm leading-relaxed pl-6">
                           {faq.a}
                         </p>
                       </div>
@@ -352,8 +352,8 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* Contextual Recommended Tools */}
               {richData.recommendedTools && richData.recommendedTools.length > 0 && (
-                <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-4">
-                  <h3 className="text-lg font-bold text-white font-poppins flex items-center gap-2">
+                <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+                  <h3 className="text-lg font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-2">
                     <Sparkles className="w-5 h-5 text-purple-400" />
                     Alat Generator Rekomendasi Terkait
                   </h3>
@@ -362,12 +362,12 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
                       <Link
                         key={idx}
                         href={tool.href}
-                        className="p-4 rounded-2xl bg-slate-950 border border-slate-800 hover:border-purple-500/50 hover:bg-purple-950/20 transition-all group"
+                        className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 hover:bg-purple-950/20 transition-all group"
                       >
                         <span className="text-sm font-bold text-purple-300 group-hover:text-purple-200 block mb-1">
                           {tool.label} →
                         </span>
-                        <span className="text-xs text-slate-400 leading-relaxed block">
+                        <span className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed block">
                           {tool.desc}
                         </span>
                       </Link>
@@ -378,20 +378,20 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
             </>
           ) : (
             /* Fallback generic layout if no rich data */
-            <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-6 leading-relaxed">
-              <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
+            <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 space-y-6 leading-relaxed">
+              <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                 Pengantar & Panduan Lengkap
               </h2>
               <p>{post.description}</p>
-              <div className="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
+              <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-purple-400">
                   Contoh Teks Siap Salin:
                 </span>
-                <div className="flex items-center justify-between p-3 rounded-xl bg-slate-900 font-mono text-sm">
-                  <span className="text-white">✨ 𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜𝑒𝓈𝓉𝒽𝑒𝓉𝒾𝒸 ✨</span>
+                <div className="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-900 font-mono text-sm">
+                  <span className="text-slate-900 dark:text-white">✨ 𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜𝑒𝓈𝓉𝒽𝑒𝓉𝒾𝒸 ✨</span>
                   <button
                     onClick={() => handleCopySample('✨ 𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜𝑒𝓈𝓉𝒽𝑒𝓉𝒾𝒸 ✨')}
-                    className="p-1.5 text-slate-400 hover:text-purple-400 transition"
+                    className="p-1.5 text-slate-600 dark:text-slate-400 hover:text-purple-400 transition"
                   >
                     {copiedSample === '✨ 𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜𝑒𝓈𝓉𝒽𝑒𝓉𝒾𝒸 ✨' ? (
                       <Check className="w-4 h-4 text-emerald-400" />

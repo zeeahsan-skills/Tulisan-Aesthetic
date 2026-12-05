@@ -24,7 +24,7 @@ export const BlogCategories: React.FC<BlogCategoriesProps> = ({
             className={`py-2 px-4 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
               isActive
                 ? 'bg-purple-500 text-white shadow-md shadow-purple-500/20 font-bold'
-                : 'bg-slate-900/80 text-slate-400 hover:text-white hover:bg-slate-800 border border-slate-800'
+                : 'bg-slate-100 dark:bg-slate-900/80 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800'
             }`}
           >
             {cat}

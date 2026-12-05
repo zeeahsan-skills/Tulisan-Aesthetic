@@ -33,13 +33,13 @@ export function SparklyTutorial() {
   ];
 
   return (
-    <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-white dark:bg-slate-900 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Cara Membuat Font Sparkly & Berkilau
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Panduan 4 langkah mudah mengubah tulisan biasa menjadi font sparkly glitter aesthetic tanpa aplikasi tambahan.
           </p>
         </div>
@@ -52,19 +52,19 @@ export function SparklyTutorial() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: idx * 0.05 }}
-              className="bg-slate-950/80 border border-slate-800 rounded-2xl p-6 shadow-lg flex flex-col justify-between hover:border-teal-500/40 transition-all"
+              className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-lg flex flex-col justify-between hover:border-teal-500/40 transition-all"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800">
+                  <div className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                     {s.icon}
                   </div>
                   <span className="text-2xl font-extrabold text-teal-400/30 font-mono">
                     {s.step}
                   </span>
                 </div>
-                <h3 className="text-base font-bold text-slate-100 mb-2">{s.title}</h3>
-                <p className="text-xs text-slate-400 leading-relaxed">{s.desc}</p>
+                <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 mb-2">{s.title}</h3>
+                <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{s.desc}</p>
               </div>
             </motion.div>
           ))}

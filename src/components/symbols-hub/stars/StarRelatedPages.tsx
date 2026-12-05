@@ -46,13 +46,13 @@ export const StarRelatedPages: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-white dark:bg-slate-900 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Halaman Simbol & Generator Terkait
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Jelajahi koleksi simbol estetik dan generator nama keren lainnya di Tulisan Aesthetic.
           </p>
         </div>
@@ -68,19 +68,19 @@ export const StarRelatedPages: React.FC = () => {
             >
               <Link
                 href={item.path}
-                className="bg-slate-950/80 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-5 shadow-lg flex flex-col justify-between group transition-all block h-full hover:-translate-y-1"
+                className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 rounded-2xl p-5 shadow-lg flex flex-col justify-between group transition-all block h-full hover:-translate-y-1"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800">
+                    <div className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                       {item.icon}
                     </div>
                     <ArrowRight className="w-4 h-4 text-slate-500 group-hover:text-amber-400 group-hover:translate-x-1 transition-all" />
                   </div>
-                  <h3 className="text-base font-bold text-slate-100 group-hover:text-amber-300 transition-colors mb-1.5">
+                  <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 group-hover:text-amber-300 transition-colors mb-1.5">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-400 leading-relaxed">
+                  <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>

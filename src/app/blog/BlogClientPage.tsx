@@ -24,7 +24,7 @@ export default function BlogClientPage() {
   };
 
   return (
-    <div className="relative flex flex-col min-h-screen overflow-x-hidden bg-slate-950 text-white">
+    <div className="relative flex flex-col min-h-screen overflow-x-hidden">
       {/* Toast Notification Alert */}
       <Toast message={toastMessage} />
 
@@ -39,7 +39,7 @@ export default function BlogClientPage() {
         />
 
         {/* Section 2: Categories Pills */}
-        <div className="pt-8 bg-slate-950">
+        <div className="pt-8 bg-slate-50/50 dark:bg-slate-950/50">
           <BlogCategories
             activeCategory={activeCategory}
             setActiveCategory={setActiveCategory}

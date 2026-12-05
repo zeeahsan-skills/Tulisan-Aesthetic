@@ -50,7 +50,7 @@ export function FFFAQ() {
   };
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       {/* FAQ Schema Script */}
       <script
         type="application/ld+json"
@@ -59,12 +59,12 @@ export function FFFAQ() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-600 dark:text-orange-400 text-xs font-semibold mb-4">
             <HelpCircle className="w-4 h-4" />
             Pertanyaan Umum
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">FAQ Simbol FF</h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft">FAQ Simbol FF</h2>
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Jawaban seputar simbol nickname Free Fire dan cara memakainya dengan aman.
           </p>
         </div>
@@ -80,13 +80,13 @@ export function FFFAQ() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.03 }}
-                className="bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-md"
+                className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-md"
               >
                 <button
                   onClick={() => { if (!isOpen) playOpen(); setOpenIndex(isOpen ? null : idx); }}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-slate-900/60 transition-colors"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-slate-100 dark:hover:bg-slate-900/60 transition-colors"
                 >
-                  <span className="text-sm sm:text-base font-bold text-slate-100 pr-2">
+                  <span className="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100 pr-2">
                     {item.q}
                   </span>
                   <ChevronDown
@@ -103,7 +103,7 @@ export function FFFAQ() {
                       animate={{ opacity: 1, height: 'auto' }}
                       exit={{ opacity: 0, height: 0 }}
                       transition={{ duration: 0.2 }}
-                      className="px-4 pb-5 sm:px-5 sm:pb-5 text-sm sm:text-base text-slate-400 leading-relaxed border-t border-slate-800 pt-4"
+                      className="px-4 pb-5 sm:px-5 sm:pb-5 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-200 dark:border-slate-800 pt-4"
                     >
                       {item.a}
                     </motion.div>

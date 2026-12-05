@@ -33,13 +33,13 @@ export const RobloxHowItWorks: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Cara Menggunakan Roblox Name Generator
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             4 langkah praktis membuat Roblox Display Name estetik hanya dalam hitungan detik.
           </p>
         </div>
@@ -52,18 +52,18 @@ export const RobloxHowItWorks: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: idx * 0.05 }}
-              className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between"
+              className="bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between"
             >
               <div className="absolute -top-3 -right-3 text-5xl font-black text-slate-800/40 select-none font-mono">
                 {s.step}
               </div>
 
               <div>
-                <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 inline-block mb-4">
+                <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 inline-block mb-4">
                   {s.icon}
                 </div>
-                <h3 className="text-lg font-bold text-slate-100 mb-2">{s.title}</h3>
-                <p className="text-xs text-slate-400 leading-relaxed">{s.desc}</p>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 mb-2">{s.title}</h3>
+                <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{s.desc}</p>
               </div>
             </motion.div>
           ))}

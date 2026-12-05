@@ -62,14 +62,14 @@ export function FFGrid({ onCopy }: FFGridProps) {
       {FF_SYMBOL_GROUPS.map((group, gIdx) => (
         <section
           key={group.title}
-          className={`py-12 bg-slate-950 text-white relative ${
-            gIdx > 0 ? 'border-t border-slate-800/70' : ''
+          className={`py-12 bg-slate-50/50 dark:bg-slate-950/50 relative ${
+            gIdx > 0 ? 'border-t border-slate-200/70 dark:border-slate-800/70' : ''
           }`}
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="mb-8">
               <h2 className="text-2xl sm:text-3xl font-extrabold font-poppins">{group.title}</h2>
-              <p className="mt-2 text-sm sm:text-base text-slate-400 max-w-2xl">{group.desc}</p>
+              <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">{group.desc}</p>
             </div>
 
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-4">
@@ -86,7 +86,7 @@ export function FFGrid({ onCopy }: FFGridProps) {
                     className={`relative rounded-2xl p-5 shadow-lg flex items-center justify-center min-h-[84px] border transition-all group ${
                       isCopied
                         ? 'bg-emerald-500/15 border-emerald-400/60'
-                        : 'bg-slate-900/90 border-slate-800 hover:border-orange-500/60 hover:bg-slate-900'
+                        : 'bg-white dark:bg-slate-900/90 border-slate-200 dark:border-slate-800 hover:border-orange-500/60 hover:bg-slate-100 dark:hover:bg-slate-900'
                     }`}
                     title={`Salin simbol ${symbol}`}
                   >

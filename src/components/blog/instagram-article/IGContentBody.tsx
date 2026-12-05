@@ -18,10 +18,10 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
   };
 
   return (
-    <article className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-12">
+    <article className="prose dark:prose-invert max-w-none text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed space-y-12">
       {/* 1. Apa itu Font Instagram? */}
       <section id="1-apa-itu-font-instagram" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2 heading-gradient-soft">
           <Camera className="w-6 h-6 text-pink-400" />
           <span>1. Apa Itu Font Instagram?</span>
         </h2>
@@ -35,7 +35,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 2. Bagaimana Font Instagram Bekerja? */}
       <section id="2-bagaimana-font-instagram-bekerja" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           2. Bagaimana Font Instagram Bekerja?
         </h2>
         <p>
@@ -48,7 +48,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 3. Mengapa Menggunakan Unicode? */}
       <section id="3-mengapa-menggunakan-unicode" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           3. Mengapa Menggunakan Unicode?
         </h2>
         <p>
@@ -65,10 +65,10 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 4. Cara Mengubah Tulisan Menjadi Font Instagram */}
       <section id="4-cara-mengubah-tulisan-menjadi-font-instagram" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           4. Cara Mengubah Tulisan Menjadi Font Instagram
         </h2>
-        <ol className="list-decimal list-inside space-y-2 text-slate-300">
+        <ol className="list-decimal list-inside space-y-2 text-slate-700 dark:text-slate-300">
           <li>Buka generator <strong className="text-pink-300">Tulisan Aesthetic Instagram</strong> di browser Anda.</li>
           <li>Ketikkan kata atau kalimat bio yang ingin Anda ubah di kolom input.</li>
           <li>Pilih gaya font aesthetic favorit Anda dari hasil konversi otomatis.</li>
@@ -79,13 +79,13 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 5. Font Terbaik untuk Bio */}
       <section id="5-font-terbaik-untuk-bio" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           5. Font Terbaik untuk Bio Instagram
         </h2>
         <p>Gaya font paling populer dan estetik untuk mempercantik Bio Instagram:</p>
 
         {/* Copyable Font Sample Grid */}
-        <div className="my-6 p-5 rounded-2xl bg-slate-900 border border-slate-800">
+        <div className="my-6 p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
           <h4 className="text-sm font-bold text-pink-300 mb-3 flex items-center gap-1.5">
             <Sparkles className="w-4 h-4" /> Sampel Font Bio IG Terfavorit (Salin 1-Klik)
           </h4>
@@ -96,10 +96,10 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
               { label: 'Circle Bubble', text: '🌸 ⓐⓔⓢⓣⓗⓔⓣⓘⓒ 🌸' },
               { label: 'Gothic Fraktur', text: '𝔊𝔬𝔱𝔥𝔦𝔠 𝔅𝔦𝔬 𝔖𝔱𝔶𝔩𝔢' },
             ].map((item) => (
-              <div key={item.label} className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 flex items-center justify-between">
+              <div key={item.label} className="p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
                 <div>
                   <span className="text-[10px] text-slate-500 block">{item.label}</span>
-                  <span className="text-slate-200 font-bold">{item.text}</span>
+                  <span className="text-slate-800 dark:text-slate-200 font-bold">{item.text}</span>
                 </div>
                 <button
                   onClick={() => handleCopyFont(item.text)}
@@ -116,7 +116,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 6. Font untuk Username */}
       <section id="6-font-untuk-username" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           6. Font untuk Username Tampilan
         </h2>
         <p>
@@ -126,7 +126,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 7. Font untuk Caption */}
       <section id="7-font-untuk-caption" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           7. Font untuk Caption Postingan
         </h2>
         <p>
@@ -136,7 +136,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 8. Font untuk Story */}
       <section id="8-font-untuk-story" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           8. Font untuk Instagram Story
         </h2>
         <p>
@@ -146,7 +146,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 9. Font untuk Komentar */}
       <section id="9-font-untuk-komentar" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           9. Font untuk Kolom Komentar
         </h2>
         <p>
@@ -156,7 +156,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 10. Tips Memilih Font yang Mudah Dibaca */}
       <section id="10-tips-memilih-font-mudah-dibaca" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           10. Tips Memilih Font yang Mudah Dibaca
         </h2>
         <div className="my-6 p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex gap-3 text-xs sm:text-sm">
@@ -170,14 +170,14 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 11. Kesalahan yang Harus Dihindari */}
       <section id="11-kesalahan-harus-dihindari" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           11. Kesalahan yang Harus Dihindari
         </h2>
         <div className="my-6 p-4 rounded-2xl bg-amber-950/40 border border-amber-500/30 flex gap-3 text-xs sm:text-sm">
           <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
           <div>
             <strong className="text-amber-200 block mb-1">3 Kesalahan Umum di Bio IG:</strong>
-            <ul className="list-disc list-inside space-y-1 text-slate-300">
+            <ul className="list-disc list-inside space-y-1 text-slate-700 dark:text-slate-300">
               <li>Mengubah seluruh teks bio dengan font gothic yang sangat rumit.</li>
               <li>Menggunakan font Unicode pada ID Username utama (membuat akun tidak bisa di-tag).</li>
               <li>Menumpuk terlalu banyak simbol bintang dan emoji tanpa spasi yang rapi.</li>
@@ -188,7 +188,7 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
 
       {/* 12. FAQ */}
       <section id="12-faq-pertanyaan-umum" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           12. Pertanyaan Umum (FAQ)
         </h2>
         <p>

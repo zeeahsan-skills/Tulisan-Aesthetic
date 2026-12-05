@@ -46,20 +46,20 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
   };
 
   return (
-    <section className="py-12 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-12 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between mb-8 pb-3 border-b border-slate-800">
-          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-100 heading-gradient-soft-bright">
+        <div className="flex items-center justify-between mb-8 pb-3 border-b border-slate-200 dark:border-slate-800">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100 heading-gradient-soft">
             Latest Articles
           </h2>
-          <div className="text-sm font-semibold text-slate-400">
+          <div className="text-sm font-semibold text-slate-600 dark:text-slate-400">
             Menampilkan <span className="text-purple-400 font-bold">{filteredPosts.length}</span> Artikel
           </div>
         </div>
 
         {filteredPosts.length === 0 ? (
-          <div className="text-center py-16 bg-slate-900/40 rounded-2xl border border-slate-800">
-            <p className="text-slate-400 text-sm">Tidak ada artikel yang cocok dengan kriteria pencarian Anda.</p>
+          <div className="text-center py-16 bg-white dark:bg-slate-900/40 rounded-2xl border border-slate-200 dark:border-slate-800">
+            <p className="text-slate-600 dark:text-slate-400 text-sm">Tidak ada artikel yang cocok dengan kriteria pencarian Anda.</p>
           </div>
         ) : (
           <>
@@ -74,7 +74,7 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
                 >
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="bg-slate-900/90 border border-slate-800 hover:border-purple-500/50 rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between group transition-all h-full"
+                    className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between group transition-all h-full"
                   >
                     {/* Cover Graphic Header */}
                     <div className={`h-44 bg-gradient-to-r ${post.coverGradient} p-6 flex flex-col justify-between relative overflow-hidden`}>
@@ -94,16 +94,16 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
                     {/* Body Content */}
                     <div className="p-6 flex-1 flex flex-col justify-between">
                       <div>
-                        <h3 className="text-base font-bold text-slate-100 group-hover:text-purple-300 transition-colors mb-2 line-clamp-2 leading-snug">
+                        <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors mb-2 line-clamp-2 leading-snug">
                           {post.title}
                         </h3>
-                        <p className="text-xs text-slate-400 line-clamp-3 leading-relaxed mb-6">
+                        <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed mb-6">
                           {post.description}
                         </p>
                       </div>
 
-                      <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                        <span className="text-xs font-semibold text-purple-400 group-hover:text-purple-300 flex items-center gap-1">
+                      <div className="pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between">
+                        <span className="text-xs font-semibold text-purple-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 flex items-center gap-1">
                           Read More
                           <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                         </span>
@@ -120,7 +120,7 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
                 <button
                   onClick={() => handlePageChange(currentPage - 1)}
                   disabled={currentPage === 1}
-                  className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-white disabled:opacity-40 disabled:hover:text-slate-400 transition-colors"
+                  className="p-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white disabled:opacity-40 disabled:hover:text-slate-400 transition-colors"
                   aria-label="Previous Page"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -133,7 +133,7 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
                     className={`w-10 h-10 rounded-xl text-xs font-bold transition-all ${
                       currentPage === page
                         ? 'bg-purple-500 text-white shadow-md shadow-purple-500/20'
-                        : 'bg-slate-900 border border-slate-800 text-slate-400 hover:text-white'
+                        : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
                     {page}
@@ -143,7 +143,7 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
                 <button
                   onClick={() => handlePageChange(currentPage + 1)}
                   disabled={currentPage === totalPages}
-                  className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-white disabled:opacity-40 disabled:hover:text-slate-400 transition-colors"
+                  className="p-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white disabled:opacity-40 disabled:hover:text-slate-400 transition-colors"
                   aria-label="Next Page"
                 >
                   <ChevronRight className="w-5 h-5" />

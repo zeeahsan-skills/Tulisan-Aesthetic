@@ -65,15 +65,15 @@ export const PopularSymbolsSection: React.FC<PopularSymbolsSectionProps> = ({ on
   };
 
   return (
-    <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-white dark:bg-slate-900 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Popular Copyable Symbols
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
-            10 simbol Unicode paling sering disalin dan digunakan di sosial media & game. Ketuk tombol <strong className="text-purple-300">Copy</strong>, <strong className="text-pink-400">Favorite</strong>, atau <strong className="text-cyan-400">Share</strong> pada kartu simbol.
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+            10 simbol Unicode paling sering disalin dan digunakan di sosial media & game. Ketuk tombol <strong className="text-purple-600 dark:text-purple-300">Copy</strong>, <strong className="text-pink-600 dark:text-pink-400">Favorite</strong>, atau <strong className="text-cyan-600 dark:text-cyan-400">Share</strong> pada kartu simbol.
           </p>
         </div>
 
@@ -90,11 +90,11 @@ export const PopularSymbolsSection: React.FC<PopularSymbolsSectionProps> = ({ on
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: idx * 0.03 }}
-                className="bg-slate-950/80 border border-slate-800 hover:border-purple-500/50 rounded-2xl p-4 shadow-lg flex flex-col justify-between group transition-all"
+                className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 rounded-2xl p-4 shadow-lg flex flex-col justify-between group transition-all"
               >
                 {/* Symbol Header */}
                 <div className="flex items-center justify-between text-xs mb-2">
-                  <span className="text-[11px] font-semibold text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded border border-purple-500/20 truncate">
+                  <span className="text-[11px] font-semibold text-purple-600 dark:text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded border border-purple-500/20 truncate">
                     {item.category}
                   </span>
                   <button
@@ -102,7 +102,7 @@ export const PopularSymbolsSection: React.FC<PopularSymbolsSectionProps> = ({ on
                     className={`p-1 rounded-lg transition-colors ${
                       isFav
                         ? 'text-pink-500 bg-pink-500/10'
-                        : 'text-slate-400 hover:text-pink-400'
+                        : 'text-slate-600 dark:text-slate-400 hover:text-pink-400'
                     }`}
                     title={isFav ? 'Hapus Favorit' : 'Simpan Favorit'}
                   >
@@ -113,7 +113,7 @@ export const PopularSymbolsSection: React.FC<PopularSymbolsSectionProps> = ({ on
                 {/* Big Symbol Preview Display */}
                 <div
                   onClick={() => handleCopy(item.symbol)}
-                  className="my-3 py-4 bg-slate-900/90 rounded-xl border border-slate-800 flex items-center justify-center text-4xl sm:text-5xl cursor-pointer hover:bg-purple-950/40 hover:border-purple-500/40 transition-all select-all font-mono shadow-inner"
+                  className="my-3 py-4 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-center text-4xl sm:text-5xl cursor-pointer hover:bg-purple-950/40 hover:border-purple-500/40 transition-all select-all font-mono shadow-inner"
                   title="Klik untuk menyalin"
                 >
                   {item.symbol}
@@ -121,14 +121,14 @@ export const PopularSymbolsSection: React.FC<PopularSymbolsSectionProps> = ({ on
 
                 {/* Name & Actions */}
                 <div>
-                  <div className="text-xs font-bold text-slate-200 text-center mb-2 truncate">
+                  <div className="text-xs font-bold text-slate-800 dark:text-slate-200 text-center mb-2 truncate">
                     {item.name}
                   </div>
 
                   <div className="grid grid-cols-2 gap-2 text-xs">
                     <button
                       onClick={() => handleShare(item.symbol, item.name)}
-                      className="flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors border border-slate-700/60"
+                      className="flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition-colors border border-slate-300/60 dark:border-slate-700/60"
                       title="Bagikan"
                     >
                       <Share2 className="w-3 h-3 text-cyan-400" />

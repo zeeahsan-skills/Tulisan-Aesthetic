@@ -90,20 +90,20 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
   });
 
   return (
-    <section className="py-12 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-12 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="flex items-center justify-between mb-8 pb-3 border-b border-slate-800">
-          <div className="text-sm font-semibold text-slate-400">
+        <div className="flex items-center justify-between mb-8 pb-3 border-b border-slate-200 dark:border-slate-800">
+          <div className="text-sm font-semibold text-slate-600 dark:text-slate-400">
             Menampilkan <span className="text-amber-400 font-bold">{filteredItems.length}</span> Emoji
           </div>
           <div className="flex items-center gap-2">
             {activeCategory !== 'All Emojis' && (
-              <span className="text-xs font-bold text-amber-300 bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/30">
+              <span className="text-xs font-bold text-amber-700 dark:text-amber-300 bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/30">
                 {activeCategory}
               </span>
             )}
             {activeCollection && (
-              <span className="text-xs font-bold text-pink-300 bg-pink-500/10 px-3 py-1 rounded-full border border-pink-500/30 capitalize">
+              <span className="text-xs font-bold text-pink-700 dark:text-pink-300 bg-pink-500/10 px-3 py-1 rounded-full border border-pink-500/30 capitalize">
                 Collection: {activeCollection}
               </span>
             )}
@@ -111,8 +111,8 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
         </div>
 
         {filteredItems.length === 0 ? (
-          <div className="text-center py-16 bg-slate-900/40 rounded-2xl border border-slate-800">
-            <p className="text-slate-400 text-sm">Tidak ada emoji yang cocok dengan kriteria pencarian Anda.</p>
+          <div className="text-center py-16 bg-white dark:bg-slate-900/40 rounded-2xl border border-slate-200 dark:border-slate-800">
+            <p className="text-slate-600 dark:text-slate-400 text-sm">Tidak ada emoji yang cocok dengan kriteria pencarian Anda.</p>
           </div>
         ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
@@ -127,11 +127,11 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.25, delay: (idx % 12) * 0.02 }}
-                  className="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 shadow-lg flex flex-col justify-between group transition-all"
+                  className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 rounded-2xl p-4 shadow-lg flex flex-col justify-between group transition-all"
                 >
                   {/* Card Header (Category Badge & Favorite) */}
                   <div className="flex items-center justify-between text-xs mb-2">
-                    <span className="text-[10px] font-semibold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20 truncate max-w-[90px]">
+                    <span className="text-[10px] font-semibold text-amber-600 dark:text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20 truncate max-w-[90px]">
                       {item.category}
                     </span>
                     <button
@@ -139,7 +139,7 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
                       className={`p-1 rounded-lg transition-colors ${
                         isFav
                           ? 'text-pink-500 bg-pink-500/10'
-                          : 'text-slate-400 hover:text-pink-400'
+                          : 'text-slate-600 dark:text-slate-400 hover:text-pink-400'
                       }`}
                       title={isFav ? 'Hapus Favorit' : 'Simpan Favorit'}
                     >
@@ -150,7 +150,7 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
                   {/* Big Symbol Display */}
                   <div
                     onClick={() => handleCopy(item.symbol)}
-                    className="my-2 py-3 bg-slate-950 rounded-xl border border-slate-800/80 flex items-center justify-center text-4xl sm:text-5xl font-mono cursor-pointer hover:bg-amber-950/40 hover:border-amber-500/40 transition-all select-all shadow-inner min-h-[75px]"
+                    className="my-2 py-3 bg-slate-50 dark:bg-slate-950 rounded-xl border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-4xl sm:text-5xl font-mono cursor-pointer hover:bg-amber-950/40 hover:border-amber-500/40 transition-all select-all shadow-inner min-h-[75px]"
                     title="Klik untuk menyalin"
                   >
                     {item.symbol}
@@ -158,14 +158,14 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
 
                   {/* Unicode Name & Actions */}
                   <div>
-                    <div className="text-[11px] font-semibold text-slate-300 text-center mb-3 truncate px-1" title={item.name}>
+                    <div className="text-[11px] font-semibold text-slate-700 dark:text-slate-300 text-center mb-3 truncate px-1" title={item.name}>
                       {item.name}
                     </div>
 
                     <div className="grid grid-cols-2 gap-1.5 text-xs">
                       <button
                         onClick={() => handleShare(item.symbol, item.name)}
-                        className="flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition-colors border border-slate-700/60"
+                        className="flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-slate-700 text-slate-700 dark:text-slate-300 transition-colors border border-slate-300/60 dark:border-slate-700/60"
                         title="Bagikan"
                       >
                         <Share2 className="w-3 h-3 text-cyan-400" />
@@ -180,7 +180,7 @@ export const EmojiGrid: React.FC<EmojiGridProps> = ({
                             : 'bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-md shadow-amber-400/20'
                         }`}
                       >
-                        {isCopied ? <Check className="w-3 h-3 text-white" /> : <Copy className="w-3 h-3" />}
+                        {isCopied ? <Check className="w-3 h-3 text-slate-900 dark:text-white" /> : <Copy className="w-3 h-3" />}
                         <span className="text-[11px]">{isCopied ? 'Copied' : 'Copy'}</span>
                       </button>
                     </div>

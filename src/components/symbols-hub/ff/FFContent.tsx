@@ -28,16 +28,16 @@ export function FFUses() {
   ];
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-600 dark:text-orange-400 text-xs font-semibold mb-4">
             Panduan Penggunaan
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Cara Pakai Simbol FF di Free Fire
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Tiga langkah cepat dari memilih simbol sampai nickname baru tampil di profil Anda.
           </p>
         </div>
@@ -52,16 +52,16 @@ export function FFUses() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="relative bg-slate-900/90 border border-slate-800 rounded-3xl p-7"
+                className="relative bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-3xl p-7"
               >
                 <span className="absolute top-5 right-6 text-4xl font-extrabold text-orange-500/15 font-poppins">
                   {item.step}
                 </span>
-                <div className="p-3 rounded-2xl bg-orange-500/10 text-orange-400 w-fit">
+                <div className="p-3 rounded-2xl bg-orange-500/10 text-orange-600 dark:text-orange-400 w-fit">
                   <Icon className="w-6 h-6" />
                 </div>
                 <h3 className="mt-4 text-lg font-bold font-poppins">{item.title}</h3>
-                <p className="mt-2 text-sm sm:text-base text-slate-400 leading-relaxed">
+                <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
                   {item.desc}
                 </p>
               </motion.div>
@@ -69,8 +69,8 @@ export function FFUses() {
           })}
         </div>
 
-        <div className="mt-10 max-w-3xl mx-auto rounded-2xl border border-slate-800 bg-slate-900/70 p-5 text-sm sm:text-base text-slate-300 leading-relaxed">
-          <strong className="text-white">Kenapa simbol FF terasa wajib?</strong> Di lobby dan
+        <div className="mt-10 max-w-3xl mx-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/70 p-5 text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+          <strong className="text-slate-900 dark:text-white">Kenapa simbol FF terasa wajib?</strong> Di lobby dan
           hasil pertandingan, nickname polos tenggelam di antara ratusan nama lain. Simbol
           mahkota, bingkai sayap ꧁༺ ༻꧂, dan penanda guild membuat nama Anda langsung dikenali
           sebagai pemain berpengalaman — bahkan sebelum pertandingan dimulai. Free Fire mendukung
@@ -108,16 +108,16 @@ export function FFExamples({ onCopy }: FFExamplesProps) {
   };
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-600 dark:text-orange-400 text-xs font-semibold mb-4">
             Inspirasi Siap Pakai
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Contoh Nickname FF Bersimbol
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Klik salah satu contoh untuk menyalinnya utuh, lalu ganti bagian namanya dengan nama
             Anda sendiri di dalam game.
           </p>
@@ -137,7 +137,7 @@ export function FFExamples({ onCopy }: FFExamplesProps) {
                 className={`rounded-2xl border px-5 py-4 flex items-center justify-between gap-3 transition-all ${
                   isCopied
                     ? 'bg-emerald-500/15 border-emerald-400/60'
-                    : 'bg-slate-900/90 border-slate-800 hover:border-orange-500/60'
+                    : 'bg-white dark:bg-slate-900/90 border-slate-200 dark:border-slate-800 hover:border-orange-500/60'
                 }`}
               >
                 <span className="font-bold text-base sm:text-lg break-all text-left">{name}</span>
@@ -196,13 +196,13 @@ export function FFRelated() {
   ];
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Halaman Simbol Terkait
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Lengkapi nickname Anda dengan kategori simbol dan generator font lainnya.
           </p>
         </div>
@@ -218,14 +218,14 @@ export function FFRelated() {
             >
               <Link
                 href={item.path}
-                className="block h-full bg-slate-900/90 border border-slate-800 hover:border-orange-500/50 rounded-3xl p-6 transition-all group"
+                className="block h-full bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-orange-500/50 rounded-3xl p-6 transition-all group"
               >
-                <p className="text-xl text-slate-100">{item.sample}</p>
+                <p className="text-xl text-slate-900 dark:text-slate-100">{item.sample}</p>
                 <h3 className="mt-3 font-bold font-poppins flex items-center gap-1.5">
                   {item.title}
                   <ArrowRight className="w-4 h-4 text-orange-400 group-hover:translate-x-1 transition-transform" />
                 </h3>
-                <p className="mt-1.5 text-sm text-slate-400">{item.desc}</p>
+                <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">{item.desc}</p>
               </Link>
             </motion.div>
           ))}

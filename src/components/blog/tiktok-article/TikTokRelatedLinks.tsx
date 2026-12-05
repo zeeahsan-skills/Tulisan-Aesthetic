@@ -40,12 +40,12 @@ export const TikTokRelatedLinks: React.FC = () => {
   ];
 
   return (
-    <section className="py-12 bg-slate-900/60 text-white border-t border-slate-800 my-12 rounded-3xl p-6 sm:p-8">
+    <section className="py-12 bg-slate-50 dark:bg-slate-900/60 border-t border-slate-200 dark:border-slate-800 my-12 rounded-3xl p-6 sm:p-8">
       <div className="max-w-4xl mx-auto">
-        <h3 className="text-xl sm:text-2xl font-extrabold mb-2 text-slate-100">
+        <h3 className="text-xl sm:text-2xl font-extrabold mb-2 text-slate-900 dark:text-slate-100">
           Artikel &amp; Alat Terkait
         </h3>
-        <p className="text-xs sm:text-sm text-slate-400 mb-8">
+        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-8">
           Jelajahi panduan gaya tulisan estetis dan alat pembuat font media sosial lainnya.
         </p>
 
@@ -60,19 +60,19 @@ export const TikTokRelatedLinks: React.FC = () => {
             >
               <Link
                 href={item.path}
-                className="bg-slate-950/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-4 flex flex-col justify-between group transition-all block h-full hover:-translate-y-0.5"
+                className="bg-slate-50/70 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/50 rounded-2xl p-4 flex flex-col justify-between group transition-all block h-full hover:-translate-y-0.5"
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <div className="p-2 rounded-xl bg-slate-900 border border-slate-800">
+                    <div className="p-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
                       {item.icon}
                     </div>
                     <ArrowRight className="w-4 h-4 text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-1 transition-all" />
                   </div>
-                  <h4 className="text-sm font-bold text-slate-100 group-hover:text-cyan-300 transition-colors mb-1">
+                  <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100 group-hover:text-cyan-300 transition-colors mb-1">
                     {item.title}
                   </h4>
-                  <p className="text-xs text-slate-400 leading-relaxed">
+                  <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>

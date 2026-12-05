@@ -69,15 +69,15 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
   const displayStyles = ALL_FONT_STYLES.slice(0, 16);
 
   return (
-    <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800/60">
+    <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200/60 dark:border-slate-800/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Stylish Mobile Legends Names Catalog
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
-            Pilih variasi font Unicode estetik di bawah ini. Ketuk tombol <strong className="text-indigo-300">Copy</strong>, <strong className="text-pink-400">Favorite</strong>, atau <strong className="text-cyan-400">Share</strong> untuk langsung digunakan pada akun MLBB Anda.
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+            Pilih variasi font Unicode estetik di bawah ini. Ketuk tombol <strong className="text-indigo-600 dark:text-indigo-300">Copy</strong>, <strong className="text-pink-600 dark:text-pink-400">Favorite</strong>, atau <strong className="text-cyan-600 dark:text-cyan-400">Share</strong> untuk langsung digunakan pada akun MLBB Anda.
           </p>
 
           {/* Quick Filter Search Input */}
@@ -87,7 +87,7 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
               value={baseText}
               onChange={(e) => setBaseText(e.target.value)}
               placeholder="Ubah sampel teks di sini..."
-              className="w-full bg-slate-900 border border-slate-700 focus:border-indigo-500 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 text-center"
+              className="w-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-indigo-500 rounded-xl px-4 py-2.5 text-sm text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 text-center"
             />
           </div>
         </div>
@@ -107,11 +107,11 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: idx * 0.03 }}
-                className="bg-slate-900/90 border border-slate-800 hover:border-indigo-500/50 rounded-2xl p-5 shadow-lg hover:shadow-indigo-500/10 transition-all flex flex-col justify-between group"
+                className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-500/50 rounded-2xl p-5 shadow-lg hover:shadow-indigo-500/10 transition-all flex flex-col justify-between group"
               >
                 {/* Card Top Header */}
                 <div className="flex items-center justify-between mb-3 text-xs">
-                  <span className="font-semibold text-slate-400 uppercase tracking-wider bg-slate-800/70 px-2.5 py-1 rounded-md border border-slate-700/50">
+                  <span className="font-semibold text-slate-600 dark:text-slate-400 uppercase tracking-wider bg-slate-200 dark:bg-slate-800/70 px-2.5 py-1 rounded-md border border-slate-300/50 dark:border-slate-700/50">
                     {style.name}
                   </span>
                   <button
@@ -119,7 +119,7 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
                     className={`p-1.5 rounded-lg transition-colors ${
                       isFav
                         ? 'text-pink-500 bg-pink-500/10 border border-pink-500/30'
-                        : 'text-slate-400 hover:text-pink-400 bg-slate-800/40 hover:bg-slate-800'
+                        : 'text-slate-600 dark:text-slate-400 hover:text-pink-400 bg-slate-200 dark:bg-slate-800/40 hover:bg-slate-200 dark:hover:bg-slate-800'
                     }`}
                     title={isFav ? 'Hapus Favorit' : 'Simpan ke Favorit'}
                   >
@@ -128,15 +128,15 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
                 </div>
 
                 {/* Card Output Preview */}
-                <div className="my-2 p-3 bg-slate-950/80 rounded-xl border border-slate-800/80 text-lg sm:text-xl font-medium text-slate-100 font-mono break-all select-all flex items-center justify-between gap-2">
+                <div className="my-2 p-3 bg-slate-50/70 dark:bg-slate-950/70 rounded-xl border border-slate-200/80 dark:border-slate-800/80 text-lg sm:text-xl font-medium text-slate-900 dark:text-slate-100 font-mono break-all select-all flex items-center justify-between gap-2">
                   <span className="truncate">{decorated}</span>
                 </div>
 
                 {/* Card Action Buttons (Preview, Copy, Favorite, Share) */}
-                <div className="flex items-center justify-between gap-2 mt-4 pt-3 border-t border-slate-800/60 text-xs">
+                <div className="flex items-center justify-between gap-2 mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-800/60 text-xs">
                   <button
                     onClick={() => setPreviewItem({ label: style.name, text: decorated })}
-                    className="flex items-center gap-1.5 py-2 px-3 rounded-lg bg-slate-800/60 hover:bg-slate-800 text-slate-300 transition-colors border border-slate-700/50"
+                    className="flex items-center gap-1.5 py-2 px-3 rounded-lg bg-slate-200 dark:bg-slate-800/60 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors border border-slate-300/50 dark:border-slate-700/50"
                   >
                     <Eye className="w-3.5 h-3.5 text-indigo-400" />
                     <span>Preview</span>
@@ -145,7 +145,7 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => handleShare(decorated)}
-                      className="flex items-center gap-1.5 py-2 px-3 rounded-lg bg-slate-800/60 hover:bg-slate-800 text-slate-300 transition-colors border border-slate-700/50"
+                      className="flex items-center gap-1.5 py-2 px-3 rounded-lg bg-slate-200 dark:bg-slate-800/60 hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors border border-slate-300/50 dark:border-slate-700/50"
                       title="Bagikan nickname"
                     >
                       <Share2 className="w-3.5 h-3.5 text-cyan-400" />
@@ -176,12 +176,12 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
             <motion.div
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              className="bg-slate-900 border border-indigo-500/40 rounded-2xl p-6 max-w-md w-full shadow-2xl text-center text-white relative"
+              className="bg-white dark:bg-slate-900 border border-indigo-500/40 rounded-2xl p-6 max-w-md w-full shadow-2xl text-center text-slate-900 dark:text-white relative"
             >
-              <h3 className="text-lg font-bold mb-1 text-indigo-300">{previewItem.label} Preview</h3>
-              <p className="text-xs text-slate-400 mb-4">Tampilan Nickname di In-Game Mobile Legends</p>
+              <h3 className="text-lg font-bold mb-1 text-indigo-600 dark:text-indigo-300">{previewItem.label} Preview</h3>
+              <p className="text-xs text-slate-600 dark:text-slate-400 mb-4">Tampilan Nickname di In-Game Mobile Legends</p>
               
-              <div className="bg-slate-950 p-4 rounded-xl border border-indigo-500/30 text-xl font-mono break-all text-amber-300 mb-6 shadow-inner">
+              <div className="bg-slate-50 dark:bg-slate-950 p-4 rounded-xl border border-indigo-500/30 text-xl font-mono break-all text-amber-600 dark:text-amber-300 mb-6 shadow-inner">
                 {previewItem.text}
               </div>
 
@@ -197,7 +197,7 @@ export const MlFontStyles: React.FC<MlFontStylesProps> = ({ onCopy }) => {
                 </button>
                 <button
                   onClick={() => setPreviewItem(null)}
-                  className="py-2.5 px-4 bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold rounded-xl text-sm transition-all"
+                  className="py-2.5 px-4 bg-slate-200 dark:bg-slate-800 hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-semibold rounded-xl text-sm transition-all"
                 >
                   Tutup
                 </button>

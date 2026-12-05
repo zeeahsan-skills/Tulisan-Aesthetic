@@ -29,13 +29,13 @@ export function ValorantTips() {
   ];
 
   return (
-    <section className="py-20 bg-slate-950 text-white relative border-t border-slate-800">
+    <section className="py-20 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="text-3xl sm:text-5xl font-extrabold font-poppins mb-4">
             Tips Membuat Riot ID Valorant Keren
           </h2>
-          <p className="text-slate-400 text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
             Panduan penting agar nickname Valorant Anda terlihat profesional, mudah diingat, dan sesuai regulasi Riot Games.
           </p>
         </div>
@@ -48,14 +48,14 @@ export function ValorantTips() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: idx * 0.04 }}
-              className="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-rose-500/40 transition-all flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 hover:border-rose-500/40 transition-all flex flex-col justify-between"
             >
               <div>
-                <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 inline-block mb-4">
+                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 inline-block mb-4">
                   {t.icon}
                 </div>
-                <h3 className="text-base font-bold text-slate-100 mb-2">{t.title}</h3>
-                <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">{t.desc}</p>
+                <h3 className="text-base font-bold text-slate-900 dark:text-slate-100 mb-2">{t.title}</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{t.desc}</p>
               </div>
             </motion.div>
           ))}

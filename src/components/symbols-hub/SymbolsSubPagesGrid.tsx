@@ -82,19 +82,19 @@ export function SymbolsSubPagesGrid() {
   ];
 
   return (
-    <section className="py-16 bg-slate-900/60 border-t border-b border-slate-800 text-white relative">
+    <section className="py-16 bg-slate-50 dark:bg-slate-900/60 border-t border-b border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-400 inline-flex items-center gap-1.5">
+          <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 inline-flex items-center gap-1.5">
             <Star className="w-3.5 h-3.5" />
             Katalog Halaman Simbol Khusus
           </span>
-          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins heading-gradient-soft-bright">
+          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Direktori Halaman Simbol Spesifik
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-slate-300">
+          <p className="mt-3 text-sm sm:text-base text-slate-700 dark:text-slate-300">
             Jelajahi halaman khusus untuk setiap kategori simbol terpopuler dengan koleksi terlengkap dan tombol salin 1-klik.
           </p>
         </div>
@@ -113,33 +113,33 @@ export function SymbolsSubPagesGrid() {
               >
                 <Link
                   href={item.path}
-                  className="group flex flex-col justify-between h-full p-6 rounded-2xl bg-slate-950/90 border border-slate-800 hover:border-purple-500/60 hover:shadow-xl hover:shadow-purple-500/5 transition-all"
+                  className="group flex flex-col justify-between h-full p-6 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-purple-500/60 hover:shadow-xl hover:shadow-purple-500/5 transition-all"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
                       <div className={`p-3 rounded-xl bg-gradient-to-tr ${item.color} text-white shadow-md`}>
                         <Icon className="w-5 h-5" />
                       </div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">
+                      <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20">
                         {item.badge}
                       </span>
                     </div>
 
-                    <h3 className="text-base font-bold text-white group-hover:text-purple-300 transition-colors font-poppins">
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors font-poppins">
                       {item.title}
                     </h3>
 
                     {/* Preview Box */}
-                    <div className="my-3 p-2.5 rounded-xl bg-slate-900 border border-slate-800 font-mono text-sm text-purple-300 text-center tracking-wider">
+                    <div className="my-3 p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 font-mono text-sm text-purple-600 dark:text-purple-300 text-center tracking-wider">
                       {item.sample}
                     </div>
 
-                    <p className="text-xs text-slate-400 leading-relaxed">
+                    <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                       {item.desc}
                     </p>
                   </div>
 
-                  <div className="mt-5 pt-3.5 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-purple-400 group-hover:text-purple-300">
+                  <div className="mt-5 pt-3.5 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between text-xs font-bold text-purple-400 group-hover:text-purple-600 dark:group-hover:text-purple-300">
                     <span>Buka Koleksi Lengkap</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>

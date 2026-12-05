@@ -37,8 +37,8 @@ export const CoolNamesTOC: React.FC = () => {
   };
 
   return (
-    <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-xl sticky top-24">
-      <div className="flex items-center gap-2 text-sm font-bold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+    <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-xl sticky top-24">
+      <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800">
         <List className="w-4 h-4 text-purple-400" />
         <span>Daftar Isi Artikel</span>
       </div>
@@ -55,7 +55,7 @@ export const CoolNamesTOC: React.FC = () => {
                 className={`block transition-all hover:translate-x-1 ${
                   isActive
                     ? 'text-purple-400 font-bold'
-                    : 'text-slate-400 hover:text-slate-200 font-medium'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 font-medium'
                 }`}
               >
                 {item.title}

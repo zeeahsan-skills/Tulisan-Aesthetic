@@ -10,13 +10,13 @@ export const PopularArticles: React.FC = () => {
   const popularPosts = BLOG_POSTS_DATA.filter((p) => p.isPopular);
 
   return (
-    <section className="py-12 bg-slate-950 text-white relative">
+    <section className="py-12 bg-slate-50/50 dark:bg-slate-950/50 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex items-center gap-2 mb-8">
-          <div className="p-2 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-400">
+          <div className="p-2 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-600 dark:text-purple-400">
             <TrendingUp className="w-5 h-5" />
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 heading-gradient-soft-bright">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 heading-gradient-soft">
             Trending & Popular Articles
           </h2>
         </div>
@@ -32,7 +32,7 @@ export const PopularArticles: React.FC = () => {
             >
               <Link
                 href={`/blog/${post.slug}`}
-                className="bg-slate-900/90 border border-slate-800 hover:border-purple-500/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group transition-all h-full"
+                className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group transition-all h-full"
               >
                 {/* Cover Gradient Graphic Header */}
                 <div className={`h-40 bg-gradient-to-r ${post.coverGradient} p-6 flex flex-col justify-between relative overflow-hidden`}>
@@ -51,16 +51,16 @@ export const PopularArticles: React.FC = () => {
                 {/* Body Content */}
                 <div className="p-6 flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="text-lg font-bold text-slate-100 group-hover:text-purple-300 transition-colors mb-2.5 line-clamp-2 leading-snug">
+                    <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 group-hover:text-purple-600 dark:group-hover:text-purple-300 transition-colors mb-2.5 line-clamp-2 leading-snug">
                       {post.title}
                     </h3>
-                    <p className="text-xs text-slate-400 line-clamp-3 leading-relaxed mb-6">
+                    <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed mb-6">
                       {post.description}
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                    <span className="text-xs font-semibold text-purple-400 group-hover:text-purple-300 flex items-center gap-1">
+                  <div className="pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-purple-400 group-hover:text-purple-600 dark:group-hover:text-purple-300 flex items-center gap-1">
                       Read More
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </span>
