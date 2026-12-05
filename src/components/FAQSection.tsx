@@ -12,12 +12,12 @@ export function FAQSection() {
 
   const faqData = [
     {
-      q: 'Apa itu Generator Teks Estetik?',
-      a: 'Generator Teks Estetik adalah alat konversi online gratis yang mengubah teks biasa menjadi karakter font Unicode estetik (seperti Small Caps, Gothic, Bubble, Cursive) secara otomatis untuk Bio Instagram, TikTok, WhatsApp, dan Nickname Game.',
+      q: 'Apa itu tulisan aesthetic dan generator font aesthetic?',
+      a: 'Tulisan aesthetic adalah teks bergaya yang dibuat dari karakter Unicode khusus (seperti Small Caps, Gothic, Bubble, dan Cursive) sehingga terlihat unik tanpa perlu instal font. Generator font aesthetic — atau generator teks aesthetic — adalah alat online gratis yang mengubah teks biasa menjadi tulisan aesthetic secara otomatis untuk bio Instagram, TikTok, WhatsApp, dan nickname game.',
     },
     {
-      q: 'Bagaimana cara menyalin tulisan ke Bio Instagram atau TikTok?',
-      a: 'Cukup ketik teks Anda pada kolom generator di bagian atas halaman, pilih gaya yang Anda suka, lalu klik tombol "Salin Teks". Buka aplikasi Instagram atau TikTok, masuk ke Edit Profil > Bio, lalu tempel (Paste) teks tersebut.',
+      q: 'Bagaimana cara ubah font aesthetic untuk bio Instagram atau TikTok?',
+      a: 'Cukup ketik teks Anda pada kolom generator di bagian atas halaman, pilih gaya tulisan font keren yang Anda suka, lalu klik tombol "Salin Teks". Buka aplikasi Instagram atau TikTok, masuk ke Edit Profil > Bio, lalu tempel (Paste) teks tersebut.',
     },
     {
       q: 'Apakah font estetik aman untuk Nickname Free Fire, PUBG & Mobile Legends?',

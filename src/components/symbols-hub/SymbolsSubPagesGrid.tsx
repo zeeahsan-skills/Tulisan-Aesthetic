@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Star, Heart, Flower2, ArrowRight, Smile, Crown, Compass } from 'lucide-react';
+import { Star, Heart, Flower2, ArrowRight, Smile, Crown, Compass, Flame } from 'lucide-react';
 
 export function SymbolsSubPagesGrid() {
   const symbolPages = [
@@ -69,6 +69,15 @@ export function SymbolsSubPagesGrid() {
       color: 'from-purple-400 to-indigo-600',
       sample: '(◕‿◕) (⁠✿⁠ ⁠♡⁠) ʕ•́ᴥ•̀ʔっ',
       badge: 'Trending',
+    },
+    {
+      title: 'Simbol FF (Free Fire Symbols)',
+      path: '/simbol/ff',
+      desc: 'Simbol mahkota, bingkai ꧁༺ ༻꧂, bintang & senjata khusus untuk nickname Free Fire.',
+      icon: Flame,
+      color: 'from-orange-500 to-red-600',
+      sample: '꧁༺ 👑 ⚔ ༻꧂',
+      badge: 'Esports',
     },
   ];
 

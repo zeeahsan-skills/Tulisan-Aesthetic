@@ -156,6 +156,20 @@ const ALL_FONT_STYLES: FontStyleCard[] = [
     sample: '𝑉𝑖𝑛𝑡𝑎𝑔𝑒 𝐶𝑙𝑎𝑠𝑠𝑖𝑐 𝑆𝑒𝑟𝑖𝑓',
     desc: 'Gaya huruf retro era 70-an/80-an, typewriter klasik, dan serif nostalgia.',
   },
+  {
+    slug: 'tulisan-kosong',
+    title: 'Tulisan Kosong (Blank Text)',
+    category: 'Unik & Simbol',
+    sample: '⠀ ⠀ ⠀',
+    desc: 'Generator teks kosong untuk pesan kosong WhatsApp, nickname FF, dan komentar TikTok.',
+  },
+  {
+    slug: 'arab-aesthetic',
+    title: 'Tulisan Arab Aesthetic',
+    category: 'Unik & Simbol',
+    sample: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
+    desc: 'Kumpulan teks Arab indah siap salin: Bismillah, Alhamdulillah, Masya Allah, dan shalawat.',
+  },
 ];
 
 const CATEGORIES = ['Semua Gaya', 'Populer', 'Tebal & Miring', 'Unik & Simbol', 'Gothic & Vintage'] as const;

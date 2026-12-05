@@ -23,6 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'terhubung',
     'random',
     'vintage',
+    'tulisan-kosong',
+    'arab-aesthetic',
   ];
 
   const platformRoutes = [
@@ -52,7 +54,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/emoji',
     '/mahkota',
     '/kaomoji',
+    '/ff',
   ];
+
+  const toolRoutes = ['copas-font', 'penghitung-kata'];
 
   const staticArticleRoutes = [
     'apa-itu-unicode',
@@ -113,6 +118,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const toolEntries: MetadataRoute.Sitemap = toolRoutes.map((route) => ({
+    url: `${baseUrl}/${route}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }));
+
   const mainHubEntries: MetadataRoute.Sitemap = mainHubRoutes.map((route) => ({
     url: `${baseUrl}/${route}`,
     lastModified: new Date(),
@@ -132,6 +144,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...standaloneGameEntries,
     ...symbolEntries,
     ...blogArticleEntries,
+    ...toolEntries,
     ...mainHubEntries,
   ];
 }
