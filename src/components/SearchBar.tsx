@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { searchPages, type SearchResult } from '@/lib/search';
 import type { SearchCategory } from '@/data/searchIndex';
+import { useSound } from '@/lib/sound/SoundContext';
 
 const CATEGORY_ICONS: Record<SearchCategory, LucideIcon> = {
   Generator: Sparkles,
@@ -50,6 +51,7 @@ function HighlightedTitle({ result, query }: { result: SearchResult; query: stri
 
 export function SearchBar() {
   const router = useRouter();
+  const { playSelect } = useSound();
   const listboxId = useId();
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -77,6 +79,7 @@ export function SearchBar() {
   }, []);
 
   const goTo = (url: string) => {
+    playSelect();
     setOpen(false);
     router.push(url);
   };
@@ -194,7 +197,10 @@ export function SearchBar() {
                     >
                       <Link
                         href={result.url}
-                        onClick={() => setOpen(false)}
+                        onClick={() => {
+                          playSelect();
+                          setOpen(false);
+                        }}
                         className={`flex items-center gap-3 px-4 py-3 min-h-[52px] transition-colors ${
                           active
                             ? 'bg-purple-50 dark:bg-purple-500/10'

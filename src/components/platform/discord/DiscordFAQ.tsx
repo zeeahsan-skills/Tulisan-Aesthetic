@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { DISCORD_FAQS } from '@/lib/discord-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function DiscordFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleAccordion = (idx: number) => {
+    if (openIndex !== idx) playOpen();
     setOpenIndex((prev) => (prev === idx ? null : idx));
   };
 

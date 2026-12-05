@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { WHATSAPP_FAQS } from '@/lib/whatsapp-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function WhatsAppFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (index: number) => {
+    if (openIndex !== index) playOpen();
     setOpenIndex(openIndex === index ? null : index);
   };
 

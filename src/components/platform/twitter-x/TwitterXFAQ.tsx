@@ -3,9 +3,11 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function TwitterXFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const faqs = [
     {
@@ -48,7 +50,7 @@ export function TwitterXFAQ() {
             return (
               <div key={idx} className="rounded-2xl border border-slate-200/80 dark:border-purple-900/30 overflow-hidden bg-slate-50/50 dark:bg-slate-950/50">
                 <button
-                  onClick={() => setOpenIndex(isOpen ? null : idx)}
+                  onClick={() => { if (!isOpen) playOpen(); setOpenIndex(isOpen ? null : idx); }}
                   className="w-full p-4 text-left flex items-center justify-between gap-3 font-semibold text-slate-900 dark:text-white text-sm sm:text-base font-poppins"
                 >
                   <span className="flex items-center gap-2.5">

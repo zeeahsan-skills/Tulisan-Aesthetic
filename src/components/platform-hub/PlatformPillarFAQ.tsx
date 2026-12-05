@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { PLATFORM_PILLAR_FAQS } from '@/lib/platform-pillar-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function PlatformPillarFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (index: number) => {
+    if (openIndex !== index) playOpen();
     setOpenIndex(openIndex === index ? null : index);
   };
 

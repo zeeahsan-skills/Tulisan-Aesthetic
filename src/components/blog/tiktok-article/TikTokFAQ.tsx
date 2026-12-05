@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { TIKTOK_ARTICLE_FAQS } from '@/lib/tiktok-article';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export const TikTokFAQ: React.FC = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (idx: number) => {
+    if (openIndex !== idx) playOpen();
     setOpenIndex(openIndex === idx ? null : idx);
   };
 

@@ -18,6 +18,7 @@ import { FIFTY_FONT_STYLES, FontStyle } from '@/lib/unicode-engine';
 import { getFontPageConfig } from '@/lib/font-page-configs';
 import { useZoom } from '@/hooks/useZoom';
 import { ZoomSlider } from '@/components/ZoomSlider';
+import { useSound } from '@/lib/sound/SoundContext';
 
 interface QuickPreset {
   label: string;
@@ -50,6 +51,7 @@ export function FontGenerator({
   quickPresets,
   headerSlot,
 }: FontGeneratorProps) {
+  const { playSelect } = useSound();
   // Load configuration if pageSlug is provided
   const config = pageSlug ? getFontPageConfig(pageSlug) : undefined;
 
@@ -346,7 +348,10 @@ export function FontGenerator({
               return (
                 <button
                   key={cat}
-                  onClick={() => setActiveCategory(cat)}
+                  onClick={() => {
+                    setActiveCategory(cat);
+                    playSelect();
+                  }}
                   className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
                     activeCategory === cat
                       ? 'bg-purple-600 text-white shadow-md shadow-purple-500/20'
@@ -413,7 +418,10 @@ export function FontGenerator({
                       <div className="flex items-center gap-1">
                         {/* Favorite Button */}
                         <button
-                          onClick={() => toggleFavorite(style.id)}
+                          onClick={() => {
+                            toggleFavorite(style.id);
+                            playSelect();
+                          }}
                           title="Simpan Favorit"
                           className="p-1.5 rounded-lg text-slate-400 hover:text-amber-400 dark:hover:text-amber-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
                         >

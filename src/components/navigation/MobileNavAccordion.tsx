@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import { NavItem } from '@/lib/navigation';
 import { Language } from '@/lib/content';
+import { useSound } from '@/lib/sound/SoundContext';
 
 interface MobileNavAccordionProps {
   item: NavItem;
@@ -20,6 +21,7 @@ export function MobileNavAccordion({
   lang,
   onCloseMobileMenu,
 }: MobileNavAccordionProps) {
+  const { playOpen } = useSound();
   const [isExpanded, setIsExpanded] = useState(false);
 
   const label = lang === 'en' ? item.labelEn : item.labelId;
@@ -60,7 +62,10 @@ export function MobileNavAccordion({
           {label}
         </Link>
         <button
-          onClick={() => setIsExpanded(!isExpanded)}
+          onClick={() => {
+            if (!isExpanded) playOpen();
+            setIsExpanded(!isExpanded);
+          }}
           aria-label={`Toggle ${label} sub-items`}
           aria-expanded={isExpanded}
           className="p-2.5 text-slate-500 dark:text-slate-400 hover:text-purple-600 dark:hover:text-pink-400 transition"
