@@ -9,9 +9,30 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { playSound, setSoundGate } from './engine';
+import { playSound, playThemedClick, setSoundGate } from './engine';
+import { getPageTheme, type ClickKind } from './themes';
 
 const STORAGE_KEY = 'ta-sound-enabled';
+
+/**
+ * Classify a click by its nearest meaningful ancestor. Order matters:
+ * tabs and accordion headers are usually <button>s too, so they are
+ * tested before the generic link/button buckets. Selectable cards on
+ * this site are plain elements carrying `cursor-pointer` (symbol/font
+ * grids) or `role="option"` (search suggestions), so those count as
+ * cards once real controls have had their chance.
+ */
+function classifyClickKind(target: Element): ClickKind {
+  if (target.closest('[role="tab"]')) return 'tab';
+  if (target.closest('button[aria-expanded], [aria-expanded][role="button"]')) {
+    return 'accordion';
+  }
+  if (target.closest('a[href]')) return 'link';
+  if (target.closest('[role="option"]')) return 'card';
+  if (target.closest('button, [role="button"]')) return 'button';
+  if (target.closest('[class~="cursor-pointer"]')) return 'card';
+  return 'generic';
+}
 
 interface SoundContextValue {
   /** Whether UI sound effects are enabled. Always false until the user opts in. */
@@ -60,6 +81,42 @@ export function SoundProvider({ children }: { children: React.ReactNode }) {
     } catch {
       // Ignore — sound simply stays OFF, the safe default.
     }
+  }, []);
+
+  // Themed click layer: ONE delegated listener for the whole app,
+  // mounted once here in the root provider (so it survives client-side
+  // route changes and is removed only when the provider unmounts).
+  // Bubble phase + passive: the target's own handlers — including the
+  // ones that play specific sounds — always run first, and we never
+  // interfere with the click itself. The page theme is read from the
+  // live pathname at click time, so every route is covered with no
+  // per-page wiring. When sound is OFF the handler returns before any
+  // classification work, and the engine's gate is checked again inside
+  // playThemedClick — silence is double-locked.
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      if (!enabledRef.current) return;
+      // Primary-button activations only (keyboard clicks report 0 too).
+      if (event.button !== 0) return;
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      // The sound toggle has its own feedback (the confirmation blip).
+      if (target.closest('[data-sound-toggle]')) return;
+      // Typing contexts stay silent — a click that places a caret is
+      // not an "interaction" the user wants narrated.
+      if (target.closest('input, textarea, select, [contenteditable]')) return;
+      // A click that ends a text selection / drag is not a click.
+      const selection = window.getSelection();
+      if (selection && !selection.isCollapsed && selection.toString().trim()) {
+        return;
+      }
+      playThemedClick(
+        getPageTheme(window.location.pathname),
+        classifyClickKind(target),
+      );
+    };
+    document.addEventListener('click', onClick, { passive: true });
+    return () => document.removeEventListener('click', onClick);
   }, []);
 
   const toggle = useCallback(() => {

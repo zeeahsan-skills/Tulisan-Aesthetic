@@ -28,6 +28,7 @@ export function SoundToggle({ variant = 'desktop' }: SoundToggleProps) {
     <span className="group relative inline-flex">
       <button
         type="button"
+        data-sound-toggle
         onClick={toggle}
         aria-label={label}
         aria-pressed={enabled}
