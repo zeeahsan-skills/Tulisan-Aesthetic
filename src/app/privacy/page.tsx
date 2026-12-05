@@ -81,35 +81,35 @@ export default function PrivacyPage() {
           </div>
 
           <section className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               1. Pengantar
             </h2>
             <p>
               Selamat datang di <strong>Tulisan Aesthetic</strong> (www.tulisanaesthethic.site). Kami menghargai privasi Anda dan berkomitmen penuh untuk melindungi data pribadi pengguna. Kebijakan Privasi ini menjelaskan bagaimana kami mengelola informasi saat Anda menggunakan generator font Unicode gratis kami.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               2. Pengolahan Teks & Data Lokal
             </h2>
             <p>
               Semua konversi teks dan pengolahan font Unicode dilakukan secara 100% langsung di peramban (browser) perangkat Anda secara client-side. Teks yang Anda masukkan <strong>TIDAK PERNAH</strong> dikirim, disimpan, atau diproses di server backend kami.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               3. Cookies dan Analytics
             </h2>
             <p>
               Kami dapat menggunakan cookies standar peramban dan analitik anonim (seperti Google Analytics) untuk memahami statistik pengunjung, seperti preferensi bahasa dan halaman yang paling sering dikunjungi. Informasi ini digunakan semata-mata untuk meningkatkan kinerja platform.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               4. Keamanan
             </h2>
             <p>
               Karena situs kami menggunakan protokol HTTPS standar terenkripsi dan tidak meminta pendaftaran akun atau kata sandi, pengalaman Anda di platform kami dijamin aman dan bebas dari pelacakan invasif.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               5. Hubungi Kami
             </h2>
             <p>

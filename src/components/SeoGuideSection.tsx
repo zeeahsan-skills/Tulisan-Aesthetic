@@ -99,7 +99,7 @@ export function SeoGuideSection({ onCopy }: SeoGuideSectionProps) {
             <BookOpen className="w-3.5 h-3.5" />
             Panduan & Informasi Generator
           </span>
-          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
             Panduan Teks Estetik & Edit Nama Aesthetic
           </h2>
           <p className="mt-6 text-base sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-sans">

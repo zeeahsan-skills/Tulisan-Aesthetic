@@ -161,7 +161,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
 
               {/* Introduction Card */}
               <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-4 leading-relaxed">
-                <h2 className="text-2xl font-bold text-white font-poppins">
+                <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
                   Pengantar & Latar Belakang
                 </h2>
                 {richData.introParagraphs.map((paragraph, idx) => (
@@ -174,7 +174,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               {/* Cheatsheet / Reference Table if available */}
               {richData.table && (
                 <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-4">
-                  <h2 className="text-xl font-bold text-white font-poppins flex items-center gap-2">
+                  <h2 className="text-xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
                     <Sparkles className="w-5 h-5 text-purple-400" />
                     Tabel Referensi & Panduan Sintaks
                   </h2>
@@ -211,7 +211,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
                   key={sIdx}
                   className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-5 leading-relaxed"
                 >
-                  <h2 className="text-2xl font-bold text-white font-poppins">
+                  <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
                     {section.heading}
                   </h2>
                   {section.paragraphs.map((para, pIdx) => (
@@ -260,7 +260,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               {/* Copyable Presets Section */}
               {richData.copyablePresets && richData.copyablePresets.length > 0 && (
                 <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2">
+                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
                     <Sparkles className="w-6 h-6 text-purple-400" />
                     Preset & Contoh Teks Siap Salin (1-Klik)
                   </h2>
@@ -301,7 +301,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               {/* Step-by-Step Tutorial */}
               {richData.stepByStep && richData.stepByStep.length > 0 && (
                 <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2">
+                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
                     <ListOrdered className="w-6 h-6 text-purple-400" />
                     Panduan Langkah demi Langkah
                   </h2>
@@ -331,7 +331,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
               {/* FAQ Section */}
               {richData.faqs && richData.faqs.length > 0 && (
                 <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 space-y-5">
-                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2">
+                  <h2 className="text-2xl font-bold text-white font-poppins flex items-center gap-2 heading-gradient-soft-bright">
                     <HelpCircle className="w-6 h-6 text-purple-400" />
                     Pertanyaan yang Sering Diajukan (FAQ)
                   </h2>
@@ -379,7 +379,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
           ) : (
             /* Fallback generic layout if no rich data */
             <div className="p-6 sm:p-8 rounded-3xl bg-slate-900 border border-slate-800 text-slate-300 space-y-6 leading-relaxed">
-              <h2 className="text-2xl font-bold text-white font-poppins">
+              <h2 className="text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
                 Pengantar & Panduan Lengkap
               </h2>
               <p>{post.description}</p>

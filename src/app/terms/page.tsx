@@ -81,35 +81,35 @@ export default function TermsPage() {
           </div>
 
           <section className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               1. Penerimaan Ketentuan
             </h2>
             <p>
               Dengan mengakses dan menggunakan situs <strong>Tulisan Aesthetic</strong>, Anda menyetujui untuk terikat oleh Syarat dan Ketentuan penggunaan ini. Jika Anda tidak menyetujui ketentuan ini, mohon untuk tidak melanjutkan penggunaan platform.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               2. Penggunaan Layanan Free & Personal Use
             </h2>
             <p>
               Seluruh alat generator font Unicode, simbol, dan nickname di Tulisan Aesthetic disediakan secara <strong>100% gratis</strong> untuk penggunaan pribadi mau pun komersial di platform media sosial seperti Instagram, TikTok, WhatsApp, Discord, Free Fire, Mobile Legends, dan lainnya.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               3. Hak Kekayaan Intelektual
             </h2>
             <p>
               Karakter font yang dihasilkan berasal dari standar internasional <strong>Unicode Consortium</strong>. Tulisan Aesthetic tidak mengklaim hak cipta atas simbol Unicode publik tersebut. Namun, desain antarmuka, aset visual, dan kode sumber situs merupakan hak milik Tulisan Aesthetic.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               4. Perilaku Pengguna
             </h2>
             <p>
               Pengguna dilarang memanfaatkan font buatan situs kami untuk tindakan pelecehan, penipuan, spamming, ujaran kebencian, atau aktivitas ilegal yang melanggar hukum Republik Indonesia.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               5. Perubahan Layanan
             </h2>
             <p>

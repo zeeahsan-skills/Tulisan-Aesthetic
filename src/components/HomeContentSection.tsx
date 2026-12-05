@@ -104,7 +104,7 @@ export function HomeContentSection() {
               <BookOpen className="w-3.5 h-3.5" />
               Mengenal Tulisan Aesthetic
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
               Apa Itu Tulisan Aesthetic dan Font Aesthetic?
             </h2>
           </div>
@@ -138,7 +138,7 @@ export function HomeContentSection() {
               <Shapes className="w-3.5 h-3.5" />
               Panduan Kategori Font
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
               Panduan Memilih Font Aesthetic Sesuai Kebutuhan
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -183,7 +183,7 @@ export function HomeContentSection() {
               <PenLine className="w-3.5 h-3.5" />
               Contoh Siap Pakai
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
               Contoh Tulisan Aesthetic Siap Pakai untuk Bio &amp; Nickname
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -223,7 +223,7 @@ export function HomeContentSection() {
               <Lightbulb className="w-3.5 h-3.5" />
               Tips dari Pengalaman
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
               Tips Membuat Tulisan Font Keren yang Tetap Mudah Dibaca
             </h2>
           </div>

@@ -39,7 +39,7 @@ export function DiscordFAQ() {
             <HelpCircle className="w-4 h-4" />
             <span>Pertanyaan Umum (FAQ)</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Pertanyaan seputar{' '}
             <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-indigo-400 bg-clip-text text-transparent">
               Discord Font Generator

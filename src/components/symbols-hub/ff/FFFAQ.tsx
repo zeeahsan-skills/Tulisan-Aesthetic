@@ -61,7 +61,7 @@ export function FFFAQ() {
             <HelpCircle className="w-4 h-4" />
             Pertanyaan Umum
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins">FAQ Simbol FF</h2>
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">FAQ Simbol FF</h2>
           <p className="text-slate-400 text-sm sm:text-base">
             Jawaban seputar simbol nickname Free Fire dan cara memakainya dengan aman.
           </p>

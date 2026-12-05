@@ -43,7 +43,7 @@ export const KaomojiRelatedPages: React.FC = () => {
     <section className="py-16 bg-slate-900 text-white relative border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Halaman Simbol & Generator Terkait
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

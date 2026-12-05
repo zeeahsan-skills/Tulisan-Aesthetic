@@ -46,7 +46,7 @@ export function UnicodeExplanation() {
             <Cpu className="w-3.5 h-3.5" />
             Edukasi Standar Unicode
           </span>
-          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Cara Kerja Generator Tulisan Aesthetic
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">

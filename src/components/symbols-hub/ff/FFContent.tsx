@@ -34,7 +34,7 @@ export function FFUses() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold mb-4">
             Panduan Penggunaan
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Cara Pakai Simbol FF di Free Fire
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
@@ -114,7 +114,7 @@ export function FFExamples({ onCopy }: FFExamplesProps) {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-semibold mb-4">
             Inspirasi Siap Pakai
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Contoh Nickname FF Bersimbol
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
@@ -199,7 +199,7 @@ export function FFRelated() {
     <section className="py-16 bg-slate-950 text-white relative border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">
             Halaman Simbol Terkait
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

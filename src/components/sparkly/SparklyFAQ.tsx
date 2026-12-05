@@ -73,7 +73,7 @@ export function SparklyFAQ() {
             <HelpCircle className="w-4 h-4" />
             <span>Pertanyaan Umum</span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             FAQ Sparkly Font Generator
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

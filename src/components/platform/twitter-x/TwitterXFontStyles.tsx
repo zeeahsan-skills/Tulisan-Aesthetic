@@ -25,7 +25,7 @@ export function TwitterXFontStyles({ onCopy }: TwitterXFontStylesProps) {
           <span className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-300">
             Rekomendasi Gaya Twitter / X
           </span>
-          <h2 className="mt-3 text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="mt-3 text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Variasi Style Font Terbaik untuk Twitter (X)
           </h2>
           <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400">

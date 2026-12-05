@@ -16,7 +16,7 @@ export const PopularArticles: React.FC = () => {
           <div className="p-2 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-400">
             <TrendingUp className="w-5 h-5" />
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 heading-gradient-soft-bright">
             Trending & Popular Articles
           </h2>
         </div>

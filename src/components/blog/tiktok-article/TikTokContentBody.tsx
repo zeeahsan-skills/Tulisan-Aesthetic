@@ -22,7 +22,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
     <article className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-12">
       {/* Section 1: Apa itu Font TikTok? */}
       <section id="1-apa-itu-font-tiktok" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <Video className="w-6 h-6 text-cyan-400 shrink-0" />
           <span>1. Apa itu Font TikTok?</span>
         </h2>
@@ -61,7 +61,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 2: Cara Kerja Unicode di TikTok */}
       <section id="2-cara-kerja-unicode-di-tiktok" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           2. Cara Kerja Unicode di TikTok
         </h2>
         <p>
@@ -121,7 +121,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 3: Cara Membuat Font TikTok */}
       <section id="3-cara-membuat-font-tiktok" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           3. Cara Membuat Font TikTok
         </h2>
         <p>
@@ -149,7 +149,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 4: Font Terbaik untuk Bio TikTok */}
       <section id="4-font-terbaik-untuk-bio-tiktok" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <Sparkles className="w-5 h-5 text-pink-400" />
           <span>4. Font Terbaik untuk Bio TikTok</span>
         </h2>
@@ -192,7 +192,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 5: Font untuk Username */}
       <section id="5-font-untuk-username" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <UserCheck className="w-5 h-5 text-cyan-400" />
           <span>5. Font untuk Username</span>
         </h2>
@@ -219,7 +219,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 6: Font untuk Caption */}
       <section id="6-font-untuk-caption" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           6. Font untuk Caption
         </h2>
         <p>
@@ -236,7 +236,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 7: Font untuk Komentar */}
       <section id="7-font-untuk-komentar" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <MessageSquare className="w-5 h-5 text-pink-400" />
           <span>7. Font untuk Komentar</span>
         </h2>
@@ -247,7 +247,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 8: Apakah Semua Font Didukung? */}
       <section id="8-apakah-semua-font-didukung" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           8. Apakah Semua Font Didukung?
         </h2>
         <p>
@@ -297,7 +297,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 9: Tips Memilih Font yang Mudah Dibaca */}
       <section id="9-tips-memilih-font-yang-mudah-dibaca" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           9. Tips Memilih Font yang Mudah Dibaca
         </h2>
         <p>
@@ -319,7 +319,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 10: Kesalahan yang Harus Dihindari */}
       <section id="10-kesalahan-yang-harus-dihindari" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           10. Kesalahan yang Harus Dihindari
         </h2>
         <div className="my-6 p-4 rounded-2xl bg-amber-950/40 border border-amber-500/30 flex gap-3 text-xs sm:text-sm">
@@ -343,7 +343,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
 
       {/* Section 11: FAQ */}
       <section id="11-faq" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           11. FAQ (Pertanyaan Umum)
         </h2>
         <p>

@@ -22,7 +22,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
     <article className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-12">
       {/* Section 1: Apa itu Font WhatsApp? */}
       <section id="1-apa-itu-font-whatsapp" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <MessageCircle className="w-6 h-6 text-emerald-400 shrink-0" />
           <span>1. Apa itu Font WhatsApp?</span>
         </h2>
@@ -66,7 +66,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 2: Bagaimana Unicode Bekerja? */}
       <section id="2-bagaimana-unicode-bekerja" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           2. Bagaimana Unicode Bekerja?
         </h2>
         <p>
@@ -126,7 +126,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 3: Cara Membuat Font WhatsApp */}
       <section id="3-cara-membuat-font-whatsapp" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           3. Cara Membuat Font WhatsApp
         </h2>
         <p>
@@ -165,7 +165,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 4: Font untuk Nama Profil */}
       <section id="4-font-untuk-nama-profil" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <UserCheck className="w-5 h-5 text-emerald-400" />
           <span>4. Font untuk Nama Profil</span>
         </h2>
@@ -208,7 +208,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 5: Font untuk Bio */}
       <section id="5-font-untuk-bio" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           5. Font untuk Bio
         </h2>
         <p>
@@ -226,7 +226,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 6: Font untuk Status */}
       <section id="6-font-untuk-status" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           6. Font untuk Status
         </h2>
         <p>
@@ -236,7 +236,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 7: Font untuk Pesan */}
       <section id="7-font-untuk-pesan" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           7. Font untuk Pesan
         </h2>
         <p>
@@ -246,7 +246,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 8: Apakah Semua Perangkat Mendukung? */}
       <section id="8-apakah-semua-perangkat-mendukung" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <Smartphone className="w-5 h-5 text-emerald-400" />
           <span>8. Apakah Semua Perangkat Mendukung?</span>
         </h2>
@@ -300,7 +300,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 9: Tips Memilih Font yang Mudah Dibaca */}
       <section id="9-tips-memilih-font-yang-mudah-dibaca" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           9. Tips Memilih Font yang Mudah Dibaca
         </h2>
         <p>
@@ -322,7 +322,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 10: Kesalahan yang Harus Dihindari */}
       <section id="10-kesalahan-yang-harus-dihindari" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           10. Kesalahan yang Harus Dihindari
         </h2>
         <div className="my-6 p-4 rounded-2xl bg-amber-950/40 border border-amber-500/30 flex gap-3 text-xs sm:text-sm">
@@ -346,7 +346,7 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
 
       {/* Section 11: FAQ */}
       <section id="11-faq" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           11. FAQ (Pertanyaan Umum)
         </h2>
         <p>

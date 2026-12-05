@@ -36,7 +36,7 @@ export function PlatformOverview() {
           <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400">
             Platform Typography Overview
           </span>
-          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Mengapa Tipografi Media Sosial Penting?
           </h2>
           <p className="mt-4 text-base text-slate-600 dark:text-slate-400 leading-relaxed">

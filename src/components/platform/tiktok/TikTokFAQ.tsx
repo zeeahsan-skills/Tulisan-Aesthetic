@@ -22,7 +22,7 @@ export function TikTokFAQ() {
             <HelpCircle className="w-3.5 h-3.5" />
             Tanya Jawab Umum
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             FAQ TikTok Font{' '}
             <span className="bg-gradient-to-r from-cyan-500 via-pink-500 to-rose-500 bg-clip-text text-transparent">
               Generator

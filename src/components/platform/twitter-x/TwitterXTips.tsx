@@ -12,7 +12,7 @@ export function TwitterXTips() {
             <Lightbulb className="w-6 h-6" />
           </div>
           <div>
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Tips Menggunakan Font Aesthetic di Twitter / X
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">

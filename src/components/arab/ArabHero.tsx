@@ -216,7 +216,7 @@ export function ArabHero({ onCopy }: ArabHeroProps) {
               className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-purple-900/40 shadow-lg"
             >
               <div className="flex items-baseline justify-between gap-3 flex-wrap">
-                <h2 className="text-lg font-bold text-slate-900 dark:text-white font-poppins">
+                <h2 className="text-lg font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                   {phrase.latin}
                 </h2>
                 <span className="text-xs text-slate-500 dark:text-slate-400 italic">
