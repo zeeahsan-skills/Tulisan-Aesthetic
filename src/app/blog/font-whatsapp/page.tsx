@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog/font-whatsapp',
+    canonical: 'https://www.tulisanaesthethic.site/blog/font-whatsapp',
   },
   openGraph: {
     title: 'Font WhatsApp Aesthetic - Teks Tebal & Miring',
     description:
       'Pelajari cara menggunakan Unicode untuk membuat tulisan keren di WhatsApp, mulai dari nama profil, bio, status, hingga pesan.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-whatsapp',
+    url: 'https://www.tulisanaesthethic.site/blog/font-whatsapp',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
@@ -48,19 +48,19 @@ export default function WhatsAppArticlePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font WhatsApp Guide',
-        item: 'https://tulisan-aesthetic.vercel.app/blog/font-whatsapp',
+        item: 'https://www.tulisanaesthethic.site/blog/font-whatsapp',
       },
     ],
   };
@@ -71,23 +71,23 @@ export default function WhatsAppArticlePage() {
     headline: 'Font WhatsApp Aesthetic - Teks Tebal & Miring',
     description:
       'Pelajari cara menggunakan Unicode untuk membuat tulisan keren di WhatsApp, mulai dari nama profil, bio, status, hingga pesan.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-whatsapp',
+    url: 'https://www.tulisanaesthethic.site/blog/font-whatsapp',
     author: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': 'https://tulisan-aesthetic.vercel.app/blog/font-whatsapp',
+      '@id': 'https://www.tulisanaesthethic.site/blog/font-whatsapp',
     },
   };
 

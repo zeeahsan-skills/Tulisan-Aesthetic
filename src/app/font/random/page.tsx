@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/random',
+    canonical: 'https://www.tulisanaesthethic.site/font/random',
   },
   openGraph: {
     title: 'Font Random - Mix Styles & Symbols',
     description:
       'Random font mixer: campur gaya font & simbol acak untuk nama unik. Klik sampai dapat yang pas.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/random',
+    url: 'https://www.tulisanaesthethic.site/font/random',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function RandomPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Random & Acak Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/random',
+        item: 'https://www.tulisanaesthethic.site/font/random',
       },
     ],
   };

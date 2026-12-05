@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const articleUrl = `https://tulisan-aesthetic.vercel.app/blog/${post.slug}`;
+  const articleUrl = `https://www.tulisanaesthethic.site/blog/${post.slug}`;
 
   return {
     title: post.title,
@@ -75,19 +75,19 @@ export default async function DynamicBlogArticlePage({ params }: PageProps) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: post.title,
-        item: `https://tulisan-aesthetic.vercel.app/blog/${post.slug}`,
+        item: `https://www.tulisanaesthethic.site/blog/${post.slug}`,
       },
     ],
   };
@@ -97,23 +97,23 @@ export default async function DynamicBlogArticlePage({ params }: PageProps) {
     '@type': 'Article',
     headline: post.title,
     description: post.description,
-    url: `https://tulisan-aesthetic.vercel.app/blog/${post.slug}`,
+    url: `https://www.tulisanaesthethic.site/blog/${post.slug}`,
     author: {
       '@type': 'Organization',
       name: post.author,
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://tulisan-aesthetic.vercel.app/blog/${post.slug}`,
+      '@id': `https://www.tulisanaesthethic.site/blog/${post.slug}`,
     },
   };
 

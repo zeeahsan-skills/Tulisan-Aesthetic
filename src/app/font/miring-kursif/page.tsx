@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/miring-kursif',
+    canonical: 'https://www.tulisanaesthethic.site/font/miring-kursif',
   },
   openGraph: {
     title: 'Font Miring & Kursif - Tulisan Sambung',
     description:
       'Converter tulisan miring & kursif aesthetic. Buat teks sambung elegan untuk caption dan bio dalam sekali klik.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/miring-kursif',
+    url: 'https://www.tulisanaesthethic.site/font/miring-kursif',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -48,19 +48,19 @@ export default function FontMiringKursifPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Miring & Kursif Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/miring-kursif',
+        item: 'https://www.tulisanaesthethic.site/font/miring-kursif',
       },
     ],
   };

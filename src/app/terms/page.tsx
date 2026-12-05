@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Syarat dan ketentuan penggunaan layanan generator font online Tulisan Aesthetic. Ketahui hak dan kewajiban pengguna di sini.',
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/terms',
+    canonical: 'https://www.tulisanaesthethic.site/terms',
   },
   openGraph: {
     title: 'Syarat & Ketentuan - Tulisan Aesthetic',
     description:
       'Syarat dan ketentuan penggunaan layanan generator font online Tulisan Aesthetic. Ketahui hak dan kewajiban pengguna di sini.',
-    url: 'https://tulisan-aesthetic.vercel.app/terms',
+    url: 'https://www.tulisanaesthethic.site/terms',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -38,13 +38,13 @@ export default function TermsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Syarat & Ketentuan',
-        item: 'https://tulisan-aesthetic.vercel.app/terms',
+        item: 'https://www.tulisanaesthethic.site/terms',
       },
     ],
   };

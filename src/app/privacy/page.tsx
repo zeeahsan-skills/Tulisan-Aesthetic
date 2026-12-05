@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Kebijakan privasi platform Tulisan Aesthetic mengenai komitmen perlindungan data dan keamanan pengguna saat memakai generator font.',
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/privacy',
+    canonical: 'https://www.tulisanaesthethic.site/privacy',
   },
   openGraph: {
     title: 'Kebijakan Privasi - Tulisan Aesthetic',
     description:
       'Kebijakan privasi platform Tulisan Aesthetic mengenai komitmen perlindungan data dan keamanan pengguna saat memakai generator font.',
-    url: 'https://tulisan-aesthetic.vercel.app/privacy',
+    url: 'https://www.tulisanaesthethic.site/privacy',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -38,13 +38,13 @@ export default function PrivacyPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Kebijakan Privasi',
-        item: 'https://tulisan-aesthetic.vercel.app/privacy',
+        item: 'https://www.tulisanaesthethic.site/privacy',
       },
     ],
   };
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
               1. Pengantar
             </h2>
             <p>
-              Selamat datang di <strong>Tulisan Aesthetic</strong> (tulisan-aesthetic.vercel.app). Kami menghargai privasi Anda dan berkomitmen penuh untuk melindungi data pribadi pengguna. Kebijakan Privasi ini menjelaskan bagaimana kami mengelola informasi saat Anda menggunakan generator font Unicode gratis kami.
+              Selamat datang di <strong>Tulisan Aesthetic</strong> (www.tulisanaesthethic.site). Kami menghargai privasi Anda dan berkomitmen penuh untuk melindungi data pribadi pengguna. Kebijakan Privasi ini menjelaskan bagaimana kami mengelola informasi saat Anda menggunakan generator font Unicode gratis kami.
             </p>
 
             <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">

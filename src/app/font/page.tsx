@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font',
+    canonical: 'https://www.tulisanaesthethic.site/font',
   },
   openGraph: {
     title: 'Ubah Font Aesthetic - Direktori 18+ Gaya Tulisan Keren',
     description:
       'Web font aesthetic untuk ubah font biasa jadi 18+ gaya tulisan unik: tebal, kursif, gothic, bubble & glitch. Salin instan gratis tanpa aplikasi.',
-    url: 'https://tulisan-aesthetic.vercel.app/font',
+    url: 'https://www.tulisanaesthethic.site/font',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,13 +46,13 @@ export default function FontHubPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
     ],
   };
@@ -63,7 +63,7 @@ export default function FontHubPage() {
     name: 'Direktori Font Generator Aesthetic',
     description:
       'Katalog lengkap 18+ gaya tulisan aesthetic berbasis standar karakter Unicode resmi.',
-    url: 'https://tulisan-aesthetic.vercel.app/font',
+    url: 'https://www.tulisanaesthethic.site/font',
   };
 
   const faqSchema = {

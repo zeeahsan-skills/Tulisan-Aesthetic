@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/game',
+    canonical: 'https://www.tulisanaesthethic.site/game',
   },
   openGraph: {
     title: 'Nickname Game Aesthetic - FF, PUBG, ML & Valorant',
     description:
       'Buat nickname game aesthetic untuk Free Fire, PUBG Mobile, MLBB, Valorant, Roblox & CODM dengan simbol keren.',
-    url: 'https://tulisan-aesthetic.vercel.app/game',
+    url: 'https://www.tulisanaesthethic.site/game',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -49,13 +49,13 @@ export default function GamePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Gaming Nickname Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
     ],
   };
@@ -78,37 +78,37 @@ export default function GamePage() {
     '@type': 'CollectionPage',
     name: 'Esports Gaming Nickname Generators Hub',
     description: 'Central hub for Free Fire, PUBG Mobile, Mobile Legends, Roblox, and COD Mobile nickname generators.',
-    url: 'https://tulisan-aesthetic.vercel.app/game',
+    url: 'https://www.tulisanaesthethic.site/game',
     mainEntity: [
       {
         '@type': 'ItemPage',
         name: 'Free Fire Name Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/free-fire',
+        url: 'https://www.tulisanaesthethic.site/free-fire',
       },
       {
         '@type': 'ItemPage',
         name: 'PUBG Mobile Name Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/pubg-mobile',
+        url: 'https://www.tulisanaesthethic.site/pubg-mobile',
       },
       {
         '@type': 'ItemPage',
         name: 'Mobile Legends Name Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/mobile-legends',
+        url: 'https://www.tulisanaesthethic.site/mobile-legends',
       },
       {
         '@type': 'ItemPage',
         name: 'Roblox Username Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/roblox',
+        url: 'https://www.tulisanaesthethic.site/roblox',
       },
       {
         '@type': 'ItemPage',
         name: 'COD Mobile Name Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/cod-mobile',
+        url: 'https://www.tulisanaesthethic.site/cod-mobile',
       },
       {
         '@type': 'ItemPage',
         name: 'Valorant Nickname Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/valorant',
+        url: 'https://www.tulisanaesthethic.site/valorant',
       },
     ],
   };

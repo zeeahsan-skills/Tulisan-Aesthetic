@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/gelembung',
+    canonical: 'https://www.tulisanaesthethic.site/font/gelembung',
   },
   openGraph: {
     title: 'Bubble Font Generator - Tulisan Gelembung Aesthetic',
     description:
       'Bubble text generator: ubah huruf jadi teks gelembung aesthetic untuk bio & grup chat.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/gelembung',
+    url: 'https://www.tulisanaesthethic.site/font/gelembung',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function BubblePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Bubble Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/gelembung',
+        item: 'https://www.tulisanaesthethic.site/font/gelembung',
       },
     ],
   };

@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/kotak',
+    canonical: 'https://www.tulisanaesthethic.site/font/kotak',
   },
   openGraph: {
     title: 'Font Kotak Generator - Converter Tulisan Square Unicode',
     description:
       'Square font generator: ubah teks jadi huruf kotak aesthetic untuk nickname game & bio.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/kotak',
+    url: 'https://www.tulisanaesthethic.site/font/kotak',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function KotakPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Kotak Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/kotak',
+        item: 'https://www.tulisanaesthethic.site/font/kotak',
       },
     ],
   };

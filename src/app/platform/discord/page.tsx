@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/discord',
+    canonical: 'https://www.tulisanaesthethic.site/platform/discord',
   },
   openGraph: {
     title: 'Font Discord Aesthetic - Nickname & Chat Keren',
     description:
       'Generator font Discord aesthetic: ubah teks bio, nickname & chat server dengan gaya Unicode unik dan format Markdown keren.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/discord',
+    url: 'https://www.tulisanaesthethic.site/platform/discord',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function DiscordPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Media Sosial',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Discord Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/discord',
+        item: 'https://www.tulisanaesthethic.site/platform/discord',
       },
     ],
   };

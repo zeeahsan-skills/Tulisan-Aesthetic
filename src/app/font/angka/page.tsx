@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/angka',
+    canonical: 'https://www.tulisanaesthethic.site/font/angka',
   },
   openGraph: {
     title: 'Generator Angka Keren - Converter Numbers Unicode Aesthetic',
     description:
       'Generator angka keren Unicode untuk nickname & bio. Ubah angka biasa jadi gaya aesthetic instan.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/angka',
+    url: 'https://www.tulisanaesthethic.site/font/angka',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function AngkaPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Generator Angka Keren',
-        item: 'https://tulisan-aesthetic.vercel.app/font/angka',
+        item: 'https://www.tulisanaesthethic.site/font/angka',
       },
     ],
   };

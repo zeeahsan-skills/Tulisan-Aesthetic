@@ -34,13 +34,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app',
+    canonical: 'https://www.tulisanaesthethic.site',
   },
   openGraph: {
     title: 'Tulisan Aesthetic — Generator Teks & Edit Nama Keren',
     description:
       'Aesthetic text generator gratis Indonesia. Ubah ketikan biasa & edit nama aesthetic jadi tulisan keren Unicode untuk bio IG, TikTok, WA & nickname.',
-    url: 'https://tulisan-aesthetic.vercel.app',
+    url: 'https://www.tulisanaesthethic.site',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -68,7 +68,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Tulisan Aesthetic',
-    url: 'https://tulisan-aesthetic.vercel.app',
+    url: 'https://www.tulisanaesthethic.site',
   };
 
   // Organization Schema JSON-LD
@@ -76,8 +76,8 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Tulisan Aesthetic',
-    url: 'https://tulisan-aesthetic.vercel.app',
-    logo: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+    url: 'https://www.tulisanaesthethic.site',
+    logo: 'https://www.tulisanaesthethic.site/favicon.ico',
     sameAs: [
       'https://facebook.com/tulisanaesthetic',
       'https://instagram.com/tulisanaesthetic',

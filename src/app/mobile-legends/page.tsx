@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/mobile-legends',
+    canonical: 'https://www.tulisanaesthethic.site/mobile-legends',
   },
   openGraph: {
     title: 'Nickname ML Aesthetic - Nama Squad Keren',
     description:
       'Buat nama squad & akun Mobile Legends (MLBB) keren aesthetic dengan simbol mahkota, petir, bintang, dan font pro player.',
-    url: 'https://tulisan-aesthetic.vercel.app/mobile-legends',
+    url: 'https://www.tulisanaesthethic.site/mobile-legends',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -43,19 +43,19 @@ export default function MobileLegendsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nicknames',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Mobile Legends Name Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/mobile-legends',
+        item: 'https://www.tulisanaesthethic.site/mobile-legends',
       },
     ],
   };

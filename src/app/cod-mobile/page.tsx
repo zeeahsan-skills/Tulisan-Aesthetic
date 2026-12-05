@@ -13,13 +13,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/cod-mobile',
+    canonical: 'https://www.tulisanaesthethic.site/cod-mobile',
   },
   openGraph: {
     title: 'COD Mobile Name Generator - Generator Nickname CODM Keren',
     description:
       'Buat nickname Call of Duty Mobile (CODM) keren dengan tag clan, operator, tengkorak, dan font military 100% gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/cod-mobile',
+    url: 'https://www.tulisanaesthethic.site/cod-mobile',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -42,19 +42,19 @@ export default function CodMobilePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nicknames',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'COD Mobile Name Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/cod-mobile',
+        item: 'https://www.tulisanaesthethic.site/cod-mobile',
       },
     ],
   };

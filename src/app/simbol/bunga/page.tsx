@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/bunga',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/bunga',
   },
   openGraph: {
     title: 'Simbol Bunga Aesthetic - Copy Paste 150+',
     description:
       '150+ simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/bunga',
+    url: 'https://www.tulisanaesthethic.site/simbol/bunga',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function FlowerSymbolsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Flower Symbols (Simbol Bunga)',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/bunga',
+        item: 'https://www.tulisanaesthethic.site/simbol/bunga',
       },
     ],
   };

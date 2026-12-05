@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/mahkota',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/mahkota',
   },
   openGraph: {
     title: 'Simbol Mahkota Aesthetic - Copy Paste 150+',
     description:
       '150+ simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/mahkota',
+    url: 'https://www.tulisanaesthethic.site/simbol/mahkota',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function CrownSymbolsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Crown Symbols (Simbol Mahkota)',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/mahkota',
+        item: 'https://www.tulisanaesthethic.site/simbol/mahkota',
       },
     ],
   };

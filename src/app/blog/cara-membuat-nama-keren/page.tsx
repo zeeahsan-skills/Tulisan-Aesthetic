@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog/cara-membuat-nama-keren',
+    canonical: 'https://www.tulisanaesthethic.site/blog/cara-membuat-nama-keren',
   },
   openGraph: {
     title: 'Cara Membuat Nama Keren Aesthetic untuk Game & Sosmed',
     description:
       'Cara membuat nama keren aesthetic untuk IG, TikTok, WA & game. Tips memilih font Unicode dan simbol yang cocok.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/cara-membuat-nama-keren',
+    url: 'https://www.tulisanaesthethic.site/blog/cara-membuat-nama-keren',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
@@ -48,19 +48,19 @@ export default function CoolNamesArticlePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Cara Membuat Nama Keren',
-        item: 'https://tulisan-aesthetic.vercel.app/blog/cara-membuat-nama-keren',
+        item: 'https://www.tulisanaesthethic.site/blog/cara-membuat-nama-keren',
       },
     ],
   };
@@ -71,23 +71,23 @@ export default function CoolNamesArticlePage() {
     headline: 'Cara Membuat Nama Keren Aesthetic untuk Game & Sosmed',
     description:
       'Cara membuat nama keren aesthetic untuk IG, TikTok, WA & game. Tips memilih font Unicode dan simbol yang cocok.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/cara-membuat-nama-keren',
+    url: 'https://www.tulisanaesthethic.site/blog/cara-membuat-nama-keren',
     author: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': 'https://tulisan-aesthetic.vercel.app/blog/cara-membuat-nama-keren',
+      '@id': 'https://www.tulisanaesthethic.site/blog/cara-membuat-nama-keren',
     },
   };
 

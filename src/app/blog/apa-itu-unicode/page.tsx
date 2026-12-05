@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog/apa-itu-unicode',
+    canonical: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
   },
   openGraph: {
     title: 'Apa itu Unicode? Panduan Lengkap Font Aesthetic',
     description:
       'Panduan lengkap Unicode: cara kerja, sejarah, perbedaan dengan ASCII, dan mengapa dipakai untuk membuat tulisan aesthetic.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/apa-itu-unicode',
+    url: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
@@ -48,19 +48,19 @@ export default function UnicodeArticlePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Unicode Guide',
-        item: 'https://tulisan-aesthetic.vercel.app/blog/apa-itu-unicode',
+        item: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
       },
     ],
   };
@@ -71,23 +71,23 @@ export default function UnicodeArticlePage() {
     headline: 'Apa itu Unicode? Panduan Lengkap Font Aesthetic',
     description:
       'Panduan lengkap Unicode: cara kerja, sejarah, perbedaan dengan ASCII, dan mengapa dipakai untuk membuat tulisan aesthetic.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/apa-itu-unicode',
+    url: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
     author: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': 'https://tulisan-aesthetic.vercel.app/blog/apa-itu-unicode',
+      '@id': 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
     },
   };
 

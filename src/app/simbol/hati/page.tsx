@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/hati',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/hati',
   },
   openGraph: {
     title: 'Simbol Hati Aesthetic - Copy Paste 150+',
     description:
       '150+ simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/hati',
+    url: 'https://www.tulisanaesthethic.site/simbol/hati',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -50,19 +50,19 @@ export default function HeartSymbolsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Heart Symbols (Simbol Hati)',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/hati',
+        item: 'https://www.tulisanaesthethic.site/simbol/hati',
       },
     ],
   };

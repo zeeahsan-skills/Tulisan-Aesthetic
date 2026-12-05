@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/bintang',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/bintang',
   },
   openGraph: {
     title: 'Simbol Bintang Aesthetic - Copy Paste 150+',
     description:
       '150+ simbol bintang aesthetic ★ ☆ ✦ ✧ ✨ untuk bio Instagram, TikTok, WhatsApp, Discord & game. Klik sekali untuk copy paste instan.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/bintang',
+    url: 'https://www.tulisanaesthethic.site/simbol/bintang',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function StarSymbolsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Star Symbols (Simbol Bintang)',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/bintang',
+        item: 'https://www.tulisanaesthethic.site/simbol/bintang',
       },
     ],
   };

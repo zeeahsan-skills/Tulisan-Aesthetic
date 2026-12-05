@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/free-fire',
+    canonical: 'https://www.tulisanaesthethic.site/free-fire',
   },
   openGraph: {
     title: 'Free Fire Stylish Name Generator - Generator Nama FF Keren',
     description:
       'Generator nama Free Fire (FF) keren & estetik terbaik di Indonesia. Buat nickname pro player dengan simbol sayap, mahkota & font Unicode 100% gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/free-fire',
+    url: 'https://www.tulisanaesthethic.site/free-fire',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function FreeFirePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nicknames',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Free Fire Name Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/free-fire',
+        item: 'https://www.tulisanaesthethic.site/free-fire',
       },
     ],
   };

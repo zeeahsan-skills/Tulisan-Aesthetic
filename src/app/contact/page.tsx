@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Hubungi tim Tulisan Aesthetic jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/contact',
+    canonical: 'https://www.tulisanaesthethic.site/contact',
   },
   openGraph: {
     title: 'Hubungi Kami - Tulisan Aesthetic',
     description:
       'Hubungi tim Tulisan Aesthetic jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
-    url: 'https://tulisan-aesthetic.vercel.app/contact',
+    url: 'https://www.tulisanaesthethic.site/contact',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -38,13 +38,13 @@ export default function ContactPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Hubungi Kami',
-        item: 'https://tulisan-aesthetic.vercel.app/contact',
+        item: 'https://www.tulisanaesthethic.site/contact',
       },
     ],
   };

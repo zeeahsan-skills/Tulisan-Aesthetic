@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/tiktok',
+    canonical: 'https://www.tulisanaesthethic.site/platform/tiktok',
   },
   openGraph: {
     title: 'Font TikTok Aesthetic - Caption & Bio FYP',
     description:
       'Buat caption & bio TikTok aesthetic dengan font Unicode keren. Tingkatkan tampilan profil agar FYP-ready.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/tiktok',
+    url: 'https://www.tulisanaesthethic.site/platform/tiktok',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function TikTokPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Media Sosial',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'TikTok Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/tiktok',
+        item: 'https://www.tulisanaesthethic.site/platform/tiktok',
       },
     ],
   };

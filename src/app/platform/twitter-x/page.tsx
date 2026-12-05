@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/twitter-x',
+    canonical: 'https://www.tulisanaesthethic.site/platform/twitter-x',
   },
   openGraph: {
     title: 'Font Twitter / X Aesthetic - Display Name Keren',
     description:
       'Generator font Twitter / X: ubah teks biasa jadi font Unicode estetik untuk Bio, Tweet, Username & Display Name 100% gratis secara instan.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/twitter-x',
+    url: 'https://www.tulisanaesthethic.site/platform/twitter-x',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -44,19 +44,19 @@ export default function TwitterXPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platforms',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Twitter X Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/twitter-x',
+        item: 'https://www.tulisanaesthethic.site/platform/twitter-x',
       },
     ],
   };

@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/pubg-mobile',
+    canonical: 'https://www.tulisanaesthethic.site/pubg-mobile',
   },
   openGraph: {
     title: 'PUBG Mobile Name Generator - Generator Nama PUBG Keren',
     description:
       'Buat nickname PUBG Mobile keren, gaya militer, clan tag, dan simbol Jepang aesthetic secara instan dan gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/pubg-mobile',
+    url: 'https://www.tulisanaesthethic.site/pubg-mobile',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -43,19 +43,19 @@ export default function PubgMobilePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nicknames',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'PUBG Mobile Name Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/pubg-mobile',
+        item: 'https://www.tulisanaesthethic.site/pubg-mobile',
       },
     ],
   };

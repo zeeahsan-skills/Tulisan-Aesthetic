@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/sparkly',
+    canonical: 'https://www.tulisanaesthethic.site/font/sparkly',
   },
   openGraph: {
     title: 'Sparkly Font Generator - Tulisan Berkilau Aesthetic',
     description:
       'Sparkly font generator: tulisan berkilau glitter aesthetic untuk bio Instagram & TikTok. Copy paste gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/sparkly',
+    url: 'https://www.tulisanaesthethic.site/font/sparkly',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -48,19 +48,19 @@ export default function SparklyPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Sparkly Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/sparkly',
+        item: 'https://www.tulisanaesthethic.site/font/sparkly',
       },
     ],
   };

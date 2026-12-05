@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/garis',
+    canonical: 'https://www.tulisanaesthethic.site/font/garis',
   },
   openGraph: {
     title: 'Font Garis Generator - Converter Tulisan Coret Strikethrough',
     description:
       'Strikethrough generator: tambah garis coret pada teks untuk gaya unik di bio & chat.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/garis',
+    url: 'https://www.tulisanaesthethic.site/font/garis',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function GarisPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Garis Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/garis',
+        item: 'https://www.tulisanaesthethic.site/font/garis',
       },
     ],
   };

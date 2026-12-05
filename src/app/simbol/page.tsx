@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol',
+    canonical: 'https://www.tulisanaesthethic.site/simbol',
   },
   openGraph: {
     title: 'Simbol Keren Aesthetic Unicode - Copy Paste Symbols Hub',
     description:
       'Koleksi ribuan simbol aesthetic Unicode: hati, bintang, mahkota, panah & kaomoji. Klik untuk copy paste instan.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol',
+    url: 'https://www.tulisanaesthethic.site/simbol',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -48,13 +48,13 @@ export default function SimbolPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
     ],
   };
@@ -65,7 +65,7 @@ export default function SimbolPage() {
     name: 'Direktori Simbol Keren & Aesthetic Unicode',
     description:
       'Koleksi ribuan simbol aesthetic Unicode: hati, bintang, mahkota, panah & kaomoji.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol',
+    url: 'https://www.tulisanaesthethic.site/simbol',
   };
 
   return (

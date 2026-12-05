@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/kaomoji',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/kaomoji',
   },
   openGraph: {
     title: 'Kaomoji Jepang - Copy Paste 500+ Text Faces',
     description:
       '500+ kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/kaomoji',
+    url: 'https://www.tulisanaesthethic.site/simbol/kaomoji',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function KaomojiCollectionPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Kaomoji Collection',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/kaomoji',
+        item: 'https://www.tulisanaesthethic.site/simbol/kaomoji',
       },
     ],
   };

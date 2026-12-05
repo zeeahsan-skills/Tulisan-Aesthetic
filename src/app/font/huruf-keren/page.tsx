@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/huruf-keren',
+    canonical: 'https://www.tulisanaesthethic.site/font/huruf-keren',
   },
   openGraph: {
     title: 'Huruf Keren & Huruf Cantik - Generator Tulisan Font Keren',
     description:
       'Generator huruf keren & huruf cantik online. Ubah teks jadi tulisan font keren aesthetic untuk bio IG, status WA, TikTok & nama profil gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/huruf-keren',
+    url: 'https://www.tulisanaesthethic.site/font/huruf-keren',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function HurufKerenPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Huruf Keren Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/huruf-keren',
+        item: 'https://www.tulisanaesthethic.site/font/huruf-keren',
       },
     ],
   };

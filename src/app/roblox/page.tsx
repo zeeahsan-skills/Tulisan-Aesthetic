@@ -13,13 +13,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/roblox',
+    canonical: 'https://www.tulisanaesthethic.site/roblox',
   },
   openGraph: {
     title: 'Roblox Username Generator - Nama Roblox Aesthetic',
     description:
       'Buat username Roblox aesthetic dengan simbol hati, bunga, kaomoji, dan karakter imut secara instan dan 100% gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/roblox',
+    url: 'https://www.tulisanaesthethic.site/roblox',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -42,19 +42,19 @@ export default function RobloxPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nicknames',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Roblox Username Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/roblox',
+        item: 'https://www.tulisanaesthethic.site/roblox',
       },
     ],
   };

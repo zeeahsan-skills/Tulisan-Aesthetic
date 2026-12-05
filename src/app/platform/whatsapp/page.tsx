@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/whatsapp',
+    canonical: 'https://www.tulisanaesthethic.site/platform/whatsapp',
   },
   openGraph: {
     title: 'Font WhatsApp - Teks Tebal, Miring & Monospace',
     description:
       'Percantik chat & status WhatsApp dengan font tebal, miring & monospace. Tanpa aplikasi, langsung copy paste.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/whatsapp',
+    url: 'https://www.tulisanaesthethic.site/platform/whatsapp',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function WhatsAppPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Media Sosial',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'WhatsApp Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/whatsapp',
+        item: 'https://www.tulisanaesthethic.site/platform/whatsapp',
       },
     ],
   };

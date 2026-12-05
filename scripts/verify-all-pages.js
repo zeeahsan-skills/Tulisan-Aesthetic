@@ -64,7 +64,7 @@ htmlFiles.forEach((file) => {
   const canonicalMatch = html.match(/<link\s+rel="canonical"\s+href="([^"]*)"/i) ||
                          html.match(/<link\s+href="([^"]*)"\s+rel="canonical"/i);
   const canonicalUrl = canonicalMatch ? canonicalMatch[1] : '';
-  const expectedCanonical = url === '/' ? 'https://tulisan-aesthetic.vercel.app' : `https://tulisan-aesthetic.vercel.app${url}`;
+  const expectedCanonical = url === '/' ? 'https://www.tulisanaesthethic.site' : `https://www.tulisanaesthethic.site${url}`;
   const canonicalOk = canonicalUrl === expectedCanonical;
 
   // Robots

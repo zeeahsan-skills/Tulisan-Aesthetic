@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/memutar',
+    canonical: 'https://www.tulisanaesthethic.site/font/memutar',
   },
   openGraph: {
     title: 'Font Terbalik - Tulisan Upside Down',
     description:
       'Balik tulisan jadi terbalik (upside down). Bikin teks unik untuk bio & komentar.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/memutar',
+    url: 'https://www.tulisanaesthethic.site/font/memutar',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function MemutarPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Memutar Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/memutar',
+        item: 'https://www.tulisanaesthethic.site/font/memutar',
       },
     ],
   };

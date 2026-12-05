@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/facebook',
+    canonical: 'https://www.tulisanaesthethic.site/platform/facebook',
   },
   openGraph: {
     title: 'Facebook Font Generator - Converter Tulisan Keren FB',
     description:
       'Generator font Facebook aesthetic: buat teks tebal, miring & gothic untuk nama profil, bio, status & postingan FB. 100% gratis copy paste.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/facebook',
+    url: 'https://www.tulisanaesthethic.site/platform/facebook',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function FacebookPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Media Sosial',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Facebook Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/facebook',
+        item: 'https://www.tulisanaesthethic.site/platform/facebook',
       },
     ],
   };

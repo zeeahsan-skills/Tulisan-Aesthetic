@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/emoji',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/emoji',
   },
   openGraph: {
     title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
     description:
       'Koleksi ribuan emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/emoji',
+    url: 'https://www.tulisanaesthethic.site/simbol/emoji',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function EmojiCollectionPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Emoji Collection',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/emoji',
+        item: 'https://www.tulisanaesthethic.site/simbol/emoji',
       },
     ],
   };

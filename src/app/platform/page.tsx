@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform',
+    canonical: 'https://www.tulisanaesthethic.site/platform',
   },
   openGraph: {
     title: 'Generator Font per Platform - IG, TikTok, WA & Discord',
     description:
       'Pilih generator font sesuai platform: Instagram, TikTok, WhatsApp, Facebook, Discord & X. Teks aesthetic siap copy paste.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform',
+    url: 'https://www.tulisanaesthethic.site/platform',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,13 +47,13 @@ export default function PlatformPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Font Generators',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
     ],
   };
@@ -76,37 +76,37 @@ export default function PlatformPage() {
     '@type': 'CollectionPage',
     name: 'Social Media Platform Font Generators Hub',
     description: 'Central hub for Instagram, TikTok, WhatsApp, Facebook, and Discord font generators.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform',
+    url: 'https://www.tulisanaesthethic.site/platform',
     mainEntity: [
       {
         '@type': 'ItemPage',
         name: 'Instagram Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/instagram',
+        url: 'https://www.tulisanaesthethic.site/platform/instagram',
       },
       {
         '@type': 'ItemPage',
         name: 'TikTok Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/tiktok',
+        url: 'https://www.tulisanaesthethic.site/platform/tiktok',
       },
       {
         '@type': 'ItemPage',
         name: 'WhatsApp Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/whatsapp',
+        url: 'https://www.tulisanaesthethic.site/platform/whatsapp',
       },
       {
         '@type': 'ItemPage',
         name: 'Facebook Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/facebook',
+        url: 'https://www.tulisanaesthethic.site/platform/facebook',
       },
       {
         '@type': 'ItemPage',
         name: 'Discord Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/discord',
+        url: 'https://www.tulisanaesthethic.site/platform/discord',
       },
       {
         '@type': 'ItemPage',
         name: 'Twitter / X Font Generator',
-        url: 'https://tulisan-aesthetic.vercel.app/platform/twitter-x',
+        url: 'https://www.tulisanaesthethic.site/platform/twitter-x',
       },
     ],
   };

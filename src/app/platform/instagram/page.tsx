@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/platform/instagram',
+    canonical: 'https://www.tulisanaesthethic.site/platform/instagram',
   },
   openGraph: {
     title: 'Font Instagram Aesthetic - Bio & Caption Keren',
     description:
       'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang 100% terbaca.',
-    url: 'https://tulisan-aesthetic.vercel.app/platform/instagram',
+    url: 'https://www.tulisanaesthethic.site/platform/instagram',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function InstagramPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Platform Media Sosial',
-        item: 'https://tulisan-aesthetic.vercel.app/platform',
+        item: 'https://www.tulisanaesthethic.site/platform',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Instagram Font Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/platform/instagram',
+        item: 'https://www.tulisanaesthethic.site/platform/instagram',
       },
     ],
   };

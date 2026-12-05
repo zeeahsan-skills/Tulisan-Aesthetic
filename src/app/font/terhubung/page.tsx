@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/terhubung',
+    canonical: 'https://www.tulisanaesthethic.site/font/terhubung',
   },
   openGraph: {
     title: 'Font Terhubung Generator - Converter Tulisan Sambung Cursive',
     description:
       'Font sambung cursive generator: tulisan tangan aesthetic elegan untuk bio & caption berkelas.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/terhubung',
+    url: 'https://www.tulisanaesthethic.site/font/terhubung',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function TerhubungPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Terhubung Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/terhubung',
+        item: 'https://www.tulisanaesthethic.site/font/terhubung',
       },
     ],
   };

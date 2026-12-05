@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/gothic-fraktur',
+    canonical: 'https://www.tulisanaesthethic.site/font/gothic-fraktur',
   },
   openGraph: {
     title: 'Font Gothic Fraktur - Blackletter Keren',
     description:
       'Font gothic fraktur blackletter misterius untuk nickname FF & PUBG. Gaya abad pertengahan yang elegan.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/gothic-fraktur',
+    url: 'https://www.tulisanaesthethic.site/font/gothic-fraktur',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function GothicPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Gothic / Fraktur',
-        item: 'https://tulisan-aesthetic.vercel.app/font/gothic-fraktur',
+        item: 'https://www.tulisanaesthethic.site/font/gothic-fraktur',
       },
     ],
   };

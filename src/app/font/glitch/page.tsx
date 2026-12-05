@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/glitch',
+    canonical: 'https://www.tulisanaesthethic.site/font/glitch',
   },
   openGraph: {
     title: 'Font Glitch dan Zalgo - Converter Tulisan Distorted',
     description:
       'Glitch & Zalgo text generator: efek teks rusak cyber aesthetic untuk nickname gamer & bio edgy.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/glitch',
+    url: 'https://www.tulisanaesthethic.site/font/glitch',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function GlitchPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Glitch & Zalgo Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/glitch',
+        item: 'https://www.tulisanaesthethic.site/font/glitch',
       },
     ],
   };

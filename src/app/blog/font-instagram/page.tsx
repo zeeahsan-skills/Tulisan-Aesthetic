@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog/font-instagram',
+    canonical: 'https://www.tulisanaesthethic.site/blog/font-instagram',
   },
   openGraph: {
     title: 'Font Instagram: Panduan Lengkap Tulisan Aesthetic',
     description:
       'Pelajari cara membuat tulisan Instagram yang keren untuk bio, username, caption, komentar, dan Story menggunakan Unicode font generator 100% gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-instagram',
+    url: 'https://www.tulisanaesthethic.site/blog/font-instagram',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
@@ -47,19 +47,19 @@ export default function InstagramArticlePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Instagram Guide',
-        item: 'https://tulisan-aesthetic.vercel.app/blog/font-instagram',
+        item: 'https://www.tulisanaesthethic.site/blog/font-instagram',
       },
     ],
   };
@@ -70,23 +70,23 @@ export default function InstagramArticlePage() {
     headline: 'Font Instagram: Panduan Lengkap Tulisan Aesthetic',
     description:
       'Pelajari cara membuat tulisan Instagram yang keren untuk bio, username, caption, komentar, dan Story menggunakan Unicode font generator 100% gratis.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-instagram',
+    url: 'https://www.tulisanaesthethic.site/blog/font-instagram',
     author: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': 'https://tulisan-aesthetic.vercel.app/blog/font-instagram',
+      '@id': 'https://www.tulisanaesthethic.site/blog/font-instagram',
     },
   };
 

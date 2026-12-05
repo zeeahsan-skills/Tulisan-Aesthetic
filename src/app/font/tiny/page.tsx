@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/tiny',
+    canonical: 'https://www.tulisanaesthethic.site/font/tiny',
   },
   openGraph: {
     title: 'Tiny Text Generator - Font Huruf Kecil & Small Caps',
     description:
       'Tiny text generator: ubah teks jadi huruf kecil & small caps aesthetic untuk bio Instagram yang rapi.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/tiny',
+    url: 'https://www.tulisanaesthethic.site/font/tiny',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -47,19 +47,19 @@ export default function TinyTextPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Tiny Text Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/tiny',
+        item: 'https://www.tulisanaesthethic.site/font/tiny',
       },
     ],
   };

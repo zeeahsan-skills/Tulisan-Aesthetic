@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog',
+    canonical: 'https://www.tulisanaesthethic.site/blog',
   },
   openGraph: {
     title: 'Blog Tulisan Aesthetic - Panduan Font & Tips Gaming',
     description:
       'Artikel edukasi seputar font aesthetic Unicode, panduan generator teks, dan tips gaming untuk Instagram, TikTok, WhatsApp & Discord.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog',
+    url: 'https://www.tulisanaesthethic.site/blog',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,13 +45,13 @@ export default function BlogHubPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
     ],
   };
@@ -62,7 +62,7 @@ export default function BlogHubPage() {
     name: 'Tulisan Aesthetic Blog',
     description:
       'Learn everything about stylish fonts, Unicode, symbols, gaming names, and social media text.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog',
+    url: 'https://www.tulisanaesthethic.site/blog',
   };
 
   return (

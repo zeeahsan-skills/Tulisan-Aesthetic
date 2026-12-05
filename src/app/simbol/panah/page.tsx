@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/simbol/panah',
+    canonical: 'https://www.tulisanaesthethic.site/simbol/panah',
   },
   openGraph: {
     title: 'Simbol Panah Aesthetic - Copy Paste 200+',
     description:
       '200+ simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
-    url: 'https://tulisan-aesthetic.vercel.app/simbol/panah',
+    url: 'https://www.tulisanaesthethic.site/simbol/panah',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function ArrowSymbolsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Simbol Keren Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol',
+        item: 'https://www.tulisanaesthethic.site/simbol',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Arrow Symbols (Simbol Panah)',
-        item: 'https://tulisan-aesthetic.vercel.app/simbol/panah',
+        item: 'https://www.tulisanaesthethic.site/simbol/panah',
       },
     ],
   };

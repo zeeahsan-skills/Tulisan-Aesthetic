@@ -16,13 +16,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/menakutkan',
+    canonical: 'https://www.tulisanaesthethic.site/font/menakutkan',
   },
   openGraph: {
     title: 'Font Horor - Tulisan Seram & Glitch',
     description:
       'Font horor menakutkan dengan efek glitch creepy untuk nickname game & bio Halloween.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/menakutkan',
+    url: 'https://www.tulisanaesthethic.site/font/menakutkan',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -45,19 +45,19 @@ export default function MenakutkanPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font Menakutkan Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/font/menakutkan',
+        item: 'https://www.tulisanaesthethic.site/font/menakutkan',
       },
     ],
   };

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://tulisan-aesthetic.vercel.app/sitemap.xml',
+    sitemap: 'https://www.tulisanaesthethic.site/sitemap.xml',
   };
 }

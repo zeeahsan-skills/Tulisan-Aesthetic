@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/blog/font-tiktok',
+    canonical: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
   },
   openGraph: {
     title: 'Font TikTok Aesthetic - Generator Tulisan FYP',
     description:
       'Pelajari cara menggunakan font TikTok dengan Unicode untuk membuat profil, username, bio, caption, dan komentar menjadi lebih menarik.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-tiktok',
+    url: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
@@ -47,19 +47,19 @@ export default function TikTokArticlePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Blog Hub',
-        item: 'https://tulisan-aesthetic.vercel.app/blog',
+        item: 'https://www.tulisanaesthethic.site/blog',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Font TikTok Guide',
-        item: 'https://tulisan-aesthetic.vercel.app/blog/font-tiktok',
+        item: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
       },
     ],
   };
@@ -70,23 +70,23 @@ export default function TikTokArticlePage() {
     headline: 'Font TikTok Aesthetic - Generator Tulisan FYP',
     description:
       'Pelajari cara menggunakan font TikTok dengan Unicode untuk membuat profil, username, bio, caption, dan komentar menjadi lebih menarik.',
-    url: 'https://tulisan-aesthetic.vercel.app/blog/font-tiktok',
+    url: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
     author: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://tulisan-aesthetic.vercel.app',
+      url: 'https://www.tulisanaesthethic.site',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Tulisan Aesthetic',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://tulisan-aesthetic.vercel.app/favicon.ico',
+        url: 'https://www.tulisanaesthethic.site/favicon.ico',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': 'https://tulisan-aesthetic.vercel.app/blog/font-tiktok',
+      '@id': 'https://www.tulisanaesthethic.site/blog/font-tiktok',
     },
   };
 

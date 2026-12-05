@@ -17,13 +17,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/font/nama-keren',
+    canonical: 'https://www.tulisanaesthethic.site/font/nama-keren',
   },
   openGraph: {
     title: 'Nama Keren Generator - Stylish Name',
     description:
       'Generator nama keren & stylish untuk profil IG, TikTok & WA. Kombinasi font aesthetic + simbol unik.',
-    url: 'https://tulisan-aesthetic.vercel.app/font/nama-keren',
+    url: 'https://www.tulisanaesthethic.site/font/nama-keren',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -46,19 +46,19 @@ export default function NamaKerenPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Direktori Font',
-        item: 'https://tulisan-aesthetic.vercel.app/font',
+        item: 'https://www.tulisanaesthethic.site/font',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Generator Nama Keren & Stylish Name',
-        item: 'https://tulisan-aesthetic.vercel.app/font/nama-keren',
+        item: 'https://www.tulisanaesthethic.site/font/nama-keren',
       },
     ],
   };

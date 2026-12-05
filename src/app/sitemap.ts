@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import { BLOG_POSTS_DATA } from '@/lib/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://tulisan-aesthetic.vercel.app';
+  const baseUrl = 'https://www.tulisanaesthethic.site';
 
   const fontRoutes = [
     'huruf-keren',

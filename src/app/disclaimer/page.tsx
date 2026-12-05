@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Pernyataan sangkalan (disclaimer) resmi Tulisan Aesthetic terkait keterbatasan tanggung jawab dan hak cipta merek dagang pihak ketiga.',
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/disclaimer',
+    canonical: 'https://www.tulisanaesthethic.site/disclaimer',
   },
   openGraph: {
     title: 'Disclaimer Layanan - Tulisan Aesthetic',
     description:
       'Pernyataan sangkalan (disclaimer) resmi Tulisan Aesthetic terkait keterbatasan tanggung jawab dan hak cipta merek dagang pihak ketiga.',
-    url: 'https://tulisan-aesthetic.vercel.app/disclaimer',
+    url: 'https://www.tulisanaesthethic.site/disclaimer',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -38,13 +38,13 @@ export default function DisclaimerPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Penafian',
-        item: 'https://tulisan-aesthetic.vercel.app/disclaimer',
+        item: 'https://www.tulisanaesthethic.site/disclaimer',
       },
     ],
   };

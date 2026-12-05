@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Tulisan Aesthetic Gaming Team' }],
   alternates: {
-    canonical: 'https://tulisan-aesthetic.vercel.app/valorant',
+    canonical: 'https://www.tulisanaesthethic.site/valorant',
   },
   openGraph: {
     title: 'Valorant Nickname Generator - Riot ID & IGN Keren',
     description:
       'Generator nickname Valorant aesthetic: Riot ID & IGN keren dengan simbol unik. Copy paste instan tanpa aplikasi.',
-    url: 'https://tulisan-aesthetic.vercel.app/valorant',
+    url: 'https://www.tulisanaesthethic.site/valorant',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'website',
@@ -50,19 +50,19 @@ export default function ValorantPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://tulisan-aesthetic.vercel.app',
+        item: 'https://www.tulisanaesthethic.site',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Game Nickname Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/game',
+        item: 'https://www.tulisanaesthethic.site/game',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Valorant Nickname Generator',
-        item: 'https://tulisan-aesthetic.vercel.app/valorant',
+        item: 'https://www.tulisanaesthethic.site/valorant',
       },
     ],
   };
