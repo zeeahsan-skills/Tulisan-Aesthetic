@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Copy, Check, Search, Sparkles } from 'lucide-react';
 import { SYMBOL_CATEGORIES } from '@/lib/symbols';
+import { useSound } from '@/lib/sound/SoundContext';
 
 interface SymbolModalProps {
   isOpen: boolean;
@@ -12,6 +13,7 @@ interface SymbolModalProps {
 }
 
 export function SymbolModal({ isOpen, onClose, onCopy }: SymbolModalProps) {
+  const { playSelect } = useSound();
   const [activeTab, setActiveTab] = useState<string>('stars');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [copiedItem, setCopiedItem] = useState<string | null>(null);
@@ -89,6 +91,7 @@ export function SymbolModal({ isOpen, onClose, onCopy }: SymbolModalProps) {
                   onClick={() => {
                     setActiveTab(cat.id);
                     setSearchQuery('');
+                    playSelect();
                   }}
                   className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition ${
                     activeTab === cat.id

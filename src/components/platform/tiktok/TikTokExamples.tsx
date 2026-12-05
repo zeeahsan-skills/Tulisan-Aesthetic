@@ -100,7 +100,7 @@ export function TikTokExamples({ onCopy }: TikTokExamplesProps) {
             <Sparkles className="w-3.5 h-3.5" />
             Preset Bio Siap Pakai
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Contoh Bio TikTok{' '}
             <span className="bg-gradient-to-r from-cyan-500 via-pink-500 to-rose-500 bg-clip-text text-transparent">
               Populer

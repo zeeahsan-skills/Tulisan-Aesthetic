@@ -100,7 +100,7 @@ export function WhatsAppExamples({ onCopy }: WhatsAppExamplesProps) {
             <Sparkles className="w-3.5 h-3.5" />
             Preset Info & Nama Siap Pakai
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Contoh Teks WhatsApp{' '}
             <span className="bg-gradient-to-r from-emerald-500 via-teal-500 to-green-500 bg-clip-text text-transparent">
               Populer

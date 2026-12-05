@@ -252,7 +252,7 @@ export default function FontHubClientPage() {
               <Layers className="w-3.5 h-3.5" />
               Katalog Lengkap Gaya Huruf
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins heading-gradient-soft-bright">
               Pilih Koleksi Font Sesuai Karaktermu
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-300">
@@ -367,7 +367,7 @@ export default function FontHubClientPage() {
         <section className="py-14 bg-slate-900/60 border-t border-b border-slate-800">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-10">
             <div className="text-center max-w-3xl mx-auto">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white font-poppins">
+              <h2 className="text-2xl sm:text-3xl font-bold text-white font-poppins heading-gradient-soft-bright">
                 Panduan Memilih & Menggunakan Font Aesthetic
               </h2>
               <p className="mt-2 text-sm text-slate-300">
@@ -431,7 +431,7 @@ export default function FontHubClientPage() {
               <HelpCircle className="w-3.5 h-3.5" />
               Pertanyaan Umum
             </span>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white font-poppins">
+            <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-white font-poppins heading-gradient-soft-bright">
               FAQ Seputar Direktori Font
             </h2>
           </div>
@@ -466,7 +466,7 @@ export default function FontHubClientPage() {
         {/* Navigation Hub Links */}
         <section className="pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="p-8 rounded-3xl bg-gradient-to-r from-purple-900/40 via-slate-900 to-pink-900/40 border border-purple-800/40 text-center space-y-4">
-            <h2 className="text-xl sm:text-2xl font-bold text-white font-poppins">
+            <h2 className="text-xl sm:text-2xl font-bold text-white font-poppins heading-gradient-soft-bright">
               Ingin Menjelajahi Lebih Banyak Alat?
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto">

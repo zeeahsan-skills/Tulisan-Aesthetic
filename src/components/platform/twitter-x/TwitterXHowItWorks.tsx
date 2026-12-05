@@ -18,7 +18,7 @@ export function TwitterXHowItWorks() {
           <div className="p-3 rounded-2xl bg-purple-500/10 text-purple-600 dark:text-pink-400">
             <Zap className="w-5 h-5" />
           </div>
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Cara Menggunakan Generator Font Twitter / X
           </h2>
         </div>

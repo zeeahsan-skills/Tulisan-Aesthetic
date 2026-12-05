@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { TIKTOK_ARTICLE_META } from '@/lib/tiktok-article';
-import { Clock, User, Calendar, Share2, Sparkles, ChevronRight, Video } from 'lucide-react';
+import { User, Share2, Sparkles, ChevronRight, Video } from 'lucide-react';
 
 interface TikTokHeroHeaderProps {
   onCopy: (msg: string) => void;
@@ -66,7 +66,7 @@ export const TikTokHeroHeader: React.FC<TikTokHeroHeaderProps> = ({ onCopy }) =>
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-cyan-200 via-pink-200 to-purple-200"
+          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight heading-gradient-flow-bright"
         >
           {TIKTOK_ARTICLE_META.title}
         </motion.h1>

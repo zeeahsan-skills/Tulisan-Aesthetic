@@ -71,31 +71,28 @@ export default function DisclaimerPage() {
               <AlertTriangle className="w-8 h-8" />
             </div>
             <div>
-              <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+              <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-flow animate-rise-in">
                 Penafian (Disclaimer)
               </h1>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                Terakhir diperbarui: 30 Juli
-              </p>
             </div>
           </div>
 
           <section className="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               1. Independensi Platform
             </h2>
             <p>
               <strong>Tulisan Aesthetic</strong> adalah alat bantu independen berbasis perambanweb untuk mengonversi teks latin menjadi standar karakter Unicode. Platform kami <strong>TIDAK BERAFILIASI</strong>, tidak disponsori, dan tidak secara resmi dihubungkan dengan WhatsApp LLC, Instagram Inc, Meta Platforms, TikTok (ByteDance Ltd), Discord Inc, Garena Free Fire, Mobile Legends (Moonton), atau Riot Games.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               2. Kompatibilitas Perangkat & Aplikasi
             </h2>
             <p>
               Meskipun font Unicode yang dihasilkan dirancang agar kompatibel di mayoritas ponsel cerdas (iOS, Android, Windows, Mac), tampilan fisik font tergantung pada font sistem peramban dan versi aplikasi di perangkat penerima.
             </p>
 
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins pt-4 heading-gradient-soft">
               3. Tanpa Jaminan Hasil
             </h2>
             <p>

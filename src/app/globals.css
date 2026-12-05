@@ -100,3 +100,358 @@
   border: 3px solid #ec4899;
 }
 
+/* ============================================================
+   Premium flowing-gradient typography & motion system
+   One shared system for every page heading: purple -> violet
+   -> pink -> magenta light flowing through the text, a subtle
+   3D depth layer and a soft neon glow. CSS-only animation
+   (no JS loops), disabled under prefers-reduced-motion.
+   ============================================================ */
+
+/* Two-layer position sweep (sheen layer + base gradient layer).
+   Driven with ease-in-out + alternate so the light drifts back
+   and forth like a slow tide — no wrap jump, no conveyor belt. */
+@keyframes heading-gradient-flow {
+  from {
+    background-position: 0% 50%, 0% 50%;
+  }
+  to {
+    background-position: 100% 50%, 100% 50%;
+  }
+}
+
+/* Single-layer variant for the subtler H2 treatment. */
+@keyframes heading-gradient-drift {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Flowing gradient heading for pages whose hero sits on the
+   normal page background (light in light mode, dark in dark
+   mode — stops deepen/brighten per mode to stay readable).
+   Two background layers: a soft white sheen band that sweeps
+   through the letters at its own rate, over a mirrored
+   multi-stop base gradient. Every light-mode stop is >= 4.6:1
+   on white; every dark-mode stop is >= 6.5:1 on slate-950. */
+.heading-gradient-flow {
+  background-image:
+    linear-gradient(
+      100deg,
+      rgb(255 255 255 / 0) 38%,
+      rgb(255 255 255 / 0.16) 50%,
+      rgb(255 255 255 / 0) 62%
+    ),
+    linear-gradient(
+      100deg,
+      #7c3aed 0%,
+      #9333ea 22%,
+      #c026d3 42%,
+      #db2777 58%,
+      #c026d3 74%,
+      #9333ea 88%,
+      #7c3aed 100%
+    );
+  background-size: 250% auto, 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-flow 16s ease-in-out infinite alternate;
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  filter:
+    drop-shadow(0 2px 2px rgb(76 29 149 / 0.16))
+    drop-shadow(0 12px 32px rgb(192 38 211 / 0.14));
+}
+
+.dark .heading-gradient-flow {
+  background-image:
+    linear-gradient(
+      100deg,
+      rgb(255 255 255 / 0) 38%,
+      rgb(255 255 255 / 0.2) 50%,
+      rgb(255 255 255 / 0) 62%
+    ),
+    linear-gradient(
+      100deg,
+      #a78bfa 0%,
+      #c084fc 22%,
+      #e879f9 42%,
+      #f472b6 58%,
+      #e879f9 74%,
+      #c084fc 88%,
+      #a78bfa 100%
+    );
+  filter:
+    drop-shadow(0 2px 2px rgb(2 6 23 / 0.45))
+    drop-shadow(0 12px 34px rgb(217 70 239 / 0.2));
+}
+
+/* Bright variant for headings on always-dark hero surfaces
+   (blog hub, blog articles, Simbol FF) in both modes.
+   Every stop is >= 9.6:1 on slate-900. */
+.heading-gradient-flow-bright {
+  background-image:
+    linear-gradient(
+      100deg,
+      rgb(255 255 255 / 0) 38%,
+      rgb(255 255 255 / 0.18) 50%,
+      rgb(255 255 255 / 0) 62%
+    ),
+    linear-gradient(
+      100deg,
+      #c4b5fd 0%,
+      #d8b4fe 22%,
+      #f0abfc 42%,
+      #f9a8d4 58%,
+      #f0abfc 74%,
+      #d8b4fe 88%,
+      #c4b5fd 100%
+    );
+  background-size: 250% auto, 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-flow 16s ease-in-out infinite alternate;
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  filter:
+    drop-shadow(0 2px 2px rgb(2 6 23 / 0.4))
+    drop-shadow(0 12px 34px rgb(240 171 252 / 0.22));
+}
+
+/* Subtler sibling treatment for section H2s: same hue family,
+   single layer (no sheen), a slower 24s drift and a single
+   faint glow, so H2s sit one level below the H1 treatment.
+   Light-mode stops are deeper (>= 5.7:1 on white). */
+.heading-gradient-soft {
+  background-image: linear-gradient(
+    100deg,
+    #6d28d9 0%,
+    #7c3aed 28%,
+    #a21caf 52%,
+    #be185d 76%,
+    #7c3aed 90%,
+    #6d28d9 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-drift 24s ease-in-out infinite alternate;
+  text-wrap: balance;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  filter: drop-shadow(0 8px 24px rgb(147 51 234 / 0.1));
+}
+
+.dark .heading-gradient-soft {
+  background-image: linear-gradient(
+    100deg,
+    #a78bfa 0%,
+    #c084fc 28%,
+    #e879f9 52%,
+    #f472b6 76%,
+    #c084fc 90%,
+    #a78bfa 100%
+  );
+  filter: drop-shadow(0 8px 24px rgb(192 38 211 / 0.14));
+}
+
+/* Soft variant for H2s on always-dark surfaces (article
+   bodies, dark FAQ bands, dark hub sections) in both modes. */
+.heading-gradient-soft-bright {
+  background-image: linear-gradient(
+    100deg,
+    #c4b5fd 0%,
+    #d8b4fe 28%,
+    #f0abfc 52%,
+    #f9a8d4 76%,
+    #d8b4fe 90%,
+    #c4b5fd 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-drift 24s ease-in-out infinite alternate;
+  text-wrap: balance;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  filter: drop-shadow(0 8px 24px rgb(216 180 254 / 0.16));
+}
+
+/* Layered 3D depth + soft glow for solid-colour headings. */
+.text-3d-glow {
+  text-shadow:
+    0 1px 0 rgb(255 255 255 / 0.35),
+    0 2px 0 rgb(147 51 234 / 0.12),
+    0 10px 26px rgb(192 38 211 / 0.18);
+}
+
+.dark .text-3d-glow {
+  text-shadow:
+    0 1px 0 rgb(0 0 0 / 0.4),
+    0 2px 0 rgb(88 28 135 / 0.35),
+    0 10px 28px rgb(217 70 239 / 0.26);
+}
+
+/* Subtle hero entrance (fade + slight rise), with optional
+   stagger delays for supporting text. */
+.animate-rise-in {
+  animation: rise-in 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.animate-rise-in-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.animate-rise-in-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.animate-rise-in-delay-3 {
+  animation-delay: 0.24s;
+}
+
+/* Shared hover elevation for cards and buttons: one ease-out
+   curve, a violet lift shadow plus a faint pink contact
+   shadow, deepened slightly on dark surfaces. */
+.card-hover-lift {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 38px -16px rgb(147 51 234 / 0.25),
+    0 4px 14px -6px rgb(219 39 119 / 0.12);
+}
+
+.dark .card-hover-lift:hover {
+  box-shadow:
+    0 20px 38px -16px rgb(168 85 247 / 0.32),
+    0 4px 14px -6px rgb(236 72 153 / 0.16);
+}
+
+.btn-hover-lift {
+  transition:
+    transform 0.22s cubic-bezier(0.22, 0.61, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.btn-hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 16px 30px -12px rgb(147 51 234 / 0.38),
+    0 3px 10px -4px rgb(219 39 119 / 0.18);
+}
+
+.dark .btn-hover-lift:hover {
+  box-shadow:
+    0 16px 30px -12px rgb(168 85 247 / 0.42),
+    0 3px 10px -4px rgb(236 72 153 / 0.2);
+}
+
+.btn-hover-lift:active {
+  transform: translateY(0);
+}
+
+/* Subtle gradient underline that grows from the left on the
+   shared desktop nav links (NavDropdown triggers). */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.875rem;
+  right: 0.875rem;
+  bottom: 0.3rem;
+  height: 2px;
+  border-radius: 9999px;
+  background-image: linear-gradient(90deg, #9333ea, #db2777);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s cubic-bezier(0.22, 0.61, 0.36, 1);
+  pointer-events: none;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Fallback for browsers without background-clip: text —
+   headings fall back to a solid readable colour. */
+@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+  .heading-gradient-flow,
+  .heading-gradient-flow-bright,
+  .heading-gradient-soft,
+  .heading-gradient-soft-bright {
+    background-image: none;
+    animation: none;
+    filter: none;
+    color: inherit;
+  }
+
+  .dark .heading-gradient-flow,
+  .heading-gradient-flow-bright,
+  .dark .heading-gradient-soft,
+  .heading-gradient-soft-bright {
+    color: #ffffff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heading-gradient-flow,
+  .heading-gradient-flow-bright,
+  .heading-gradient-soft,
+  .heading-gradient-soft-bright {
+    animation: none;
+  }
+
+  .animate-rise-in {
+    animation: none;
+  }
+
+  .card-hover-lift,
+  .btn-hover-lift {
+    transition: none;
+  }
+
+  .card-hover-lift:hover,
+  .btn-hover-lift:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .nav-link::after {
+    transition: none;
+  }
+
+  .nav-link:hover::after,
+  .nav-link:focus-visible::after {
+    transform: none;
+  }
+}
+

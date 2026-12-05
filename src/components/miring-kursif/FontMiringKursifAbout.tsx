@@ -19,7 +19,7 @@ export function FontMiringKursifAbout() {
             <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-pink-400">
               Konsep Dasar
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins leading-tight heading-gradient-soft">
               Apa Itu Font Miring &amp; Font Kursif?
             </h2>
             
@@ -98,7 +98,7 @@ export function FontMiringKursifAbout() {
             <span className="px-3.5 py-1.5 rounded-full bg-pink-500/10 border border-pink-500/20 text-xs font-bold uppercase tracking-wider text-pink-600 dark:text-pink-400">
               Pengetahuan Unicode
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Unicode Italic dan Script
             </h2>
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300">

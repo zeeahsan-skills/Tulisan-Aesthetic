@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import { Inter, Poppins } from 'next/font/google';
+import { MotionConfig } from 'framer-motion';
 import './globals.css';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { LanguageProvider } from '@/context/LanguageContext';
+import { SoundProvider } from '@/lib/sound/SoundContext';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -104,9 +106,17 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${poppins.variable} antialiased bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen selection:bg-purple-500 selection:text-white`}
       >
-        <ThemeProvider>
-          <LanguageProvider>{children}</LanguageProvider>
-        </ThemeProvider>
+        {/* reducedMotion="user": framer-motion entrances across the
+            whole site honour the OS prefers-reduced-motion setting
+            (transform/layout animations are disabled for those
+            users; opacity fades remain). No change for anyone else. */}
+        <MotionConfig reducedMotion="user">
+          <ThemeProvider>
+            <LanguageProvider>
+              <SoundProvider>{children}</SoundProvider>
+            </LanguageProvider>
+          </ThemeProvider>
+        </MotionConfig>
       </body>
     </html>
   );

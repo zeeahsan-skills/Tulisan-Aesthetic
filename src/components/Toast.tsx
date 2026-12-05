@@ -1,8 +1,9 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2 } from 'lucide-react';
+import { useSound } from '@/lib/sound/SoundContext';
 
 interface ToastProps {
   message: string | null;
@@ -10,6 +11,21 @@ interface ToastProps {
 }
 
 export function Toast({ message }: ToastProps) {
+  const { playCopy } = useSound();
+  const prevMessageRef = useRef<string | null>(null);
+
+  // This toast is the site-wide copy-success signal: every copy action
+  // (font generator, symbols, nicknames, snippets…) funnels its success
+  // message through here, so this one effect gives the copy sound
+  // site-wide coverage. Silent unless the user enabled sound effects.
+  useEffect(() => {
+    if (message && message !== prevMessageRef.current) {
+      playCopy();
+    }
+    prevMessageRef.current = message;
+  }, [message, playCopy]);
+
+
   return (
     <AnimatePresence>
       {message && (

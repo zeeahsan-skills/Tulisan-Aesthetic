@@ -19,7 +19,7 @@ export function HurufKerenAbout() {
             <span className="px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-pink-400">
               Panduan Lengkap
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins leading-tight">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins leading-tight heading-gradient-soft">
               Apa Itu Huruf Keren &amp; Huruf Cantik?
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -92,7 +92,7 @@ export function HurufKerenAbout() {
             <span className="px-3.5 py-1.5 rounded-full bg-pink-500/10 border border-pink-500/20 text-xs font-bold uppercase tracking-wider text-pink-600 dark:text-pink-400">
               Teknologi di Balik Teks
             </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Unicode dan Huruf Keren
             </h2>
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300">

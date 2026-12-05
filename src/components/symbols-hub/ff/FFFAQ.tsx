@@ -3,9 +3,11 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function FFFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const faqs = [
     {
@@ -61,7 +63,7 @@ export function FFFAQ() {
             <HelpCircle className="w-4 h-4" />
             Pertanyaan Umum
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins">FAQ Simbol FF</h2>
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 font-poppins heading-gradient-soft-bright">FAQ Simbol FF</h2>
           <p className="text-slate-400 text-sm sm:text-base">
             Jawaban seputar simbol nickname Free Fire dan cara memakainya dengan aman.
           </p>
@@ -81,7 +83,7 @@ export function FFFAQ() {
                 className="bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-md"
               >
                 <button
-                  onClick={() => setOpenIndex(isOpen ? null : idx)}
+                  onClick={() => { if (!isOpen) playOpen(); setOpenIndex(isOpen ? null : idx); }}
                   className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-slate-900/60 transition-colors"
                 >
                   <span className="text-sm sm:text-base font-bold text-slate-100 pr-2">

@@ -138,7 +138,7 @@ export function Footer() {
 
         {/* Bottom Copyright */}
         <div className="mt-12 pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© Tulisan Aesthetic. {t.footer.rights}</p>
+          <p>© {new Date().getFullYear()} Tulisan Aesthetic. {t.footer.rights}</p>
           <p className="flex items-center gap-1">
             Dibuat dengan <Heart className="w-3.5 h-3.5 text-pink-500 fill-pink-500" /> untuk Creator & Gamer Indonesia
           </p>

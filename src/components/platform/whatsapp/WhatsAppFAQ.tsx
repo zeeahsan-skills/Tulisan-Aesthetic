@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { WHATSAPP_FAQS } from '@/lib/whatsapp-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function WhatsAppFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (index: number) => {
+    if (openIndex !== index) playOpen();
     setOpenIndex(openIndex === index ? null : index);
   };
 
@@ -22,7 +25,7 @@ export function WhatsAppFAQ() {
             <HelpCircle className="w-3.5 h-3.5" />
             Tanya Jawab Umum
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             FAQ WhatsApp Font{' '}
             <span className="bg-gradient-to-r from-emerald-500 via-teal-500 to-green-500 bg-clip-text text-transparent">
               Generator

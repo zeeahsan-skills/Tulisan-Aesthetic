@@ -28,7 +28,7 @@ export function TwitterXExamples({ onCopy }: TwitterXExamplesProps) {
     <section className="py-12 bg-white dark:bg-slate-900 border-b border-slate-200/60 dark:border-slate-800">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Preset Bio & Display Name Twitter / X Siap Pakai
           </h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">

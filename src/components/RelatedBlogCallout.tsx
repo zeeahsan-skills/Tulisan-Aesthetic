@@ -36,7 +36,7 @@ export function RelatedBlogCallout({
             <BookOpen className="w-3.5 h-3.5" />
             Edukasi & Tutorial
           </span>
-          <h2 className="mt-3 text-2xl sm:text-3xl font-extrabold text-white font-poppins">
+          <h2 className="mt-3 text-2xl sm:text-3xl font-extrabold text-white font-poppins heading-gradient-soft-bright">
             {title}
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-slate-400 max-w-2xl mx-auto leading-relaxed">

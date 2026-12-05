@@ -55,7 +55,7 @@ export function NavDropdown({ item, pathname, lang }: NavDropdownProps) {
     return (
       <Link
         href={item.href}
-        className={`px-3.5 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
+        className={`nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
           isMainActive
             ? 'text-purple-600 dark:text-pink-400 bg-purple-50 dark:bg-purple-900/30 font-semibold shadow-sm'
             : 'text-slate-700 dark:text-slate-200 hover:text-purple-600 dark:hover:text-pink-400 hover:bg-slate-100 dark:hover:bg-purple-900/20'
@@ -77,7 +77,7 @@ export function NavDropdown({ item, pathname, lang }: NavDropdownProps) {
         {/* Main Item Link */}
         <Link
           href={item.href}
-          className={`pl-3.5 pr-1.5 py-2 rounded-l-xl text-sm font-medium transition-all duration-200 flex items-center gap-1 ${
+          className={`nav-link pl-3.5 pr-1.5 py-2 rounded-l-xl text-sm font-medium transition-all duration-200 flex items-center gap-1 ${
             isMainActive
               ? 'text-purple-600 dark:text-pink-400 bg-purple-50 dark:bg-purple-900/30 font-semibold shadow-sm'
               : 'text-slate-700 dark:text-slate-200 hover:text-purple-600 dark:hover:text-pink-400 hover:bg-slate-100 dark:hover:bg-purple-900/20'

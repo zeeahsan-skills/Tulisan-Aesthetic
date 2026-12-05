@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { TIKTOK_FAQS } from '@/lib/tiktok-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function TikTokFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (index: number) => {
+    if (openIndex !== index) playOpen();
     setOpenIndex(openIndex === index ? null : index);
   };
 
@@ -22,7 +25,7 @@ export function TikTokFAQ() {
             <HelpCircle className="w-3.5 h-3.5" />
             Tanya Jawab Umum
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             FAQ TikTok Font{' '}
             <span className="bg-gradient-to-r from-cyan-500 via-pink-500 to-rose-500 bg-clip-text text-transparent">
               Generator

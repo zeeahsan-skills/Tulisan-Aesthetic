@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { COD_FAQS } from '@/lib/cod-mobile-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export const CodFAQ: React.FC = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleFAQ = (idx: number) => {
+    if (openIndex !== idx) playOpen();
     setOpenIndex(openIndex === idx ? null : idx);
   };
 
@@ -39,7 +42,7 @@ export const CodFAQ: React.FC = () => {
             <HelpCircle className="w-4 h-4" />
             <span>Pertanyaan Populer</span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             FAQ Generator Nama COD Mobile
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

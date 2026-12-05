@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { INSTAGRAM_FAQS } from '@/lib/instagram-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function InstagramFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleAccordion = (idx: number) => {
+    if (openIndex !== idx) playOpen();
     setOpenIndex((prev) => (prev === idx ? null : idx));
   };
 
@@ -22,7 +25,7 @@ export function InstagramFAQ() {
             <HelpCircle className="w-4 h-4" />
             <span>Frequently Asked Questions</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Pertanyaan Umum tentang{' '}
             <span className="bg-gradient-to-r from-purple-600 via-pink-500 to-rose-500 bg-clip-text text-transparent">
               Font Instagram

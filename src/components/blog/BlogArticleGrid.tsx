@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { BLOG_POSTS_DATA } from '@/lib/blog-posts';
-import { Clock, User, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { User, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface BlogArticleGridProps {
   searchQuery: string;
@@ -49,7 +49,7 @@ export const BlogArticleGrid: React.FC<BlogArticleGridProps> = ({
     <section className="py-12 bg-slate-950 text-white relative border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between mb-8 pb-3 border-b border-slate-800">
-          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-100">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-100 heading-gradient-soft-bright">
             Latest Articles
           </h2>
           <div className="text-sm font-semibold text-slate-400">

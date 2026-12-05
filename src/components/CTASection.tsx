@@ -3,9 +3,11 @@
 import React from 'react';
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function CTASection() {
   const { t } = useLanguage();
+  const { playSuccess } = useSound();
 
   return (
     <section className="py-12 sm:py-16 bg-slate-50/50 dark:bg-slate-950/50 relative overflow-hidden">
@@ -34,7 +36,8 @@ export function CTASection() {
             <div className="mt-8 flex justify-center">
               <a
                 href="#hero"
-                className="px-8 py-4 rounded-2xl bg-white hover:bg-slate-100 text-purple-700 font-extrabold text-base sm:text-lg shadow-xl hover:shadow-2xl hover:-translate-y-0.5 transition-all duration-200 inline-flex items-center gap-3"
+                onClick={() => playSuccess()}
+                className="px-8 py-4 rounded-2xl bg-white hover:bg-slate-100 text-purple-700 font-extrabold text-base sm:text-lg shadow-xl btn-hover-lift inline-flex items-center gap-3"
               >
                 <Sparkles className="w-5 h-5 text-pink-500 animate-pulse" />
                 <span>{t.cta.btnText}</span>

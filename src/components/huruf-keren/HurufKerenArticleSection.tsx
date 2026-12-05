@@ -171,7 +171,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
             <BookOpen className="w-3.5 h-3.5" />
             Panduan Huruf Keren Online
           </span>
-          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight">
+          <h2 className="mt-4 text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins tracking-tight leading-tight heading-gradient-soft">
             Huruf Keren — Generator Huruf Keren Online
           </h2>
           <p className="mt-6 text-base sm:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -186,7 +186,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         <div className="mt-16 p-6 sm:p-10 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-purple-900/30 shadow-xl">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-200 dark:border-slate-800">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins">
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                 Contoh Huruf Keren
               </h2>
               <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400">
@@ -243,7 +243,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
               <div className="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-600 dark:text-pink-400 flex items-center justify-center mb-6">
                 <HelpCircle className="w-6 h-6" />
               </div>
-              <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins">
+              <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                 Apa Itu Huruf Keren?
               </h2>
               <p className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -264,7 +264,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
               <div className="w-12 h-12 rounded-2xl bg-pink-500/10 text-pink-600 dark:text-pink-400 flex items-center justify-center mb-6">
                 <Zap className="w-6 h-6" />
               </div>
-              <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins">
+              <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
                 Cara Membuat Huruf Keren
               </h2>
               <p className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -297,7 +297,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         {/* Section: Platform Guides (Instagram, TikTok/WA, Gaming) */}
         <div className="mt-14 space-y-8">
           <div className="text-center max-w-3xl mx-auto">
-            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Penggunaan Huruf Keren per Platform
             </h2>
           </div>
@@ -404,7 +404,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         {/* Section: Jenis Huruf Keren */}
         <div className="mt-16">
           <div className="text-center max-w-3xl mx-auto">
-            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Jenis Huruf Keren yang Bisa Kamu Coba
             </h2>
             <p className="mt-3 text-base text-slate-600 dark:text-slate-400">
@@ -447,7 +447,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
 
         {/* Section: Copy Paste Showcase */}
         <div className="mt-16 p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-purple-900/30 shadow-xl">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Huruf Keren Bisa Di-Copy Paste
           </h2>
           <p className="mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -476,7 +476,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8">
           
           <div className="p-8 rounded-3xl bg-gradient-to-br from-purple-900/10 via-slate-900/5 to-pink-900/10 dark:from-purple-950/40 dark:to-slate-900/80 border border-purple-500/20 shadow-lg">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Huruf Keren vs Font Biasa
             </h2>
             <p className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -494,7 +494,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
           </div>
 
           <div className="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-purple-900/30 shadow-lg">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-3">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white font-poppins flex items-center gap-3 heading-gradient-soft">
               <AlertTriangle className="w-6 h-6 text-amber-500" />
               Mengapa Huruf Keren Tidak Selalu Terlihat Sama?
             </h2>
@@ -536,7 +536,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
             <div className="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
               <Lightbulb className="w-5 h-5" />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Cara Memilih Huruf Keren yang Bagus
             </h2>
           </div>
@@ -568,7 +568,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         {/* Section: Jelajahi Lebih Banyak Tulisan Keren */}
         <div className="mt-16">
           <div className="text-center max-w-3xl mx-auto">
-            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               Jelajahi Lebih Banyak Tulisan Keren
             </h2>
             <p className="mt-3 text-base text-slate-600 dark:text-slate-400">
@@ -609,7 +609,7 @@ export function HurufKerenArticleSection({ onCopy }: HurufKerenArticleSectionPro
         {/* Section: FAQ Huruf Keren */}
         <div className="mt-16 p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-purple-900/30 shadow-xl">
           <div className="text-center max-w-3xl mx-auto mb-10">
-            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
               FAQ Huruf Keren
             </h2>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">

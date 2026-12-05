@@ -22,7 +22,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
     <article className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-12">
       {/* 1. What is Unicode? */}
       <section id="1-what-is-unicode" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 flex items-center gap-2 heading-gradient-soft-bright">
           <span>1. Apa Itu Unicode?</span>
         </h2>
         <p>
@@ -44,7 +44,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 2. History of Unicode */}
       <section id="2-history-of-unicode" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           2. Sejarah Singkat Unicode
         </h2>
         <p>
@@ -57,7 +57,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 3. Why Unicode was created */}
       <section id="3-why-unicode-was-created" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           3. Mengapa Unicode Diciptakan?
         </h2>
         <p>
@@ -85,7 +85,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 4. Unicode vs ASCII */}
       <section id="4-unicode-vs-ascii" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           4. Perbedaan Unicode vs ASCII
         </h2>
         <p>
@@ -133,7 +133,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 5. How stylish fonts work */}
       <section id="5-how-stylish-fonts-work" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           5. Cara Kerja Font Aesthetic Unicode
         </h2>
         <p>
@@ -182,7 +182,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 6. Unicode on Instagram */}
       <section id="6-unicode-on-instagram" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           6. Unicode di Instagram (Bio & Caption)
         </h2>
         <p>
@@ -195,7 +195,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 7. Unicode on TikTok */}
       <section id="7-unicode-on-tiktok" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           7. Unicode di TikTok
         </h2>
         <p>
@@ -205,7 +205,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 8. Unicode on WhatsApp */}
       <section id="8-unicode-on-whatsapp" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           8. Unicode di WhatsApp
         </h2>
         <p>
@@ -215,7 +215,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 9. Unicode on Discord */}
       <section id="9-unicode-on-discord" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           9. Unicode di Discord
         </h2>
         <p>
@@ -225,7 +225,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 10. Unicode on Facebook */}
       <section id="10-unicode-on-facebook" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           10. Unicode di Facebook
         </h2>
         <p>
@@ -235,7 +235,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 11. Unicode compatibility */}
       <section id="11-unicode-compatibility" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           11. Kompatibilitas Perangkat & Masalah Kotak (□)
         </h2>
         <p>
@@ -256,7 +256,7 @@ export const ArticleContentBody: React.FC<ArticleContentBodyProps> = ({ onCopy }
 
       {/* 12. Frequently asked questions */}
       <section id="12-frequently-asked-questions" className="scroll-mt-28">
-        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800">
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-100 mb-4 pb-2 border-b border-slate-800 heading-gradient-soft-bright">
           12. Pertanyaan Umum (FAQ)
         </h2>
         <p>

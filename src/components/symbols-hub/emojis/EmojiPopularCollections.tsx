@@ -30,7 +30,7 @@ export const EmojiPopularCollections: React.FC<EmojiPopularCollectionsProps> = (
             <Sparkles className="w-4 h-4" />
             <span>Curated Collections</span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Popular Emoji Collections
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

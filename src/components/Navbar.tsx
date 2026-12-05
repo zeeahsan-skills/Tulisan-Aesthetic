@@ -7,6 +7,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, Sun, Moon, Menu, X } from 'lucide-react';
 import { useTheme } from '@/context/ThemeContext';
 import { useLanguage } from '@/context/LanguageContext';
+import { useSound } from '@/lib/sound/SoundContext';
+import { SoundToggle } from '@/components/SoundToggle';
 import { NAVIGATION_ITEMS } from '@/lib/navigation';
 import { NavDropdown } from '@/components/navigation/NavDropdown';
 import { MobileNavAccordion } from '@/components/navigation/MobileNavAccordion';
@@ -14,6 +16,17 @@ import { MobileNavAccordion } from '@/components/navigation/MobileNavAccordion';
 export function Navbar() {
   const { theme, toggleTheme } = useTheme();
   const { lang, setLang, t } = useLanguage();
+  const { playSelect } = useSound();
+
+  const handleToggleTheme = () => {
+    toggleTheme();
+    playSelect();
+  };
+
+  const handleSetLang = (newLang: 'id' | 'en') => {
+    setLang(newLang);
+    playSelect();
+  };
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mounted, setMounted] = React.useState(false);
   const pathname = usePathname();
@@ -60,7 +73,7 @@ export function Navbar() {
             {/* Language Switcher */}
             <div className="flex items-center p-1 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
               <button
-                onClick={() => setLang('id')}
+                onClick={() => handleSetLang('id')}
                 className={`px-2.5 py-1 text-xs font-semibold rounded-lg transition-all ${
                   lang === 'id'
                     ? 'bg-purple-600 text-white shadow-sm'
@@ -70,7 +83,7 @@ export function Navbar() {
                 🇮🇩 ID
               </button>
               <button
-                onClick={() => setLang('en')}
+                onClick={() => handleSetLang('en')}
                 className={`px-2.5 py-1 text-xs font-semibold rounded-lg transition-all ${
                   lang === 'en'
                     ? 'bg-purple-600 text-white shadow-sm'
@@ -83,12 +96,15 @@ export function Navbar() {
 
             {/* Dark Mode Toggle */}
             <button
-              onClick={toggleTheme}
+              onClick={handleToggleTheme}
               aria-label="Toggle Dark Mode"
               className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-pink-400 transition-all duration-200"
             >
               {mounted && theme === 'dark' ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
             </button>
+
+            {/* Sound Effects Toggle */}
+            <SoundToggle variant="desktop" />
 
             {/* CTA Button */}
             <Link
@@ -102,8 +118,9 @@ export function Navbar() {
 
           {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center gap-2">
+            <SoundToggle variant="mobile" />
             <button
-              onClick={toggleTheme}
+              onClick={handleToggleTheme}
               aria-label="Toggle Dark Mode"
               className="p-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300"
             >
@@ -147,7 +164,7 @@ export function Navbar() {
               <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Bahasa:</span>
               <div className="flex gap-2">
                 <button
-                  onClick={() => setLang('id')}
+                  onClick={() => handleSetLang('id')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
                     lang === 'id' ? 'bg-purple-600 text-white' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
                   }`}
@@ -155,7 +172,7 @@ export function Navbar() {
                   🇮🇩 ID
                 </button>
                 <button
-                  onClick={() => setLang('en')}
+                  onClick={() => handleSetLang('en')}
                   className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
                     lang === 'en' ? 'bg-purple-600 text-white' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
                   }`}

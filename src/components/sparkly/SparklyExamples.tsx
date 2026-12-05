@@ -89,7 +89,7 @@ export function SparklyExamples({ onCopy }: SparklyExamplesProps) {
             <Sparkles className="w-4 h-4" />
             <span>Inspirasi Siap Salin</span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3">
+          <h2 className="text-2xl sm:text-4xl font-extrabold mb-3 heading-gradient-soft-bright">
             Contoh Gaya Font Sparkly Populer
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">

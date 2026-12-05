@@ -91,7 +91,7 @@ export function SymbolsSubPagesGrid() {
             <Star className="w-3.5 h-3.5" />
             Katalog Halaman Simbol Khusus
           </span>
-          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins">
+          <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white font-poppins heading-gradient-soft-bright">
             Direktori Halaman Simbol Spesifik
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300">

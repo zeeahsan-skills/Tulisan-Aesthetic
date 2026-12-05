@@ -4,11 +4,14 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { FACEBOOK_FAQS } from '@/lib/facebook-faqs';
+import { useSound } from '@/lib/sound/SoundContext';
 
 export function FacebookFAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const { playOpen } = useSound();
 
   const toggleAccordion = (idx: number) => {
+    if (openIndex !== idx) playOpen();
     setOpenIndex((prev) => (prev === idx ? null : idx));
   };
 
@@ -39,7 +42,7 @@ export function FacebookFAQ() {
             <HelpCircle className="w-4 h-4" />
             <span>Pertanyaan Umum (FAQ)</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Pertanyaan seputar{' '}
             <span className="bg-gradient-to-r from-blue-600 via-indigo-500 to-purple-600 bg-clip-text text-transparent">
               Facebook Font Generator

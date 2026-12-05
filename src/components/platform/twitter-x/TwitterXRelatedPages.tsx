@@ -15,7 +15,7 @@ export function TwitterXRelatedPages() {
     <section className="py-12 bg-white dark:bg-slate-900 border-b border-slate-200/60 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins">
+          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
             Jelajahi Generator Platform Terkait
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
