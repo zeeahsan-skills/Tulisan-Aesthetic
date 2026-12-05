@@ -71,7 +71,7 @@ export default function ContactPage() {
               <Mail className="w-8 h-8" />
             </div>
             <div>
-              <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins">
+              <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-flow animate-rise-in">
                 Hubungi Kami
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">

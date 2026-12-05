@@ -100,3 +100,184 @@
   border: 3px solid #ec4899;
 }
 
+/* ============================================================
+   Premium flowing-gradient typography & motion system
+   One shared system for every page heading: purple -> violet
+   -> pink -> magenta light flowing through the text, a subtle
+   3D depth layer and a soft neon glow. CSS-only animation
+   (no JS loops), disabled under prefers-reduced-motion.
+   ============================================================ */
+
+@keyframes heading-gradient-flow {
+  from {
+    background-position: 200% 50%;
+  }
+  to {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Flowing gradient heading for pages whose hero sits on the
+   normal page background (light in light mode, dark in dark
+   mode — stops deepen/brighten per mode to stay readable). */
+.heading-gradient-flow {
+  background-image: linear-gradient(
+    100deg,
+    #7c3aed 0%,
+    #9333ea 22%,
+    #c026d3 45%,
+    #db2777 68%,
+    #9333ea 85%,
+    #7c3aed 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-flow 10s linear infinite;
+  filter:
+    drop-shadow(0 2px 1px rgb(88 28 135 / 0.2))
+    drop-shadow(0 0 16px rgb(192 38 211 / 0.18));
+}
+
+.dark .heading-gradient-flow {
+  background-image: linear-gradient(
+    100deg,
+    #a78bfa 0%,
+    #c084fc 25%,
+    #e879f9 50%,
+    #f472b6 75%,
+    #a78bfa 100%
+  );
+  filter:
+    drop-shadow(0 2px 1px rgb(0 0 0 / 0.35))
+    drop-shadow(0 0 18px rgb(232 121 249 / 0.3));
+}
+
+/* Bright variant for headings on always-dark hero surfaces
+   (blog hub, blog articles, Simbol FF) in both modes. */
+.heading-gradient-flow-bright {
+  background-image: linear-gradient(
+    100deg,
+    #c4b5fd 0%,
+    #d8b4fe 25%,
+    #f0abfc 50%,
+    #f9a8d4 75%,
+    #c4b5fd 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heading-gradient-flow 10s linear infinite;
+  filter:
+    drop-shadow(0 2px 1px rgb(0 0 0 / 0.35))
+    drop-shadow(0 0 18px rgb(240 171 252 / 0.3));
+}
+
+/* Layered 3D depth + soft glow for solid-colour headings. */
+.text-3d-glow {
+  text-shadow:
+    0 1px 0 rgb(255 255 255 / 0.4),
+    0 2px 0 rgb(147 51 234 / 0.16),
+    0 8px 22px rgb(192 38 211 / 0.22);
+}
+
+.dark .text-3d-glow {
+  text-shadow:
+    0 1px 0 rgb(0 0 0 / 0.45),
+    0 2px 0 rgb(88 28 135 / 0.4),
+    0 8px 24px rgb(217 70 239 / 0.32);
+}
+
+/* Subtle hero entrance (fade + slight rise), with optional
+   stagger delays for supporting text. */
+.animate-rise-in {
+  animation: rise-in 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.animate-rise-in-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.animate-rise-in-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.animate-rise-in-delay-3 {
+  animation-delay: 0.24s;
+}
+
+/* Shared hover elevation for cards and buttons. */
+.card-hover-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 34px -14px rgb(147 51 234 / 0.28);
+}
+
+.btn-hover-lift {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.btn-hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px -12px rgb(147 51 234 / 0.4);
+}
+
+/* Fallback for browsers without background-clip: text —
+   headings fall back to a solid readable colour. */
+@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+  .heading-gradient-flow,
+  .heading-gradient-flow-bright {
+    background-image: none;
+    animation: none;
+    filter: none;
+    color: inherit;
+  }
+
+  .dark .heading-gradient-flow,
+  .heading-gradient-flow-bright {
+    color: #ffffff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heading-gradient-flow,
+  .heading-gradient-flow-bright {
+    animation: none;
+  }
+
+  .animate-rise-in {
+    animation: none;
+  }
+
+  .card-hover-lift,
+  .btn-hover-lift {
+    transition: none;
+  }
+
+  .card-hover-lift:hover,
+  .btn-hover-lift:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
+

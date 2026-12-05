@@ -63,7 +63,7 @@ export const IGHeroHeader: React.FC<IGHeroHeaderProps> = ({ onCopy }) => {
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-pink-100 via-purple-200 to-rose-200"
+          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight heading-gradient-flow-bright"
         >
           {INSTAGRAM_ARTICLE_META.title}
         </motion.h1>

@@ -87,7 +87,7 @@ export function AngkaHero({ onCopy }: AngkaHeroProps) {
           transition={{ delay: 0.1 }}
           className="text-center mt-6 max-w-4xl mx-auto"
         >
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white font-poppins leading-[1.15]">
+          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white font-poppins leading-[1.15] heading-gradient-flow">
             Generator Angka /{' '}
             <span className="bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-600 bg-clip-text text-transparent">
               Angka Keren

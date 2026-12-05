@@ -115,7 +115,7 @@ export default function DynamicBlogArticleClientPage({ post }: Props) {
             </div>
 
             {/* Main Title H1 */}
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight text-white font-poppins">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight text-white font-poppins heading-gradient-flow-bright">
               {post.title}
             </h1>
 

@@ -66,7 +66,7 @@ export const WhatsAppHeroHeader: React.FC<WhatsAppHeroHeaderProps> = ({ onCopy }
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-emerald-200 via-teal-200 to-cyan-200"
+          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight heading-gradient-flow-bright"
         >
           {WHATSAPP_ARTICLE_META.title}
         </motion.h1>

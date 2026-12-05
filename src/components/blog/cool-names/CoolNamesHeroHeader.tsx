@@ -63,7 +63,7 @@ export const CoolNamesHeroHeader: React.FC<CoolNamesHeroHeaderProps> = ({ onCopy
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight bg-clip-text text-transparent bg-gradient-to-r from-purple-100 via-pink-200 to-indigo-200"
+          className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 leading-tight heading-gradient-flow-bright"
         >
           {COOL_NAMES_ARTICLE_META.title}
         </motion.h1>

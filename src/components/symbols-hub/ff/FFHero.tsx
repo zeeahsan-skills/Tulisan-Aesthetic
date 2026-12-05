@@ -24,7 +24,7 @@ export function FFHero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.05 }}
-            className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-poppins leading-tight"
+            className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-poppins leading-tight heading-gradient-flow-bright"
           >
             Simbol FF Keren untuk Nickname Free Fire
           </motion.h1>

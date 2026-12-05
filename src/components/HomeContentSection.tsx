@@ -152,7 +152,7 @@ export function HomeContentSection() {
             {categoryGuide.map((cat) => (
               <div
                 key={cat.title}
-                className="p-6 rounded-3xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-purple-900/30 flex flex-col justify-between"
+                className="p-6 rounded-3xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-purple-900/30 flex flex-col justify-between card-hover-lift"
               >
                 <div>
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white font-poppins leading-snug">

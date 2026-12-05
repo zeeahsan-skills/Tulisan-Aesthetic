@@ -38,7 +38,7 @@ export const BlogHero: React.FC<BlogHeroProps> = ({
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-4"
         >
-          <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-200 via-pink-300 to-indigo-300">
+          <span className="heading-gradient-flow-bright">
             Tulisan Aesthetic Blog
           </span>
         </motion.h1>
