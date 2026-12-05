@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { FontGenerator } from '@/components/FontGenerator';
+import { SearchBar } from '@/components/SearchBar';
 
 interface HeroSectionProps {
   onCopy: (text: string) => void;
@@ -21,6 +22,7 @@ export function HeroSection({ onCopy }: HeroSectionProps) {
           { label: 'Nickname Game', value: 'ShadowX Pro' },
         ]}
         onCopy={onCopy}
+        headerSlot={<SearchBar />}
       />
     </div>
   );
