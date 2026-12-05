@@ -21,14 +21,12 @@ export type PageTheme =
   | 'tools'
   | 'home';
 
-/** What sort of element received the click. */
-export type ClickKind =
-  | 'link'
-  | 'button'
-  | 'card'
-  | 'tab'
-  | 'accordion'
-  | 'generic';
+/**
+ * What sort of interactive element received the click. Clicks with no
+ * interactive ancestor (empty space / page background) are not a kind
+ * at all — they stay silent and never reach this layer.
+ */
+export type ClickKind = 'link' | 'button' | 'card' | 'tab' | 'accordion';
 
 const GAME_SLUGS = new Set([
   'free-fire',
@@ -122,9 +120,9 @@ export interface ClickKindModifier {
 }
 
 /**
- * The same page voice, shaded by what was clicked. Plain background /
- * text clicks ('generic') are the quietest of all — half gain — so the
- * page itself only whispers, while real controls speak slightly louder.
+ * The same page voice, shaded by which control was clicked — buttons
+ * speak slightly louder, cards/tabs/accordions a touch softer or
+ * shifted. (Background clicks never get here; they are silent.)
  */
 export const CLICK_KIND_MODIFIERS: Record<ClickKind, ClickKindModifier> = {
   link: { gainMul: 1.0, freqMul: 1.0 },
@@ -132,5 +130,4 @@ export const CLICK_KIND_MODIFIERS: Record<ClickKind, ClickKindModifier> = {
   card: { gainMul: 0.85, freqMul: 1.12 },
   tab: { gainMul: 0.9, freqMul: 1.06 },
   accordion: { gainMul: 0.9, freqMul: 0.9 },
-  generic: { gainMul: 0.5, freqMul: 1.0 },
 };

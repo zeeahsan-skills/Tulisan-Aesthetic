@@ -21,8 +21,12 @@ const STORAGE_KEY = 'ta-sound-enabled';
  * this site are plain elements carrying `cursor-pointer` (symbol/font
  * grids) or `role="option"` (search suggestions), so those count as
  * cards once real controls have had their chance.
+ *
+ * Returns null when the click landed on plain page background / empty
+ * space with no interactive ancestor — Ahsan asked for those clicks to
+ * stay completely silent, so the caller skips playback entirely.
  */
-function classifyClickKind(target: Element): ClickKind {
+export function classifyClickKind(target: Element): ClickKind | null {
   if (target.closest('[role="tab"]')) return 'tab';
   if (target.closest('button[aria-expanded], [aria-expanded][role="button"]')) {
     return 'accordion';
@@ -31,7 +35,7 @@ function classifyClickKind(target: Element): ClickKind {
   if (target.closest('[role="option"]')) return 'card';
   if (target.closest('button, [role="button"]')) return 'button';
   if (target.closest('[class~="cursor-pointer"]')) return 'card';
-  return 'generic';
+  return null;
 }
 
 interface SoundContextValue {
@@ -110,10 +114,11 @@ export function SoundProvider({ children }: { children: React.ReactNode }) {
       if (selection && !selection.isCollapsed && selection.toString().trim()) {
         return;
       }
-      playThemedClick(
-        getPageTheme(window.location.pathname),
-        classifyClickKind(target),
-      );
+      // Clicks on empty space / page background (no interactive
+      // ancestor) get NO sound at all — only real controls speak.
+      const kind = classifyClickKind(target);
+      if (!kind) return;
+      playThemedClick(getPageTheme(window.location.pathname), kind);
     };
     document.addEventListener('click', onClick, { passive: true });
     return () => document.removeEventListener('click', onClick);
