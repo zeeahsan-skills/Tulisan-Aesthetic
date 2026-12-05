@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { WHATSAPP_ARTICLE_META } from '@/lib/whatsapp-article';
-import { Clock, User, Calendar, Share2, ChevronRight, MessageCircle } from 'lucide-react';
+import { User, Share2, ChevronRight, MessageCircle } from 'lucide-react';
 
 interface WhatsAppHeroHeaderProps {
   onCopy: (msg: string) => void;

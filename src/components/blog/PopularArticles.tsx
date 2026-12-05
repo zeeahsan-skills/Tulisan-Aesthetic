@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { BLOG_POSTS_DATA } from '@/lib/blog-posts';
-import { TrendingUp, Clock, User, ArrowRight } from 'lucide-react';
+import { TrendingUp, User, ArrowRight } from 'lucide-react';
 
 export const PopularArticles: React.FC = () => {
   const popularPosts = BLOG_POSTS_DATA.filter((p) => p.isPopular);

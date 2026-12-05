@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { UNICODE_ARTICLE_META } from '@/lib/unicode-guide-article';
-import { Clock, User, Calendar, Share2, Sparkles, ChevronRight } from 'lucide-react';
+import { User, Share2, Sparkles, ChevronRight } from 'lucide-react';
 
 interface ArticleHeroHeaderProps {
   onCopy: (msg: string) => void;

@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { COOL_NAMES_ARTICLE_META } from '@/lib/cool-names-article';
-import { Clock, User, Calendar, Share2, Sparkles, ChevronRight } from 'lucide-react';
+import { User, Share2, Sparkles, ChevronRight } from 'lucide-react';
 
 interface CoolNamesHeroHeaderProps {
   onCopy: (msg: string) => void;

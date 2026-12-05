@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { BLOG_POSTS_DATA } from '@/lib/blog-posts';
-import { Clock, User, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { User, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface BlogArticleGridProps {
   searchQuery: string;

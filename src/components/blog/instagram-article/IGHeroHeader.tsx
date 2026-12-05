@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { INSTAGRAM_ARTICLE_META } from '@/lib/instagram-article';
-import { Clock, User, Calendar, Share2, Sparkles, ChevronRight, Camera } from 'lucide-react';
+import { User, Share2, Sparkles, ChevronRight, Camera } from 'lucide-react';
 
 interface IGHeroHeaderProps {
   onCopy: (msg: string) => void;
