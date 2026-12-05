@@ -34,6 +34,8 @@ interface FontGeneratorProps {
   pageSlug?: string;
   customStyles?: FontStyle[];
   quickPresets?: QuickPreset[];
+  /** Optional extra content rendered under the subtitle (e.g. site search on the homepage). */
+  headerSlot?: React.ReactNode;
 }
 
 export function FontGenerator({
@@ -46,6 +48,7 @@ export function FontGenerator({
   pageSlug,
   customStyles,
   quickPresets,
+  headerSlot,
 }: FontGeneratorProps) {
   // Load configuration if pageSlug is provided
   const config = pageSlug ? getFontPageConfig(pageSlug) : undefined;
@@ -237,6 +240,17 @@ export function FontGenerator({
           >
             {displaySubtitle}
           </motion.p>
+
+          {headerSlot && (
+            <motion.div
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.15 }}
+              className="mt-6"
+            >
+              {headerSlot}
+            </motion.div>
+          )}
         </div>
 
         {/* Input Box Card */}
