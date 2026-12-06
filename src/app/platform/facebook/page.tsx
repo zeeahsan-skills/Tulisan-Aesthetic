@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'fb status generator',
     'font messenger aesthetic',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform/facebook',
   },

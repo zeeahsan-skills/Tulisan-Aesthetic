@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     'tulisan glitter copy paste',
     'aesthetic sparkly text',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/sparkly',
   },

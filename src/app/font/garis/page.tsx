@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'crossed out font tiktok',
     'slash text generator',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/garis',
   },

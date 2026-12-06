@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'nama squad mlbb',
     'simbol nickname mlbb',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/mobile-legends',
   },

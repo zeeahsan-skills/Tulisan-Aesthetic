@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'nomor cantik bio instagram',
     'font angka free fire',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/angka',
   },

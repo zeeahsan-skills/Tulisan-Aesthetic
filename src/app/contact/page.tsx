@@ -7,14 +7,14 @@ import { Mail, MessageSquare, Send, ArrowLeft } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Hubungi Kami - Tulisan Aesthetic',
   description:
-    'Hubungi tim Tulisan Aesthetic jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
+    'Hubungi Ahsan Malik, pengelola Tulisan Aesthetic, jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/contact',
   },
   openGraph: {
     title: 'Hubungi Kami - Tulisan Aesthetic',
     description:
-      'Hubungi tim Tulisan Aesthetic jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
+      'Hubungi Ahsan Malik, pengelola Tulisan Aesthetic, jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
     url: 'https://www.tulisanaesthethic.site/contact',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Hubungi Kami - Tulisan Aesthetic',
     description:
-      'Hubungi tim Tulisan Aesthetic jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
+      'Hubungi Ahsan Malik, pengelola Tulisan Aesthetic, jika memiliki pertanyaan, kritik, atau saran pengembangan fitur generator teks aesthetic.',
   },
   robots: 'index, follow',
 };

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     'spasi kosong ff',
     'esports name generator',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/game',
   },

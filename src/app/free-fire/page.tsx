@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'generator nama ff',
     'spasi kosong ff',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/free-fire',
   },

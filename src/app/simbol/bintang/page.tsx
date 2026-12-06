@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'simbol bintang unicode',
     'copy paste star symbol',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol/bintang',
   },

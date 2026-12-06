@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'font unicode whatsapp',
     'tulisan miring wa',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform/whatsapp',
   },

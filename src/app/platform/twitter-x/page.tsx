@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     'font display name twitter',
     'unicode text twitter x',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform/twitter-x',
   },

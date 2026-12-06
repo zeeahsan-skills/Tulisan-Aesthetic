@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'username roblox imut',
     'simbol nama roblox',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/roblox',
   },

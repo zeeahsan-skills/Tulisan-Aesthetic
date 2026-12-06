@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     'italic text',
     'font bio instagram miring',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/miring-kursif',
   },

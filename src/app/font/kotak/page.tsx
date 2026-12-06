@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'enclosed squared font',
     'gaya tulisan kotak',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/kotak',
   },

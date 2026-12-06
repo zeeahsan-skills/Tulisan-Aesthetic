@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     'simbol clan pubg',
     'nama pubg pro player',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/pubg-mobile',
   },

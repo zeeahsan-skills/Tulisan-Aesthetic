@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'queen crown symbol',
     'copy paste crown symbol',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol/mahkota',
   },

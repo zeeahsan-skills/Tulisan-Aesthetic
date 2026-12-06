@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'penghitung kalimat',
     'cek jumlah karakter bio',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/penghitung-kata',
   },

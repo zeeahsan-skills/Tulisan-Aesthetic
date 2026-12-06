@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'retro font copy paste',
     'font nostalgia aesthetic',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/vintage',
   },

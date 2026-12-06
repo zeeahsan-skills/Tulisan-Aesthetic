@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'font undangan nikah online',
     'handwriting generator',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/terhubung',
   },

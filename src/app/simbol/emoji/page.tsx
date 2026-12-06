@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'emoji aesthetic',
     'kaomoji dan emoji',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol/emoji',
   },

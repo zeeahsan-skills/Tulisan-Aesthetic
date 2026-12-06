@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'font bio instagram',
     'font wa keren',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/huruf-keren',
   },

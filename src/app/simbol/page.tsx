@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     'border aesthetic',
     'simbol nama game',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol',
   },

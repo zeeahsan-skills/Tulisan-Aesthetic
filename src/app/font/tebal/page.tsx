@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'bold font generator',
     'teks tebal copy paste',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/tebal',
   },

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'font unicode instagram',
     'tulisan sambung bio ig',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform/instagram',
   },

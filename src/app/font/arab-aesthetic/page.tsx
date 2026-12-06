@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'font arab aesthetic',
     'ucapan arab copy paste',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/arab-aesthetic',
   },

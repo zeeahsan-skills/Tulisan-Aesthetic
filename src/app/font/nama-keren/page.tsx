@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'stylish username',
     'nama bio aesthetic',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/nama-keren',
   },

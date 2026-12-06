@@ -18,7 +18,7 @@ export const BLOG_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah saya bisa mengajukan permintaan topik tutorial atau nama game?',
-    a: 'Tentu! Anda dapat menghubungi tim penulis kami melalui halaman Kontak untuk memberikan saran topik atau pertanyaan seputar font Unicode.',
+    a: 'Tentu! Anda dapat menghubungi penulisnya, Ahsan Malik, melalui halaman Kontak untuk memberikan saran topik atau pertanyaan seputar font Unicode.',
   },
   {
     q: 'Bagaimana cara mencari artikel spesifik di blog?',

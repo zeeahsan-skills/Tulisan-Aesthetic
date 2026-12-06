@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'generator tulisan medsos',
     'unicode font converter',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform',
   },

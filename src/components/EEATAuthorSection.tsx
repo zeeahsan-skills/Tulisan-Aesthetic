@@ -47,10 +47,10 @@ export function EEATAuthorSection() {
             </div>
             <div>
               <h3 className="text-base font-bold text-slate-900 dark:text-white font-poppins">
-                Tim Pengembang Dedicated
+                Dikelola oleh Ahsan Malik
               </h3>
               <p className="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Dikelola oleh tim pengembang antarmuka web Indonesia dengan pengujian berkala pada iOS, Android, Instagram, TikTok, dan game esports.
+                Situs ini dibuat dan dikelola langsung oleh Ahsan Malik, pengembang web independen. Setiap gaya font diuji dengan teks contoh untuk memastikan tidak ada karakter yang rusak atau hilang.
               </p>
             </div>
           </div>

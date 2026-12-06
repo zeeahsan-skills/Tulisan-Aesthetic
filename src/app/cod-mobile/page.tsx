@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'nickname codm aesthetic',
     'simbol clan codm',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/cod-mobile',
   },

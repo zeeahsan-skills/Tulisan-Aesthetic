@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'font whatsapp bulat',
     'font imut cute generator',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/gelembung',
   },

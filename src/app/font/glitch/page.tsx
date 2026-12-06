@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'zalgo font copy paste',
     'font seram free fire',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/glitch',
   },

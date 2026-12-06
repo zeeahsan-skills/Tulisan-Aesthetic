@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     'white heart symbol',
     'black heart symbol',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol/hati',
   },

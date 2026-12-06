@@ -120,7 +120,7 @@ export function Footer() {
                 {t.footer.contact}
               </h4>
               <p className="text-sm leading-relaxed mt-2 text-slate-400 group-hover:text-slate-300 transition">
-                Punya pertanyaan atau saran fitur baru? Hubungi tim pengembang kami.
+                Punya pertanyaan atau saran fitur baru? Hubungi Ahsan Malik, pengembang situs ini.
               </p>
             </Link>
             <div className="pt-1">

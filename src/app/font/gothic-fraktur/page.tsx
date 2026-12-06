@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'tulisan jerman kuno',
     'font gothic instagram bio',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/font/gothic-fraktur',
   },

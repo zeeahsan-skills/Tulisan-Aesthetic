@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'simbol ff copy paste',
     'nickname ff bersimbol',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/simbol/ff',
   },

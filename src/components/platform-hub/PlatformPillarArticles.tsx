@@ -40,7 +40,7 @@ export function PlatformPillarArticles() {
             Panduan Tipografi Platform Terbaru
           </h2>
           <p className="mt-4 text-base text-slate-600 dark:text-slate-400">
-            Pelajari tips dan strategi mendalam dari artikel edukasi tim Tulisan Aesthetic.
+            Pelajari tips dan strategi mendalam dari artikel edukasi Tulisan Aesthetic.
           </p>
         </div>
 

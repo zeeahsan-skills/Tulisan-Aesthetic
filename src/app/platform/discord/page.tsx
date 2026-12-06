@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'discord bio aesthetic',
     'font gothic discord',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/platform/discord',
   },
