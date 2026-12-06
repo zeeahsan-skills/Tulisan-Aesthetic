@@ -85,7 +85,7 @@ export function HomeContentSection() {
     },
     {
       title: 'Pilih Gaya dengan Dukungan Terluas',
-      desc: 'Tidak semua HP mendukung blok Unicode terbaru. Untuk teks yang akan dilihat banyak orang — misalnya nama toko online atau grup WhatsApp keluarga — gunakan gaya populer seperti Bold Sans, Small Caps, atau Monospace yang terbukti tampil stabil di Android dan iPhone.',
+      desc: 'Tidak semua HP mendukung blok Unicode terbaru. Untuk teks yang akan dilihat banyak orang — misalnya nama toko online atau grup WhatsApp keluarga — gunakan gaya populer seperti Bold Sans, Small Caps, atau Monospace yang umumnya tampil stabil di Android dan iPhone.',
     },
     {
       title: 'Sesuaikan dengan Batas Karakter Platform',

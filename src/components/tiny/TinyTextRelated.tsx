@@ -47,7 +47,7 @@ export function TinyTextRelated() {
       url: '/font/kotak',
       desc: 'Teks dalam bingkai kotak outline & solid.',
       icon: Square,
-      preview: '🄰🄷🅂🄰🄽 🄺🄾🅃🄰🄺',
+      preview: '🄽🄰🄼🄰 🄺🄾🅃🄰🄺',
     },
     {
       title: 'Generator Nama Keren',

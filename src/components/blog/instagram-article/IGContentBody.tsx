@@ -44,6 +44,9 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         <p>
           Aplikasi Instagram membaca karakter tersebut sebagai <strong>simbol Unicode internasional</strong> yang sudah ada di dalam sistem operasi smartphone. Karena itu, tulisan langsung tampil rapi tanpa memerlukan instalasi aplikasi tambahan.
         </p>
+        <p>
+          Dua konsekuensi penting mengikuti cara kerja ini. Pertama, teks bergaya <strong>tidak terbaca sebagai kata kunci biasa</strong> oleh pencarian Instagram, karena mesin pencari membaca karakter matematikanya sebagai simbol, bukan huruf Latin. Kedua, sebagian pembaca layar (screen reader) dapat mengeja karakter tersebut huruf per huruf. Karena itu, gunakan font aesthetic untuk aksen dan biarkan kata kunci penting — nama usaha, profesi, atau kota Anda — tetap dalam huruf biasa pada kolom Nama agar profil mudah ditemukan dan diakses semua orang.
+        </p>
       </section>
 
       {/* 3. Mengapa Menggunakan Unicode? */}
@@ -52,13 +55,16 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
           3. Mengapa Menggunakan Unicode?
         </h2>
         <p>
-          Unicode adalah standar universal yang didukung secara resmi oleh Meta (Instagram, WhatsApp, Facebook), Apple (iOS), Google (Android), dan Microsoft.
+          Unicode adalah standar universal yang didukung oleh platform dan sistem operasi modern seperti Instagram, WhatsApp, Facebook, iOS, Android, dan Windows.
+        </p>
+        <p>
+          Instagram sendiri tidak menyediakan cara resmi untuk mengganti font bawaan bio dengan file font pilihan pengguna. Satu-satunya jalan yang bekerja di semua akun tanpa aplikasi tambahan adalah karakter Unicode, karena yang Anda tempel bukanlah gambar atau file font, melainkan teks asli yang dikenali sistem. Itulah juga sebabnya teks yang sama bisa dipindah apa adanya ke TikTok, WhatsApp, dan Discord.
         </p>
         <div className="my-6 p-4 rounded-2xl bg-pink-950/40 border border-pink-500/30 flex gap-3 text-xs sm:text-sm">
           <Info className="w-5 h-5 text-pink-400 shrink-0 mt-0.5" />
           <div>
             <strong className="text-pink-200 block mb-1">Keunggulan Standar Unicode:</strong>
-            100% aman untuk akun Instagram Anda, tidak memicu pembatasan algoritma, dan dapat dibaca di jutaan HP pengikut tanpa rusak.
+            umumnya aman untuk akun Instagram Anda dan dapat dibaca di sebagian besar HP pengikut.
           </div>
         </div>
       </section>
@@ -83,6 +89,9 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
           5. Font Terbaik untuk Bio Instagram
         </h2>
         <p>Gaya font paling populer dan estetik untuk mempercantik Bio Instagram:</p>
+        <p>
+          Contoh susunan bio tiga baris yang seimbang: baris pertama nama tampilan dengan Small Caps seperti <strong>✦ ᴀɴɴᴀ • ᴘʜᴏᴛᴏɢʀᴀᴘʜʏ ✦</strong>, baris kedua deskripsi singkat dengan huruf biasa agar mudah dicari ("Fotografer pernikahan — Jakarta"), dan baris ketiga ajakan bertindak dengan Script seperti <strong>𝒷𝑜𝑜𝓀𝒾𝓃𝑔 𝒹𝓂 𝑜𝓅𝑒𝓃</strong>. Pola ini memberi aksen estetik tanpa mengorbankan keterbacaan info utama.
+        </p>
 
         {/* Copyable Font Sample Grid */}
         <div className="my-6 p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
@@ -122,6 +131,12 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         <p>
           Anda dapat menyalin font aesthetic ke kolom <strong>Nama Tampilan (Display Name)</strong> profil Instagram agar nama profil Anda tampil estetik di bagian atas feed.
         </p>
+        <p>
+          Kolom Nama juga ikut terindeks pencarian Instagram, jadi susun isinya seperti judul: nama + kata kunci profesi. Contohnya <strong>𝒟𝑒𝓌𝒾 • MUA Surabaya</strong> tetap memuat kata "MUA Surabaya" dalam huruf biasa di bagian akhir, sehingga calon pelanggan yang mencari jasa makeup di Surabaya tetap dapat menemukan profil Anda.
+        </p>
+        <p>
+          Bedakan dua kolom yang sering tertukar. <strong>Username</strong> (diawali @) hanya menerima huruf, angka, titik, dan garis bawah, sehingga tidak bisa diisi font Unicode — dan memang sebaiknya tetap sederhana karena username adalah alamat akun Anda untuk tag, mention, dan pencarian. Yang bisa dihias adalah kolom <strong>Nama</strong>, yaitu teks tebal di baris pertama profil.
+        </p>
       </section>
 
       {/* 7. Font untuk Caption */}
@@ -131,6 +146,12 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         </h2>
         <p>
           Gunakan font aesthetic pada kalimat pembuka caption foto/Reels untuk menarik perhatian pembaca dalam 3 detik pertama saat mereka melakukan scrolling feed.
+        </p>
+        <p>
+          Untuk ajakan bertindak (CTA) seperti nomor WhatsApp, kode promo, atau instruksi "cek tautan di bio", selalu gunakan teks biasa. Teks bergaya yang disalin pembaca ke aplikasi lain dapat berubah bentuk, sedangkan angka dan tautan dalam huruf standar selalu aman untuk disalin-tempel.
+        </p>
+        <p>
+          Struktur caption yang aman: gunakan font aesthetic hanya pada 3-5 kata pertama sebagai judul, lalu tulis isi caption dengan huruf biasa. Feed Instagram memotong caption setelah beberapa baris pertama, sehingga judul bergaya berfungsi sebagai sampul yang memutuskan apakah pembaca menekan "selengkapnya" atau lanjut menggulir.
         </p>
       </section>
 
@@ -142,6 +163,12 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         <p>
           Salin teks font Unicode ke stiker teks Story Instagram Anda untuk menciptakan kutipan harian (Daily Quote) atau pengumuman visual yang estetik.
         </p>
+        <p>
+          Jaga teks Story tetap pendek — maksimal satu kalimat singkat per Story. Latar foto atau video yang ramai membuat font tipis seperti Script sulit dibaca, jadi untuk pengumuman penting pilih gaya yang lebih tegas seperti Bold Sans atau Small Caps, dan letakkan di area gambar yang relatif kosong.
+        </p>
+        <p>
+          Caranya: buat teks di generator, salin, lalu di editor Story ketuk stiker teks, tempel, dan atur ukuran serta warnanya seperti teks biasa. Karena teks hasil tempel adalah karakter asli (bukan stiker gambar), Anda tetap bisa mengubah warna dan latar teksnya mengikuti fitur bawaan Story.
+        </p>
       </section>
 
       {/* 9. Font untuk Komentar */}
@@ -152,6 +179,12 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         <p>
           Tinggalkan komentar yang unik dan menonjol di unggahan kreator favorit Anda dengan menyelipkan kaomoji dan gaya huruf berbingkai.
         </p>
+        <p>
+          Sebaliknya, hindari komentar bergaya untuk pertanyaan serius, komplain, atau penawaran bisnis. Di konteks tersebut, teks biasa yang sopan terasa jauh lebih kredibel, dan komentar bergaya berisiko dianggap spam oleh pemilik akun maupun filter otomatis Instagram.
+        </p>
+        <p>
+          Komentar bergaya paling efektif untuk sapaan singkat, ucapan selamat, atau jawaban kuis dari kreator — konteks di mana komentar memang dibaca sekilas oleh banyak orang. Sepasang simbol pembingkai seperti <strong>✧ (◕‿◕) ✧</strong> sudah cukup membuat komentar Anda berbeda tanpa terlihat berusaha terlalu keras.
+        </p>
       </section>
 
       {/* 10. Tips Memilih Font yang Mudah Dibaca */}
@@ -159,6 +192,9 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-200 dark:border-slate-800 heading-gradient-soft">
           10. Tips Memilih Font yang Mudah Dibaca
         </h2>
+        <p>
+          Uji sederhana sebelum menyimpan bio: tunjukkan draf bio Anda kepada satu teman dan minta ia membacanya sekilas dalam waktu tiga detik. Jika ia bisa menyebutkan nama dan profesi Anda tanpa mengeja, keterbacaannya sudah baik. Jika ia harus berhenti dan menebak huruf, ganti gaya font tersebut dengan Small Caps atau Bold Sans yang lebih lugas.
+        </p>
         <div className="my-6 p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex gap-3 text-xs sm:text-sm">
           <Lightbulb className="w-5 h-5 text-purple-400 shrink-0 mt-0.5" />
           <div>
@@ -193,6 +229,9 @@ export const IGContentBody: React.FC<IGContentBodyProps> = ({ onCopy }) => {
         </h2>
         <p>
           Berikut adalah ringkasan pertanyaan terbanyak seputar penggunaan font aesthetic di Instagram.
+        </p>
+        <p>
+          Secara ringkas: pakai font Unicode sebagai aksen pada kolom Nama, judul caption, dan teks Story; pertahankan username dan kata kunci penting dalam huruf biasa; dan selalu utamakan keterbacaan di atas dekorasi. Dengan keseimbangan itu, profil Anda terlihat estetik sekaligus tetap mudah ditemukan dan dihubungi.
         </p>
       </section>
     </article>

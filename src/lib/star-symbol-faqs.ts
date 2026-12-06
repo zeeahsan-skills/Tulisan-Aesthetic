@@ -42,6 +42,6 @@ export const STAR_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah simbol bintang ini bisa memicu tanda sensor (#) di game?',
-    a: 'Tidak. Karakter bintang dasar yang kami sediakan bersumber dari UTF-8 yang sepenuhnya aman dari sistem sensor otomatis.',
+    a: 'Umumnya tidak. Karakter bintang dasar yang kami sediakan bersumber dari UTF-8 — karakter teks standar. Meski begitu, setiap game memiliki filter nama masing-masing.',
   },
 ];

@@ -26,7 +26,7 @@ export const VALORANT_FAQS: ValorantFAQItem[] = [
   },
   {
     q: 'Apakah menggunakan font aesthetic di Valorant bisa terkena ban?',
-    a: 'Tidak. Generator ini hanya menghasilkan karakter teks standar Unicode UTF-8 yang sah untuk Riot ID. Ini bukan cheat atau modifikasi file game pihak ketiga, sehingga 100% aman dari Vanguard ban.',
+    a: 'Tidak. Generator ini hanya menghasilkan karakter teks standar Unicode UTF-8 untuk Riot ID. Ini bukan cheat atau modifikasi file game pihak ketiga. Meski begitu, tetap patuhi aturan nama dari Riot Games.',
   },
   {
     q: 'Berapa batas karakter maksimal untuk nama di Valorant?',
@@ -43,5 +43,13 @@ export const VALORANT_FAQS: ValorantFAQItem[] = [
   {
     q: 'Bagaimana cara menggunakan nickname hasil generator ini di Valorant?',
     a: 'Pilih style nickname favorit Anda di generator halaman ini, klik tombol "Copy" (Salin), lalu paste ke kolom Riot ID Game Name di account.riotgames.com sebelum mengonfirmasi perubahan nama.',
+  },
+  {
+    q: 'Apakah Game Name Riot ID boleh memakai spasi?',
+    a: 'Boleh. Game Name pada Riot ID dapat mengandung spasi, misalnya "Jett Diff" atau "Sova Main", sehingga nama dapat terbaca natural tanpa simbol tambahan. Perlu diingat, spasi juga terhitung dalam batas 16 karakter, jadi gunakan seperlunya dan pastikan total panjang nama Anda tidak melebihi batas.',
+  },
+  {
+    q: 'Apakah mengganti Riot ID memengaruhi rank, agent, atau daftar teman saya?',
+    a: 'Tidak. Mengganti Riot ID hanya mengubah nama yang ditampilkan. Rank, agent yang terbuka, skin, dan progres akun tetap terikat pada akun Riot Anda, bukan pada nama. Daftar teman Anda juga tidak hilang — teman tetap terhubung ke akun Anda dan akan melihat Riot ID baru Anda setelah perubahan disimpan.',
   },
 ];

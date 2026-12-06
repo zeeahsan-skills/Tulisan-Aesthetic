@@ -13,7 +13,7 @@ export const TIKTOK_FAQS = [
   },
   {
     q: 'Apakah aman menggunakannya pada akun TikTok Creator atau Bisnis?',
-    a: 'Ya, 100% aman. Karakter yang dihasilkan adalah teks Unicode resmi yang diakui secara global dan tidak melanggar Pedoman Komunitas maupun Kebijakan Ketentuan Layanan TikTok.',
+    a: 'Umumnya aman. Karakter yang dihasilkan adalah teks Unicode standar yang diakui secara global. Selama penggunaannya mematuhi Pedoman Komunitas dan Ketentuan Layanan TikTok, karakter ini umumnya tidak bermasalah.',
   },
   {
     q: 'Berapa batas karakter untuk Bio dan Display Name TikTok?',
@@ -37,6 +37,6 @@ export const TIKTOK_FAQS = [
   },
   {
     q: 'Bagaimana jika teks yang saya tempel terlihat berupa simbol kotak kosong (tanda silang)?',
-    a: 'Semua gaya font di Tulisan Aesthetic telah diuji untuk kompatibilitas tinggi. Jika menggunakan HP versi lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh 99.9% perangkat seluler.',
+    a: 'Semua gaya font di Tulisan Aesthetic telah diuji untuk kompatibilitas tinggi. Jika menggunakan HP versi lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh sebagian besar perangkat seluler modern.',
   },
 ];

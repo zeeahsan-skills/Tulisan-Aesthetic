@@ -91,7 +91,7 @@ export function AngkaUnicodeExplanation() {
               </h3>
             </div>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-base">
-              Simbol digit Unicode didukung resmi oleh semua sistem operasi termasuk Android, iOS (iPhone/iPad), Windows, macOS, serta aplikasi sosial media dan game online terpopuler seperti Free Fire, Mobile Legends, Discord, TikTok, WhatsApp, dan Facebook.
+              Simbol digit Unicode didukung oleh berbagai sistem operasi modern termasuk Android, iOS (iPhone/iPad), Windows, macOS, serta aplikasi sosial media dan game online terpopuler seperti Free Fire, Mobile Legends, Discord, TikTok, WhatsApp, dan Facebook.
             </p>
           </motion.div>
 

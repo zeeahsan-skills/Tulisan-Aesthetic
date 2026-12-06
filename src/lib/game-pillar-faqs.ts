@@ -42,7 +42,7 @@ export const GAME_PILLAR_FAQS: FAQItem[] = [
   {
     question: 'Mengapa sebagian simbol game tidak bisa disimpan di dalam game?',
     answer:
-      'Setiap pengembang game memiliki daftar filter karakter yang dilarang untuk mencegah penyalahgunaan. Alat generator kami telah menyaring simbol-simbol yang terbukti valid dan lolos verifikasi sistem game populer.',
+      'Setiap pengembang game memiliki daftar filter karakter yang dilarang untuk mencegah penyalahgunaan. Alat generator kami menyediakan simbol-simbol Unicode standar yang umum dipakai di game populer — ketersediaan karakter tertentu tetap tergantung filter masing-masing game.',
   },
   {
     question: 'Bagaimana tips membuat nama game keren agar tidak pasaran?',
@@ -52,7 +52,7 @@ export const GAME_PILLAR_FAQS: FAQItem[] = [
   {
     question: 'Apakah ada risiko terkena sanksi atau banned jika memakai font aesthetic?',
     answer:
-      'Tidak ada risiko banned. Penggunaan simbol Unicode resmi adalah fitur standar yang didukung oleh mesin game dan tidak memanipulasi file sistem game (non-cheat).',
+      'Penggunaan simbol Unicode standar bukanlah cheat: karakter ini adalah teks standar yang didukung oleh mesin game dan tidak memanipulasi file sistem game. Meski begitu, setiap game memiliki aturan nama masing-masing yang tetap perlu dipatuhi.',
   },
   {
     question: 'Apakah generator nickname ini diperbarui secara berkala?',

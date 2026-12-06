@@ -8,7 +8,7 @@ export function RelatedFonts() {
   const relatedList = [
     {
       title: 'Huruf Keren (Small Caps)',
-      href: '/#popular-fonts',
+      href: '/font/huruf-keren',
       preview: 'ᵀᵁᴸᴵˢᴬᴺ ᴬᴱˢᵀᴴᴱᵀᴵᶜ',
       desc: 'Huruf kapital mini superscript yang rapi dan elegan.',
       icon: Sparkles,
@@ -16,7 +16,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Font Tebal (Bold Sans)',
-      href: '/#popular-fonts',
+      href: '/font/tebal',
       preview: '𝗧𝘂𝗹𝗶𝘀𝗮𝗻 𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰',
       desc: 'Teks tebal sans-serif untuk judul & highlight pesan.',
       icon: Type,
@@ -24,7 +24,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Font Kursif (Cursive)',
-      href: '/#popular-fonts',
+      href: '/font/miring-kursif',
       preview: '𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜ℯ𝓈𝓉𝒽ℯ𝓉𝒾𝒸',
       desc: 'Gaya tulisan tangan feminin dan berkelas.',
       icon: PenTool,
@@ -32,7 +32,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Bubble Font (Melingkar)',
-      href: '/#popular-fonts',
+      href: '/font/gelembung',
       preview: 'Ⓣⓤⓛⓘⓢⓐⓝ Ⓐⓔⓢⓣⓗⓔⓣⓘⓒ',
       desc: 'Teks dalam lingkaran bulat imut dan menarik.',
       icon: Circle,
@@ -40,7 +40,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Tiny Font (Superscript)',
-      href: '/#popular-fonts',
+      href: '/font/tiny',
       preview: 'ᵗᵘˡⁱˢᵃⁿ ᵃᵉˢᵗʰᵉᵗⁱᶜ',
       desc: 'Huruf berukuran mini untuk bio & komentar TikTok.',
       icon: Hash,
@@ -48,7 +48,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Sparkly Font & Decor',
-      href: '/#symbols',
+      href: '/font/sparkly',
       preview: '✧･ﾟ: * 𝕿𝖚𝖑𝖎𝖘𝖆𝖓 * :･ﾟ✧',
       desc: 'Kombinasi simbol bintang, kilau, dan border cantik.',
       icon: Sparkles,

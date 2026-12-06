@@ -40,7 +40,7 @@ export const WhatsAppRelatedLinks: React.FC = () => {
     {
       title: 'Generator Huruf Keren',
       path: '/font/huruf-keren',
-      desc: 'Ubah abjad latin biasa menjadi font estetik 100+ gaya unik.',
+      desc: 'Ubah abjad latin biasa menjadi font estetik 50 gaya unik.',
       icon: <Type className="w-5 h-5 text-teal-400" />,
     },
   ];

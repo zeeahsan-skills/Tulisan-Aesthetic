@@ -23,7 +23,7 @@ export function GameUnicodeCompatibility() {
     {
       icon: ShieldCheck,
       title: 'Aman Tanpa Manipulasi File (Non-Cheat)',
-      desc: 'Memakai simbol Unicode 100% aman dan sah di sistem game karena merupakan fitur teks resmi perangkat seluler.',
+      desc: 'Memakai simbol Unicode umumnya aman di sistem game karena merupakan karakter teks standar perangkat seluler.',
     },
   ];
 

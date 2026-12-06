@@ -13,7 +13,7 @@ export const ArrowUnicodeExplanation: React.FC = () => {
             Memahami Simbol Panah Unicode & Navigasi
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            Penjelasan teknis tentang pengkodean simbol panah Unicode, panah matematika, vs emoji serta garansi kompatibilitas.
+            Penjelasan teknis tentang pengkodean simbol panah Unicode, panah matematika, vs emoji serta kompatibilitasnya.
           </p>
         </div>
 

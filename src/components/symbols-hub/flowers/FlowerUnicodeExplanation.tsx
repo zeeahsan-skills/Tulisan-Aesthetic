@@ -68,7 +68,7 @@ export const FlowerUnicodeExplanation: React.FC = () => {
               Kompatibilitas Lintas Perangkat
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Seluruh 150+ simbol bunga di direktori ini dijamin tampil rapi dan konsisten di Android, iOS, Windows, macOS, serta aplikasi media sosial dan messenger.
+              Seluruh 92 simbol bunga di direktori ini umumnya tampil rapi dan konsisten di Android, iOS, Windows, macOS, serta aplikasi media sosial dan messenger.
             </p>
           </motion.div>
 

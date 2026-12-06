@@ -47,7 +47,7 @@ export function KotakFAQ() {
       a: 'Tentu saja. Situs ini responsif dan dapat diakses cepat melalui browser Safari iPhone maupun Chrome Android.',
     },
     {
-      q: 'Bagaimana cara membuat nama clan gamer dengan mahkota kotak (👑 🄰🄷🅂🄰🄽 👑)?',
+      q: 'Bagaimana cara membuat nama clan gamer dengan mahkota kotak (👑 🄽🄰🄼🄰 👑)?',
       a: 'Pilih preset "Square Royal Crown 👑" pada generator kami untuk mendapatkan teks kotak bertema mahkota dalam satu klik.',
     },
   ];

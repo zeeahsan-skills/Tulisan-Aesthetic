@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import KaomojiClientPage from './KaomojiClientPage';
 
 export const metadata: Metadata = {
-  title: 'Kaomoji Jepang - Copy Paste 500+ Text Faces',
+  title: 'Kaomoji Jepang - Copy Paste 136 Text Faces',
   description:
-    '500+ kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
+    '136 kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
   keywords: [
     'kaomoji collection',
     'kaomoji aesthetic',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/kaomoji',
   },
   openGraph: {
-    title: 'Kaomoji Jepang - Copy Paste 500+ Text Faces',
+    title: 'Kaomoji Jepang - Copy Paste 136 Text Faces',
     description:
-      '500+ kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
+      '136 kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
     url: 'https://www.tulisanaesthethic.site/simbol/kaomoji',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Kaomoji Jepang - Copy Paste 500+ Text Faces',
+    title: 'Kaomoji Jepang - Copy Paste 136 Text Faces',
     description:
-      '500+ kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
+      '136 kaomoji Jepang aesthetic (◕‿◕) ¯\\_(ツ)_/¯ untuk WA, TikTok, IG & Discord. Salin emotikon teks lucu dan unik sekali klik gratis.',
   },
   robots: 'index, follow',
 };

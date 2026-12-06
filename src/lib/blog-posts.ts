@@ -49,7 +49,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Pelajari cara menggunakan Unicode untuk membuat tulisan keren di WhatsApp, mulai dari nama profil, bio, status, hingga pesan.',
     category: 'WhatsApp',
-    author: 'Tulisan Aesthetic Editorial Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-emerald-500 via-teal-500 to-cyan-600',
     isPopular: true,
   },
@@ -59,7 +59,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Pelajari cara menggunakan font TikTok dengan Unicode untuk membuat profil, username, bio, caption, dan komentar menjadi lebih menarik.',
     category: 'TikTok',
-    author: 'Tulisan Aesthetic Editorial Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-cyan-500 via-pink-500 to-purple-600',
     isPopular: true,
   },
@@ -69,7 +69,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Panduan lengkap mengubah teks bio Instagram dengan font aesthetic Unicode, simbol bintang, dan kaomoji unik agar profil terlihat aesthetic.',
     category: 'Instagram',
-    author: 'Aesthetic Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-pink-600 to-purple-600',
     isPopular: true,
   },
@@ -79,7 +79,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Cara membuat nama keren aesthetic untuk IG, TikTok, WA & game. Tips memilih font Unicode dan simbol yang cocok.',
     category: 'Gaming Names',
-    author: 'Tulisan Aesthetic Editorial Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-orange-600 to-amber-600',
     isPopular: true,
   },
@@ -89,7 +89,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Trik mudah memformat tulisan WhatsApp menjadi cetak tebal, miring, tercoret, dan font gelembung lingkaran hanya menggunakan generator online.',
     category: 'WhatsApp',
-    author: 'Tech Writer',
+    author: 'Ahsan Malik',
     coverGradient: 'from-emerald-600 to-teal-600',
     isPopular: true,
   },
@@ -99,7 +99,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Mengenal emotikon teks Jepang (Kaomoji) (◕‿◕) dan cara menggunakannya di postingan TikTok, pesan WhatsApp, dan bio Discord.',
     category: 'Kaomoji',
-    author: 'Aesthetic Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-teal-600 to-cyan-600',
     isPopular: true,
   },
@@ -109,7 +109,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Tutorial step-by-step mengubah nama tampilan di Roblox agar keren dan beda dari pemain lain menggunakan Unicode generator.',
     category: 'Roblox',
-    author: 'Gaming Strategist',
+    author: 'Ahsan Malik',
     coverGradient: 'from-cyan-600 to-blue-600',
     isPopular: true,
   },
@@ -119,7 +119,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Panduan lengkap Unicode: cara kerja, sejarah, perbedaan dengan ASCII, dan mengapa dipakai untuk membuat tulisan aesthetic.',
     category: 'Unicode',
-    author: 'SEO Architect',
+    author: 'Ahsan Malik',
     coverGradient: 'from-purple-600 to-indigo-600',
     isPopular: true,
   },
@@ -129,7 +129,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Ide nama squad MLBB bahasa Inggris & Latin dengan lambang panah, mahkota, dan huruf gothic fraktur untuk turnamen esport.',
     category: 'Mobile Legends',
-    author: 'Gaming Strategist',
+    author: 'Ahsan Malik',
     coverGradient: 'from-blue-600 to-sky-600',
   },
   {
@@ -138,7 +138,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Tips mengoptimalkan teks caption TikTok dengan kombinasi font miring, emoji berwarna, dan hashtag estetik untuk menaikkan engagement.',
     category: 'TikTok',
-    author: 'Content Marketer',
+    author: 'Ahsan Malik',
     coverGradient: 'from-pink-600 to-rose-600',
   },
   {
@@ -147,7 +147,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Trik mempercantik tampilan chat server Discord dan deskripsi profil menggunakan sintaks Markdown serta karakter generator font.',
     category: 'Discord',
-    author: 'Tech Writer',
+    author: 'Ahsan Malik',
     coverGradient: 'from-indigo-600 to-violet-600',
   },
   {
@@ -156,7 +156,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Jelajahi variasi simbol Unicode bintang (★, ✦, ✨) dan bunga (🌸, 🌹, 🌺) untuk dekorasi bio Instagram dan postingan blog.',
     category: 'Symbols',
-    author: 'Aesthetic Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-amber-600 to-yellow-600',
   },
   {
@@ -165,7 +165,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Daftar nama klan PUBGM elegan dengan ornamen panah ➜, petir ⚡, dan huruf kecil subscript superscript yang siap digunakan.',
     category: 'PUBG',
-    author: 'Gaming Strategist',
+    author: 'Ahsan Malik',
     coverGradient: 'from-orange-600 to-yellow-600',
   },
   {
@@ -174,7 +174,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
     description:
       'Ulasan perbandingan antara emoji grafis gambar berwarna dan emotikon teks kaomoji klasik dalam komunikasi pesan singkat.',
     category: 'Emoji',
-    author: 'Aesthetic Team',
+    author: 'Ahsan Malik',
     coverGradient: 'from-emerald-600 to-green-600',
   },
 ];

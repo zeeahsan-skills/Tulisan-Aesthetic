@@ -75,7 +75,7 @@ export function PopularFonts({ onCopy }: PopularFontsProps) {
       preview: 'T̷u̷l̷i̷s̷a̷n̷ ̷A̷e̷s̷t̷h̷e̷t̷i̷c̷',
       desc: 'Efek teks rusak cyber (cyberpunk glitch). Favorit pro player esports & komunitas gaming.',
       color: 'from-violet-600 to-pink-600',
-      href: '/font/menakutkan',
+      href: '/font/glitch',
     },
     {
       id: 'vintage',
@@ -84,7 +84,7 @@ export function PopularFonts({ onCopy }: PopularFontsProps) {
       preview: '𝚃𝚞𝚕𝚒𝚜𝚊𝚗 𝙰𝚎𝚜𝚝𝚑𝚎𝚝𝚒𝚌',
       desc: 'Gaya huruf mesin ketik klasik bermodel monospace. Cocok untuk kutipan puisi atau bio retro.',
       color: 'from-orange-500 to-amber-700',
-      href: '/font/garis',
+      href: '/font/vintage',
     },
     {
       id: 'random',
@@ -93,7 +93,7 @@ export function PopularFonts({ onCopy }: PopularFontsProps) {
       preview: '꧁༺ ᵀᵁᴸᴵˢᴬᴺ ᴬᴱˢᵀᴴᴱᵀᴵᶜ ༻꧂',
       desc: 'Kombinasi otomatis simbol mahkota, sayap, dan bintang dengan font aesthetic pilihan.',
       color: 'from-pink-500 to-purple-600',
-      href: '/font/nama-keren',
+      href: '/font/random',
     },
   ];
 

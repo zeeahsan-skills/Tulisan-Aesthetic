@@ -22,7 +22,7 @@ export const PUBG_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah penggunaan simbol Unicode ini aman dari sanksi Banned PUBG Mobile?',
-    a: 'Sangat aman. Semua karakter dan simbol yang dihasilkan berasal dari pustaka standar Unicode internasional yang didukung resmi oleh engine Unreal Engine 4 PUBG Mobile tanpa melanggar ketentuan layanan (ToS).',
+    a: 'Umumnya aman. Semua karakter dan simbol yang dihasilkan berasal dari pustaka standar Unicode internasional — bukan cheat atau modifikasi game. Meski begitu, tetap patuhi ketentuan layanan (ToS) dan aturan nama PUBG Mobile.',
   },
   {
     q: 'Apakah generator nama PUBG Mobile ini gratis?',
@@ -43,5 +43,13 @@ export const PUBG_FAQS: FAQItem[] = [
   {
     q: 'Bagaimana jika nama yang saya inginkan sudah digunakan player lain?',
     a: 'Anda dapat mengombinasikan karakter kapital mini, menambahkan simbol Jepang (父, 乡), atau menggunakan karakter spasi transparan agar nickname Anda tetap unik meski kata dasarnya sama.',
+  },
+  {
+    q: 'Apakah spasi transparan dan simbol ikut terhitung dalam batas 14 karakter PUBG Mobile?',
+    a: 'Umumnya ya. Setiap karakter yang Anda tempel — huruf, angka, simbol, maupun spasi transparan — dihitung sebagai bagian dari nama. Karena itu, rencanakan kombinasi Anda: gunakan nama inti yang pendek, tambahkan tag clan, dan sisakan ruang untuk simbol. Jika nama ditolak karena terlalu panjang, kurangi ornamen terlebih dahulu sebelum memendekkan nama inti.',
+  },
+  {
+    q: 'Bisakah saya memakai gaya yang sama untuk nama clan dan nickname pribadi?',
+    a: 'Bisa, dan cara ini justru dianjurkan untuk squad yang serius. Gunakan gaya huruf dan simbol pembuka yang sama pada nama clan dan nickname setiap anggota, misalnya tag clan berformat Small Caps diikuti nama panggilan bergaya Bold. Keseragaman ini membuat roster clan Anda terlihat profesional di lobi, hasil pertandingan, dan siaran turnamen.',
   },
 ];

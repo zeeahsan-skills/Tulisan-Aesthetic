@@ -32,7 +32,7 @@ export const SymbolsCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Temukan dan salin ribuan simbol Unicode, kaomoji, dan ornamen estetik sekarang juga. 100% Gratis, kompatibel universal, dan instan!
+            Temukan dan salin ribuan simbol Unicode, kaomoji, dan ornamen estetik sekarang juga. 100% Gratis dan instan!
           </p>
 
           <button

@@ -12,7 +12,7 @@ export function RandomFAQ() {
   const randomFaqs = [
     {
       q: 'Apa itu Font Random & Acak Generator?',
-      a: 'Font Random Generator adalah fitur pengubah teks online yang memadukan 50+ gaya font Unicode (Small Caps, Script, Bubble, Gothic, Tebal) dan perhiasan simbol secara acak untuk menciptakan hasil yang unik.',
+      a: 'Font Random Generator adalah fitur pengubah teks online yang memadukan 50 gaya font Unicode (Small Caps, Script, Bubble, Gothic, Tebal) dan perhiasan simbol secara acak untuk menciptakan hasil yang unik.',
     },
     {
       q: 'Bagaimana cara menggunakan fitur "Acak Teks"?',

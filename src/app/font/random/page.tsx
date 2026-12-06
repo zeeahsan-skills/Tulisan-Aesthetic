@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import RandomClientPage from './RandomClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Random - Mix Styles & Symbols',
+  title: 'Font Random - Acak & Campur Semua Gaya Font',
   description:
-    'Random font mixer: campur gaya font & simbol acak untuk nama unik. Klik sampai dapat yang pas.',
+    'Font random: acak & campur semua gaya font Unicode + simbol dalam satu tempat. Untuk eksplorasi teks bebas sampai ketemu kombinasi paling unik.',
   keywords: [
     'font random',
     'generator font acak',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/random',
   },
   openGraph: {
-    title: 'Font Random - Mix Styles & Symbols',
+    title: 'Font Random - Acak & Campur Semua Gaya Font',
     description:
-      'Random font mixer: campur gaya font & simbol acak untuk nama unik. Klik sampai dapat yang pas.',
+      'Font random: acak & campur semua gaya font Unicode + simbol dalam satu tempat. Untuk eksplorasi teks bebas sampai ketemu kombinasi paling unik.',
     url: 'https://www.tulisanaesthethic.site/font/random',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Random - Mix Styles & Symbols',
+    title: 'Font Random - Acak & Campur Semua Gaya Font',
     description:
-      'Random font mixer: campur gaya font & simbol acak untuk nama unik. Klik sampai dapat yang pas.',
+      'Font random: acak & campur semua gaya font Unicode + simbol dalam satu tempat. Untuk eksplorasi teks bebas sampai ketemu kombinasi paling unik.',
   },
   robots: 'index, follow',
 };

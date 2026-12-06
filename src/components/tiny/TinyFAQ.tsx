@@ -35,7 +35,7 @@ export function TinyFAQ() {
       a: 'Dalam standar Unicode asli, karakter superscript awalnya dirancang untuk notasi matematika dan fonetik, sehingga beberapa abjad khusus direpresentasikan dengan simbol fonetik serupa.',
     },
     {
-      q: 'Apa perbedaan antara font superscript (ᵃʰˢᵃⁿ) dan Small Caps (ᴀʜsᴀɴ)?',
+      q: 'Apa perbedaan antara font superscript (ⁿᵃᵐᵃ) dan Small Caps (ɴᴀᴍᴀ)?',
       a: 'Font superscript mengganti karakter huruf kecil biasa menjadi bentuk mini terangkat di bagian atas baris, sedangkan Small Caps menggunakan bentuk kapital berskala mini dengan ukuran seragam.',
     },
     {
@@ -47,7 +47,7 @@ export function TinyFAQ() {
       a: 'Bisa! Teks kecil superscript dan Small Caps dapat dikirimkan di status WhatsApp, obrolan pribadi, dan pesan grup tanpa merusak format.',
     },
     {
-      q: 'Bagaimana cara membuat nama aesthetic dengan huruf kecil dan hiasan sayap (꧁༺ ᵃʰˢᵃⁿ ༻꧂)?',
+      q: 'Bagaimana cara membuat nama aesthetic dengan huruf kecil dan hiasan sayap (꧁༺ ⁿᵃᵐᵃ ༻꧂)?',
       a: 'Pilih preset "Tiny Wings ꧁༺ ༻꧂" atau "Small Caps Wings" pada generator kami untuk mendapatkan kombinasi huruf kecil dengan border sayap malaikat estetik.',
     },
   ];

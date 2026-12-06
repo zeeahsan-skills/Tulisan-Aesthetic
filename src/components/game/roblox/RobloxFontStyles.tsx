@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Copy, Heart, Share2, Eye, Check } from 'lucide-react';
-import { ALL_FONT_STYLES } from '@/lib/unicode-engine';
+import { Copy, Heart, Share2, Eye, Check, ChevronDown } from 'lucide-react';
+import { ALL_FONT_STYLES, sampleForStyle } from '@/lib/unicode-engine';
 
 interface RobloxFontStylesProps {
   onCopy: (msg: string) => void;
@@ -66,7 +66,11 @@ export const RobloxFontStyles: React.FC<RobloxFontStylesProps> = ({ onCopy }) =>
     }
   };
 
-  const displayStyles = ALL_FONT_STYLES.slice(0, 16);
+  const [showAll, setShowAll] = useState(false);
+
+  const displayStyles = showAll
+    ? ALL_FONT_STYLES
+    : ALL_FONT_STYLES.slice(0, 16);
 
   return (
     <section className="py-16 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200/60 dark:border-slate-800/60">
@@ -95,7 +99,7 @@ export const RobloxFontStyles: React.FC<RobloxFontStylesProps> = ({ onCopy }) =>
         {/* Font Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 sm:gap-6">
           {displayStyles.map((style, idx) => {
-            const transformed = style.transform(baseText.trim() || 'Roblox');
+            const transformed = style.transform(sampleForStyle(style, baseText.trim() || 'Roblox'));
             const decorated = `꧁⚔️${transformed}⚔️꧂`;
             const isFav = favorites.includes(style.id);
             const isCopied = copiedId === style.id;
@@ -169,6 +173,25 @@ export const RobloxFontStyles: React.FC<RobloxFontStylesProps> = ({ onCopy }) =>
             );
           })}
         </div>
+
+
+        {/* Show More / Show Less Toggle */}
+        {ALL_FONT_STYLES.length > 16 && (
+          <div className="mt-10 text-center">
+            <button
+              onClick={() => setShowAll((prev) => !prev)}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-emerald-600 text-white text-sm font-bold shadow-md shadow-emerald-500/20 hover:bg-emerald-500 transition"
+              aria-expanded={showAll}
+            >
+              {showAll
+                ? 'Lihat Lebih Sedikit'
+                : `Lihat Lebih Banyak (${ALL_FONT_STYLES.length - 16} gaya lagi)`}
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`}
+              />
+            </button>
+          </div>
+        )}
 
         {/* Modal Preview Dialog */}
         {previewItem && (

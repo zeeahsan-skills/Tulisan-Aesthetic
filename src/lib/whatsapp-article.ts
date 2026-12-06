@@ -27,7 +27,7 @@ export const WHATSAPP_ARTICLE_META = {
   subtitle:
     'Pelajari cara menggunakan Unicode untuk membuat tulisan keren di WhatsApp, mulai dari nama profil, bio, status, hingga pesan.',
   category: 'WhatsApp Guide',
-  author: 'Tulisan Aesthetic Editorial Team',
+  author: 'Ahsan Malik',
   coverGradient: 'from-emerald-500 via-teal-500 to-cyan-600',
   slug: 'font-whatsapp',
 };
@@ -43,7 +43,7 @@ export const WHATSAPP_ARTICLE_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah penggunaan generator font WhatsApp ini aman dan tidak dibanned?',
-    a: 'Sangat aman 100%! Karakter yang dihasilkan adalah standar Unicode internasional resmi yang didukung secara default oleh aplikasi WhatsApp (Meta) pada Android dan iOS.',
+    a: 'Umumnya aman. Karakter yang dihasilkan adalah standar Unicode internasional yang didukung secara default oleh aplikasi WhatsApp pada Android dan iOS.',
   },
   {
     q: 'Berapa batas karakter untuk Nama dan Info (Bio) WhatsApp?',

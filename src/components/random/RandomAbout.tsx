@@ -18,7 +18,7 @@ export function RandomAbout() {
               Apa Itu Font Random & Acak Generator?
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              <strong>Font Random Generator</strong> adalah fitur khusus yang menggabungkan dan mengacak 50+ variasi Unicode Font serta perhiasan simbol secara dinamis.
+              <strong>Font Random Generator</strong> adalah fitur khusus yang menggabungkan dan mengacak 50 variasi Unicode Font serta perhiasan simbol secara dinamis.
             </p>
             <p className="mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
               Fitur ini diciptakan bagi pengguna yang menginginkan tampilan nama akun game atau bio yang tidak pasaran (Anti-Mainstream) melalui satu kali klik tombol "Acak Teks".

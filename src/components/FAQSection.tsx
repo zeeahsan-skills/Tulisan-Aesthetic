@@ -23,7 +23,7 @@ export function FAQSection() {
     },
     {
       q: 'Apakah font estetik aman untuk Nickname Free Fire, PUBG & Mobile Legends?',
-      a: 'Sangat aman. Semua gaya font yang kami sediakan menggunakan standar karakter Unicode internasional yang didukung secara resmi oleh mesin game modern tanpa melanggar ketentuan layanan (Terms of Service).',
+      a: 'Umumnya aman. Semua gaya font yang kami sediakan menggunakan standar karakter Unicode internasional — teks standar, bukan cheat atau modifikasi game. Meski begitu, setiap game memiliki ketentuan layanan (Terms of Service) dan aturan nama masing-masing.',
     },
     {
       q: 'Mengapa karakter kadang berubah menjadi kotak-kotak (☒)?',
@@ -49,11 +49,13 @@ export function FAQSection() {
 
   const displayedFaqs = showAllFaqs ? faqData : faqData.slice(0, 4);
 
-  // FAQ Schema JSON-LD for Search Engines
+  // FAQ Schema JSON-LD for Search Engines.
+  // Built from displayedFaqs (not the full faqData) so the schema only ever
+  // describes FAQs that are actually rendered/visible on the page.
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faqData.map((faq) => ({
+    mainEntity: displayedFaqs.map((faq) => ({
       '@type': 'Question',
       name: faq.q,
       acceptedAnswer: {

@@ -2,8 +2,10 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Copy, Check, Heart, Share2 } from 'lucide-react';
+import { Copy, Check, Heart, Share2, ChevronDown } from 'lucide-react';
 import { ALL_FONT_STYLES } from '@/lib/unicode-engine';
+
+const INITIAL_STYLE_COUNT = 18;
 
 interface FacebookFontStylesProps {
   onCopy: (msg: string) => void;
@@ -12,6 +14,11 @@ interface FacebookFontStylesProps {
 export function FacebookFontStyles({ onCopy }: FacebookFontStylesProps) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
+  const [showAll, setShowAll] = useState(false);
+
+  const visibleStyles = showAll
+    ? ALL_FONT_STYLES
+    : ALL_FONT_STYLES.slice(0, INITIAL_STYLE_COUNT);
 
   const sampleText = 'Facebook Aesthetic Profile 📘';
 
@@ -61,7 +68,7 @@ export function FacebookFontStyles({ onCopy }: FacebookFontStylesProps) {
         </div>
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {ALL_FONT_STYLES.map((style, idx) => {
+          {visibleStyles.map((style, idx) => {
             const transformed = style.transform(sampleText);
             const isCopied = copiedId === style.id;
             const isFav = !!favorites[style.id];
@@ -125,6 +132,23 @@ export function FacebookFontStyles({ onCopy }: FacebookFontStylesProps) {
             );
           })}
         </div>
+
+        {ALL_FONT_STYLES.length > INITIAL_STYLE_COUNT && (
+          <div className="mt-12 text-center">
+            <button
+              onClick={() => setShowAll((prev) => !prev)}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white shadow-blue-500/20 text-sm font-bold shadow-md transition"
+              aria-expanded={showAll}
+            >
+              {showAll
+                ? 'Lihat Lebih Sedikit'
+                : `Lihat Lebih Banyak (${ALL_FONT_STYLES.length - INITIAL_STYLE_COUNT} gaya lagi)`}
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`}
+              />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -27,7 +27,7 @@ export const WhatsAppCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Ubah nama profil, info bio, dan pesan WhatsApp Anda menjadi tulisan aesthetic keren dengan 100+ gaya font Unicode 1-klik copy gratis.
+            Ubah nama profil, info bio, dan pesan WhatsApp Anda menjadi tulisan aesthetic keren dengan 50 gaya font Unicode 1-klik copy gratis.
           </p>
 
           <Link

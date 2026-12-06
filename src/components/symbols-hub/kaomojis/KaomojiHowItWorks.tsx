@@ -9,7 +9,7 @@ export const KaomojiHowItWorks: React.FC = () => {
     {
       step: '01',
       title: 'Pilih Kategori Emosi',
-      desc: 'Filter 500+ Kaomoji berdasarkan suasana hati Anda (Happy, Sad, Love, Angry, Cute, Shrug, Table Flip, dll).',
+      desc: 'Filter 136 Kaomoji berdasarkan suasana hati Anda (Happy, Sad, Love, Angry, Cute, Shrug, Table Flip, dll).',
       icon: <Search className="w-6 h-6 text-teal-400" />,
     },
     {

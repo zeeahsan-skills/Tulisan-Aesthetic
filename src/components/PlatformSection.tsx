@@ -52,7 +52,7 @@ export function PlatformSection() {
       gradient: 'from-amber-500 via-rose-500 to-purple-600',
       badge: 'Bio & Caption 150 Char',
       desc: t.platforms.igDesc,
-      tips: ['Cocok untuk Bio IG, Story Highlight, dan Name Tag', 'Font Small Caps & Cursive 100% terbaca di iOS & Android'],
+      tips: ['Cocok untuk Bio IG, Story Highlight, dan Name Tag', 'Font Small Caps & Cursive terbaca jelas di iOS & Android'],
       href: '/platform/instagram',
     },
     {
@@ -97,7 +97,7 @@ export function PlatformSection() {
       gradient: 'from-slate-700 to-slate-900',
       badge: 'Display Name & Bio',
       desc: t.platforms.twDesc,
-      tips: ['Display name unik tanpa terbentur sensor', 'Tweet aesthetic terlihat rapi di feed followers'],
+      tips: ['Display name unik dan tetap terbaca jelas', 'Tweet aesthetic terlihat rapi di feed followers'],
       href: '/platform/twitter-x',
     },
   ];

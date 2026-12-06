@@ -78,7 +78,7 @@ export function PopularGothicStyles({ onCopy }: PopularGothicStylesProps) {
             Gaya Font Gothic & Fraktur Populer
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400">
-            Pilih ragam variasi huruf Gothic, Old English, dan Fraktur yang 100% kompatibel di media sosial dan game.
+            Pilih ragam variasi huruf Gothic, Old English, dan Fraktur yang kompatibel di media sosial dan game.
           </p>
         </div>
 

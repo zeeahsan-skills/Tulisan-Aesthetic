@@ -14,7 +14,7 @@ export function FreeFireRelatedPages() {
   const relatedLinks = [
     {
       title: 'Huruf Keren Aesthetic',
-      path: '/font/berkilau',
+      path: '/font/huruf-keren',
       desc: 'Konversi teks huruf kecil superscript paling estetik.',
       icon: Sparkles,
       color: 'from-purple-500 to-indigo-600',
@@ -28,7 +28,7 @@ export function FreeFireRelatedPages() {
     },
     {
       title: 'Simbol & Kaomoji',
-      path: '/font/garis',
+      path: '/simbol',
       desc: 'Katalog ribuan simbol Jepang, emoticon & estetika.',
       icon: Shield,
       color: 'from-pink-500 to-rose-600',
@@ -42,14 +42,14 @@ export function FreeFireRelatedPages() {
     },
     {
       title: 'PUBG Mobile Name Generator',
-      path: '/font/nama-keren',
+      path: '/pubg-mobile',
       desc: 'Nickname estetik untuk player PUBG Mobile.',
       icon: Flame,
       color: 'from-orange-500 to-amber-600',
     },
     {
       title: 'Mobile Legends Name Generator',
-      path: '/font/nama-keren',
+      path: '/mobile-legends',
       desc: 'Generator nama akun MLBB berwibawa.',
       icon: Gamepad2,
       color: 'from-blue-600 to-indigo-600',

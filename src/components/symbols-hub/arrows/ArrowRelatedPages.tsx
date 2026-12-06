@@ -22,7 +22,7 @@ export const ArrowRelatedPages: React.FC = () => {
     {
       title: 'Star Symbols (Simbol Bintang)',
       path: '/simbol/bintang',
-      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 150+ variasi.',
+      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 100+ variasi.',
       icon: <Star className="w-5 h-5 text-amber-400" />,
     },
     {

@@ -6,7 +6,7 @@ export interface FAQItem {
 export const ARROW_FAQS: FAQItem[] = [
   {
     q: 'Apa itu Arrow Symbols (Simbol Panah)?',
-    a: 'Arrow Symbols adalah direktori berisi 200+ variasi simbol panah Unicode (seperti ➜, ➤, ➔, ➡, ↔️, ↩️, 🏹, 🏹✨) yang dapat dicopy-paste secara instan untuk bio media sosial, penunjuk link, presentasi, dokumen, UI website, dan nickname game.',
+    a: 'Arrow Symbols adalah direktori berisi 180 variasi simbol panah Unicode (seperti ➜, ➤, ➔, ➡, ↔️, ↩️, 🏹, 🏹✨) yang dapat dicopy-paste secara instan untuk bio media sosial, penunjuk link, presentasi, dokumen, UI website, dan nickname game.',
   },
   {
     q: 'Bagaimana cara menggunakan simbol panah untuk menunjuk link bio Instagram atau TikTok?',
@@ -18,7 +18,7 @@ export const ARROW_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah semua simbol panah ini kompatibel di semua perangkat HP dan komputer?',
-    a: 'Ya! Seluruh 200+ simbol panah pada direktori ini bersumber dari standar internasional Unicode (UTF-8) yang didukung secara universal oleh Android, iOS, Windows, macOS, serta aplikasi media sosial dan browser.',
+    a: 'Ya! Seluruh 180 simbol panah pada direktori ini bersumber dari standar internasional Unicode (UTF-8) yang didukung secara universal oleh Android, iOS, Windows, macOS, serta aplikasi media sosial dan browser.',
   },
   {
     q: 'Dapatkah saya menggunakan simbol panah pada slide presentasi PowerPoint dan Canva?',

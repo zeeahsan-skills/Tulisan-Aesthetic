@@ -65,10 +65,10 @@ export function MemutarUnicodeExplanation() {
               </p>
               <ul className="list-disc list-inside space-y-2 pl-2">
                 <li>
-                  <strong>Reversed Text (Cermin Urutan)</strong>: Membalik urutan huruf dari huruf terakhir ke huruf pertama (contoh: <code className="font-mono bg-purple-500/10 px-2 py-0.5 rounded text-purple-600 dark:text-pink-400">Ahsan ➔ nashA</code>). Bentuk fisik huruf tidak berubah.
+                  <strong>Reversed Text (Cermin Urutan)</strong>: Membalik urutan huruf dari huruf terakhir ke huruf pertama (contoh: <code className="font-mono bg-purple-500/10 px-2 py-0.5 rounded text-purple-600 dark:text-pink-400">Nama ➔ amaN</code>). Bentuk fisik huruf tidak berubah.
                 </li>
                 <li>
-                  <strong>Upside Down (Terbalik 180°)</strong>: Membalik bentuk fisik huruf 180 derajat sekaligus membalik urutan string (contoh: <code className="font-mono bg-purple-500/10 px-2 py-0.5 rounded text-purple-600 dark:text-pink-400">Ahsan ➔ ɐɥsɐu</code>). Hasilnya teks terlihat benar-benar diputar balik ketika dibaca!
+                  <strong>Upside Down (Terbalik 180°)</strong>: Membalik bentuk fisik huruf 180 derajat sekaligus membalik urutan string (contoh: <code className="font-mono bg-purple-500/10 px-2 py-0.5 rounded text-purple-600 dark:text-pink-400">Nama ➔ ɐɯɐN</code>). Hasilnya teks terlihat benar-benar diputar balik ketika dibaca!
                 </li>
               </ul>
             </div>

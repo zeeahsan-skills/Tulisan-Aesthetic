@@ -40,7 +40,7 @@ export function NamaKerenFAQ() {
     },
     {
       q: 'Apakah nama keren aman digunakan dan tidak menyebabkan akun game dibanned?',
-      a: 'Sangat aman. Nama ini terbuat dari teks murni Unicode yang didukung resmi oleh sistem pengembang game Free Fire, Mobile Legends, dan PUBG.',
+      a: 'Umumnya aman. Nama ini terbuat dari teks murni Unicode yang didukung oleh sistem game Free Fire, Mobile Legends, dan PUBG.',
     },
     {
       q: 'Apakah alat generator ini dapat diakses langsung dari HP Android & iPhone tanpa aplikasi?',

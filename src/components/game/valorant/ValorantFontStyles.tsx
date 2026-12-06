@@ -2,16 +2,23 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Copy, Check, Heart, Share2 } from 'lucide-react';
-import { ALL_FONT_STYLES } from '@/lib/unicode-engine';
+import { Copy, Check, Heart, Share2, ChevronDown } from 'lucide-react';
+import { ALL_FONT_STYLES, sampleForStyle } from '@/lib/unicode-engine';
 
 interface ValorantFontStylesProps {
   onCopy: (msg: string) => void;
 }
 
+const INITIAL_STYLE_COUNT = 18;
+
 export function ValorantFontStyles({ onCopy }: ValorantFontStylesProps) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
+  const [showAll, setShowAll] = useState(false);
+
+  const visibleStyles = showAll
+    ? ALL_FONT_STYLES
+    : ALL_FONT_STYLES.slice(0, INITIAL_STYLE_COUNT);
 
   const sampleText = 'VALORANT RADIANT 🎯';
 
@@ -61,8 +68,8 @@ export function ValorantFontStyles({ onCopy }: ValorantFontStylesProps) {
         </div>
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {ALL_FONT_STYLES.slice(0, 18).map((style, idx) => {
-            const transformed = style.transform(sampleText);
+          {visibleStyles.map((style, idx) => {
+            const transformed = style.transform(sampleForStyle(style, sampleText));
             const isCopied = copiedId === style.id;
             const isFav = !!favorites[style.id];
 
@@ -124,6 +131,23 @@ export function ValorantFontStyles({ onCopy }: ValorantFontStylesProps) {
             );
           })}
         </div>
+
+        {ALL_FONT_STYLES.length > INITIAL_STYLE_COUNT && (
+          <div className="mt-12 text-center">
+            <button
+              onClick={() => setShowAll((prev) => !prev)}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-rose-600 text-white text-sm font-bold shadow-md shadow-rose-500/20 hover:bg-rose-500 transition"
+              aria-expanded={showAll}
+            >
+              {showAll
+                ? 'Lihat Lebih Sedikit'
+                : `Lihat Lebih Banyak (${ALL_FONT_STYLES.length - INITIAL_STYLE_COUNT} gaya lagi)`}
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`}
+              />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

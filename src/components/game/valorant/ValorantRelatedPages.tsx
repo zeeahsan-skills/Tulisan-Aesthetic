@@ -46,7 +46,7 @@ export function ValorantRelatedPages() {
     {
       title: 'Simbol Hati Aesthetic',
       path: '/simbol/hati',
-      desc: 'Koleksi 150+ simbol hati ♡ ♥ ʚ♡ɞ untuk profil & couple ID.',
+      desc: 'Koleksi 106 simbol hati ♡ ♥ ʚ♡ɞ untuk profil & couple ID.',
       icon: <Heart className="w-5 h-5 text-rose-400" />,
     },
     {

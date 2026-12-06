@@ -73,10 +73,10 @@ export default function KaomojiClientPage() {
           articles={[
             {
               slug: 'kumpulan-kaomoji-jepang-lucu-terpopuler',
-              title: 'Kumpulan 500+ Kaomoji Jepang Lucu & Ekspresif untuk Bio Social Media',
+              title: 'Kumpulan 136 Kaomoji Jepang Lucu & Ekspresif untuk Bio Social Media',
               desc: 'Mengenal emotikon teks Jepang (Kaomoji) (◕‿◕) dan cara menggunakannya di postingan TikTok, pesan WhatsApp, dan bio Discord.',
               category: 'Kaomoji',
-              badge: '500+ Koleksi',
+              badge: '136 Koleksi',
             },
             {
               slug: 'emoji-vs-kaomoji-perbedaan-dan-cara-pakai',

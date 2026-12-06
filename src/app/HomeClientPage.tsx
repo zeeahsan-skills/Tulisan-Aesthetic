@@ -48,7 +48,7 @@ export default function HomeClientPage({
       priceCurrency: 'IDR',
     },
     description:
-      'Generator teks estetik & font Unicode gratis di Indonesia. Mengubah teks biasa menjadi 50+ gaya tulisan unik (Small Caps, Bubble, Bold, Gothic, Glitch) untuk Bio Instagram, TikTok, WhatsApp & Nickname Game.',
+      'Generator teks estetik & font Unicode gratis di Indonesia. Mengubah teks biasa menjadi 50 gaya tulisan unik (Small Caps, Bubble, Bold, Gothic, Glitch) untuk Bio Instagram, TikTok, WhatsApp & Nickname Game.',
   };
 
   return (

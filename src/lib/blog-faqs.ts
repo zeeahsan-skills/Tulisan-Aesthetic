@@ -10,7 +10,7 @@ export const BLOG_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah semua font generator yang dibahas aman digunakan di media sosial?',
-    a: 'Ya! Semua teks yang dihasilkan oleh generator kami memanfaatkan standar Unicode resmi (Mathematical Alphanumeric Symbols) yang aman dan kompatibel di semua platform tanpa menyebabkan banned.',
+    a: 'Ya! Semua teks yang dihasilkan oleh generator kami memanfaatkan standar Unicode (Mathematical Alphanumeric Symbols) — karakter teks standar yang kompatibel di sebagian besar platform modern.',
   },
   {
     q: 'Seberapa sering artikel baru diterbitkan di blog ini?',

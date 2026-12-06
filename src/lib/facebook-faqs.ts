@@ -6,7 +6,7 @@ export interface FAQItem {
 export const FACEBOOK_FAQS: FAQItem[] = [
   {
     q: 'Apa itu Facebook Font Generator?',
-    a: 'Facebook Font Generator adalah alat berbasis web gratis yang mengubah teks biasa menjadi berbagai variasi huruf estetik Unicode (seperti Tebal, Miring, Bubble, Small Caps, dan Gothic) yang kompatibel 100% untuk digunakan pada nama akun Facebook, bio profil, postingan beranda, komentar, grup, serta obrolan Messenger.',
+    a: 'Facebook Font Generator adalah alat berbasis web gratis yang mengubah teks biasa menjadi berbagai variasi huruf estetik Unicode (seperti Tebal, Miring, Bubble, Small Caps, dan Gothic) yang kompatibel untuk digunakan pada nama akun Facebook, bio profil, postingan beranda, komentar, grup, serta obrolan Messenger.',
   },
   {
     q: 'Apakah font aesthetic ini aman digunakan untuk Nama Akun Facebook?',
@@ -22,7 +22,7 @@ export const FACEBOOK_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah gaya font ini bisa dibaca oleh pengguna Android dan iPhone?',
-    a: 'Ya, 99.9% karakter Unicode yang disediakan di platform kami mendukung lintas perangkat dan dapat ditampilkan secara sempurna baik di aplikasi Facebook untuk Android, iOS, maupun melalui browser desktop.',
+    a: 'Ya, karakter Unicode yang disediakan di platform kami bersifat lintas perangkat dan umumnya tampil dengan baik di aplikasi Facebook untuk Android, iOS, maupun melalui browser desktop.',
   },
   {
     q: 'Apakah penggunaan generator font Facebook ini 100% gratis?',

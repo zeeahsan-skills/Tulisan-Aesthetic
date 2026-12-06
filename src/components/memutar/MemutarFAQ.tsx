@@ -36,7 +36,7 @@ export function MemutarFAQ() {
     },
     {
       q: 'Apakah teks memutar terbalik bisa dipakai untuk nickname game seperti Free Fire & Roblox?',
-      a: 'Bisa! Karakter fonetik terbalik didukung secara resmi oleh mesin game Free Fire, PUBG Mobile, Mobile Legends, dan Roblox.',
+      a: 'Bisa! Karakter fonetik terbalik umumnya didukung oleh mesin game Free Fire, PUBG Mobile, Mobile Legends, dan Roblox.',
     },
     {
       q: 'Apakah pesan terbalik aman dikirimkan di WhatsApp & Discord?',

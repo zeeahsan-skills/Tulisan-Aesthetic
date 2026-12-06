@@ -78,6 +78,11 @@ export function Footer() {
             </h4>
             <ul className="space-y-2 text-sm">
               <li>
+                <Link href="/about" className="hover:text-pink-400 transition">
+                  Tentang Kami
+                </Link>
+              </li>
+              <li>
                 <Link href="/privacy" className="hover:text-pink-400 transition">
                   {t.footer.privacy}
                 </Link>

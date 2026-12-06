@@ -41,7 +41,7 @@ export const CROWN_FAQS: FAQItem[] = [
     a: 'Gunakan kolom pencarian live di bagian atas halaman atau pilih tombol filter kategori sesuai keinginan Anda.',
   },
   {
-    q: 'Apakah simbol mahkota ini aman digunakan dan tidak kena sensor filter game?',
-    a: 'Sangat aman. Semua karakter mahkota dasar yang kami sediakan bersumber dari UTF-8 yang sepenuhnya aman dari sistem sensor otomatis.',
+    q: 'Apakah simbol mahkota ini aman digunakan di nickname game?',
+    a: 'Umumnya aman. Semua karakter mahkota dasar yang kami sediakan bersumber dari UTF-8 — karakter teks standar. Meski begitu, setiap game memiliki filter nama masing-masing.',
   },
 ];

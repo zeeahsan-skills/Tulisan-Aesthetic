@@ -27,7 +27,7 @@ export const TIKTOK_ARTICLE_META = {
   subtitle:
     'Pelajari cara menggunakan font TikTok dengan Unicode untuk membuat profil, username, bio, caption, dan komentar menjadi lebih menarik.',
   category: 'TikTok Guide',
-  author: 'Tulisan Aesthetic Editorial Team',
+  author: 'Ahsan Malik',
   coverGradient: 'from-cyan-500 via-pink-500 to-purple-600',
   slug: 'font-tiktok',
 };

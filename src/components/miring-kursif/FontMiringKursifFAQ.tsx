@@ -56,7 +56,7 @@ export function FontMiringKursifFAQ() {
     },
     {
       q: 'Apakah penggunaan Unicode miring aman bagi akun media sosial?',
-      a: 'Ya, 100% aman karena teks yang dihasilkan sepenuhnya mematuhi standar internasional konsorsium Unicode.',
+      a: 'Umumnya aman karena teks yang dihasilkan sepenuhnya mematuhi standar internasional konsorsium Unicode.',
     },
   ];
 

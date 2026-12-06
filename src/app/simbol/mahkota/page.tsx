@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import CrownClientPage from './CrownClientPage';
 
 export const metadata: Metadata = {
-  title: 'Simbol Mahkota Aesthetic - Copy Paste 150+',
+  title: 'Simbol Mahkota Aesthetic - Copy Paste 98 Simbol',
   description:
-    '150+ simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
+    '98 simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
   keywords: [
     'crown symbols',
     'simbol mahkota',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/mahkota',
   },
   openGraph: {
-    title: 'Simbol Mahkota Aesthetic - Copy Paste 150+',
+    title: 'Simbol Mahkota Aesthetic - Copy Paste 98 Simbol',
     description:
-      '150+ simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
+      '98 simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/simbol/mahkota',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Simbol Mahkota Aesthetic - Copy Paste 150+',
+    title: 'Simbol Mahkota Aesthetic - Copy Paste 98 Simbol',
     description:
-      '150+ simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
+      '98 simbol mahkota aesthetic 👑 亗 ♛ untuk nickname FF, PUBG, MLBB & bio IG. Klik sekali untuk langsung copy paste gratis.',
   },
   robots: 'index, follow',
 };

@@ -13,7 +13,7 @@ export const StarUnicodeExplanation: React.FC = () => {
             Memahami Simbol Bintang Unicode
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            Penjelasan teknis perbedaan simbol teks Unicode vs emoji bintang serta garansi kompatibilitas perangkat.
+            Penjelasan teknis perbedaan simbol teks Unicode vs emoji bintang serta kompatibilitas perangkat.
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export const StarUnicodeExplanation: React.FC = () => {
               Kompatibilitas Lintas Perangkat
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Seluruh 150+ simbol bintang di direktori ini aman digunakan di Android, iOS, Windows, macOS, Linux, serta seluruh platform game & sosial media tanpa risiko kotak kosong (?).
+              Seluruh 106 simbol bintang di direktori ini aman digunakan di Android, iOS, Windows, macOS, Linux, serta seluruh platform game & sosial media tanpa risiko kotak kosong (?).
             </p>
           </motion.div>
         </div>

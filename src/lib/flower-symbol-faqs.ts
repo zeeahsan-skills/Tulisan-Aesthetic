@@ -42,6 +42,6 @@ export const FLOWER_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah simbol bunga ini bisa memicu kesalahan tampilan di HP lama?',
-    a: 'Karakter Unicode bunga dasar (seperti ✿, ❀, ❁) didukung hingga sistem operasi versi lama sehingga garansi tampil rapi tanpa kotak tanda tanya.',
+    a: 'Karakter Unicode bunga dasar (seperti ✿, ❀, ❁) didukung hingga sistem operasi versi lama, sehingga umumnya tampil rapi tanpa kotak tanda tanya.',
   },
 ];

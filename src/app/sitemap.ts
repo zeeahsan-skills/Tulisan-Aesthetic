@@ -72,72 +72,49 @@ export default function sitemap(): MetadataRoute.Sitemap {
     new Set([...staticArticleRoutes, ...BLOG_POSTS_DATA.map((p) => p.slug)])
   );
 
+  // Only indexable canonical URLs: /terms and /disclaimer carry
+  // `robots: 'noindex, follow'` metadata, so they are excluded.
   const mainHubRoutes = [
     'font',
     'platform',
     'game',
     'blog',
+    'about',
     'privacy',
-    'terms',
-    'disclaimer',
     'contact',
   ];
 
   const fontEntries: MetadataRoute.Sitemap = fontRoutes.map((route) => ({
     url: `${baseUrl}/font/${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.8,
   }));
 
   const platformEntries: MetadataRoute.Sitemap = platformRoutes.map((route) => ({
     url: `${baseUrl}/platform/${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.8,
   }));
 
   const standaloneGameEntries: MetadataRoute.Sitemap = standaloneGameRoutes.map((route) => ({
     url: `${baseUrl}/${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.9,
   }));
 
   const symbolEntries: MetadataRoute.Sitemap = symbolRoutes.map((route) => ({
     url: `${baseUrl}/simbol${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.9,
   }));
 
   const blogArticleEntries: MetadataRoute.Sitemap = allBlogArticleSlugs.map((route) => ({
     url: `${baseUrl}/blog/${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.8,
   }));
 
   const toolEntries: MetadataRoute.Sitemap = toolRoutes.map((route) => ({
     url: `${baseUrl}/${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.8,
   }));
 
   const mainHubEntries: MetadataRoute.Sitemap = mainHubRoutes.map((route) => ({
     url: `${baseUrl}/${route}`,
-    lastModified: new Date(),
-    changeFrequency: route === 'blog' || route === 'font' ? 'daily' : 'monthly',
-    priority: route === 'blog' || route === 'font' ? 0.9 : 0.5,
   }));
 
   return [
     {
       url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 1.0,
     },
     ...fontEntries,
     ...platformEntries,

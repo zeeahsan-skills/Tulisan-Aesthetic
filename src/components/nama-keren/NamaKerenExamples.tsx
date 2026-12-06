@@ -13,7 +13,7 @@ export function NamaKerenExamples({ onCopy }: NamaKerenExamplesProps) {
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
 
   const rawExamples = [
-    { plain: 'Ahsan', styleId: 'gothic-wings' },
+    { plain: 'Nama', styleId: 'gothic-wings' },
     { plain: 'Shadow', styleId: 'small-caps' },
     { plain: 'Phoenix', styleId: 'sparkle-sparkle' },
     { plain: 'Legend', styleId: 'gothic-crown' },

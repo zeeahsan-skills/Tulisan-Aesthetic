@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import SparklyClientPage from './SparklyClientPage';
 
 export const metadata: Metadata = {
-  title: 'Sparkly Font Generator - Tulisan Berkilau Aesthetic',
+  title: 'Sparkly Font Generator - Glitter & Stardust Aesthetic',
   description:
-    'Sparkly font generator: tulisan berkilau glitter aesthetic untuk bio Instagram & TikTok. Copy paste gratis.',
+    'Sparkly font generator dengan glitter halus & stardust ✧･ﾟ:* ala fairy dust untuk bio IG & TikTok. Copy paste gratis.',
   keywords: [
     'sparkly font',
     'font sparkly',
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/sparkly',
   },
   openGraph: {
-    title: 'Sparkly Font Generator - Tulisan Berkilau Aesthetic',
+    title: 'Sparkly Font Generator - Glitter & Stardust Aesthetic',
     description:
-      'Sparkly font generator: tulisan berkilau glitter aesthetic untuk bio Instagram & TikTok. Copy paste gratis.',
+      'Sparkly font generator dengan glitter halus & stardust ✧･ﾟ:* ala fairy dust untuk bio IG & TikTok. Copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/font/sparkly',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sparkly Font Generator - Tulisan Berkilau Aesthetic',
+    title: 'Sparkly Font Generator - Glitter & Stardust Aesthetic',
     description:
-      'Sparkly font generator: tulisan berkilau glitter aesthetic untuk bio Instagram & TikTok. Copy paste gratis.',
+      'Sparkly font generator dengan glitter halus & stardust ✧･ﾟ:* ala fairy dust untuk bio IG & TikTok. Copy paste gratis.',
   },
   robots: 'index, follow',
 };

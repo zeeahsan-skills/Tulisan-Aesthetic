@@ -17,7 +17,7 @@ export function EEATAuthorSection() {
             </div>
             <div>
               <h3 className="text-base font-bold text-slate-900 dark:text-white font-poppins">
-                Privasi 100% Terjamin
+                100% Client-Side & Tanpa Logging
               </h3>
               <p className="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                 Seluruh proses konversi teks dilakukan langsung di browser perangkat Anda (Client-side JavaScript). Kami tidak pernah menyimpan atau merekam teks pribadi Anda.
@@ -35,7 +35,7 @@ export function EEATAuthorSection() {
                 Standar Unicode 15.1
               </h3>
               <p className="mt-1 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Engine generator kami dipetakan secara presisi sesuai spesifikasi resmi Konsorsium Unicode dunia untuk menjamin kecocokan lintas platform.
+                Engine generator kami dipetakan secara presisi sesuai spesifikasi resmi Konsorsium Unicode dunia agar cocok di berbagai platform.
               </p>
             </div>
           </div>

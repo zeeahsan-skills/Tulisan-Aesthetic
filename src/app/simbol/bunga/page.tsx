@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import FlowerClientPage from './FlowerClientPage';
 
 export const metadata: Metadata = {
-  title: 'Simbol Bunga Aesthetic - Copy Paste 150+',
+  title: 'Simbol Bunga Aesthetic - Copy Paste 92 Simbol',
   description:
-    '150+ simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
+    '92 simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
   keywords: [
     'flower symbols',
     'simbol bunga',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/bunga',
   },
   openGraph: {
-    title: 'Simbol Bunga Aesthetic - Copy Paste 150+',
+    title: 'Simbol Bunga Aesthetic - Copy Paste 92 Simbol',
     description:
-      '150+ simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
+      '92 simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
     url: 'https://www.tulisanaesthethic.site/simbol/bunga',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Simbol Bunga Aesthetic - Copy Paste 150+',
+    title: 'Simbol Bunga Aesthetic - Copy Paste 92 Simbol',
     description:
-      '150+ simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
+      '92 simbol bunga aesthetic ✿ ❀ untuk bio Instagram & TikTok. Klik untuk copy paste instan.',
   },
   robots: 'index, follow',
 };

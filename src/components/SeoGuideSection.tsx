@@ -150,7 +150,7 @@ export function SeoGuideSection({ onCopy }: SeoGuideSectionProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { step: '1', title: 'Masukkan Teks', desc: 'Ketik kata, nama, atau kalimat yang ingin diubah pada kolom input generator di atas.' },
-              { step: '2', title: 'Hasil Otomatis', desc: 'Sistem Unicode engine kami langsung mengonversi teks ke 50+ gaya berbeda secara otomatis.' },
+              { step: '2', title: 'Hasil Otomatis', desc: 'Sistem Unicode engine kami langsung mengonversi teks ke 50 gaya berbeda secara otomatis.' },
               { step: '3', title: 'Pilih Style Favorit', desc: 'Gunakan filter kategori (Bold, Gothic, Cute, Gaming) atau kolom pencarian untuk menemukan gaya yang pas.' },
               { step: '4', title: 'Klik Tombol Copy', desc: 'Tekan tombol "Salin Style" pada kartu teks yang Anda inginkan. Teks otomatis tersimpan di clipboard.' },
               { step: '5', title: 'Paste ke Platform', desc: 'Buka aplikasi Instagram, TikTok, WhatsApp, atau Game, lalu tempel (Paste) pada Bio atau Username.' },
@@ -373,7 +373,7 @@ export function SeoGuideSection({ onCopy }: SeoGuideSectionProps) {
                         <CheckCircle2 className="w-4 h-4" /> Solusi Praktis:
                       </h4>
                       <ul className="space-y-1 text-xs text-slate-600 dark:text-slate-300">
-                        <li>1. Gunakan gaya <em>Bold Sans</em> atau <em>Small Caps</em> (dukungan 99.9%).</li>
+                        <li>1. Gunakan gaya <em>Bold Sans</em> atau <em>Small Caps</em> (dukungan luas).</li>
                         <li>2. Hapus ornamen simbol berlebih jika game menolak username Anda.</li>
                       </ul>
                     </div>
@@ -390,7 +390,7 @@ export function SeoGuideSection({ onCopy }: SeoGuideSectionProps) {
             Sudah Siap Mengubah Tulisan Anda?
           </h3>
           <p className="mt-2 max-w-xl mx-auto text-sm sm:text-base text-purple-100">
-            Ketik kata Anda pada generator di bagian paling atas halaman untuk mencoba 50+ gaya tulisan Unicode instan.
+            Ketik kata Anda pada generator di bagian paling atas halaman untuk mencoba 50 gaya tulisan Unicode instan.
           </p>
           <div className="mt-4">
             <a

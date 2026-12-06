@@ -28,7 +28,7 @@ export const INSTAGRAM_ARTICLE_META = {
   subtitle:
     'Pelajari cara membuat tulisan Instagram yang keren untuk bio, username, caption, komentar, dan Story menggunakan Unicode.',
   category: 'Instagram Guide',
-  author: 'Tulisan Aesthetic Editorial Team',
+  author: 'Ahsan Malik',
   coverGradient: 'from-pink-600 via-rose-600 to-purple-700',
   slug: 'font-instagram',
 };
@@ -40,7 +40,7 @@ export const INSTAGRAM_ARTICLE_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah font aesthetic aman digunakan di akun Instagram bisnis maupun pribadi?',
-    a: 'Sangat aman! Karakter yang dihasilkan merupakan simbol standar Unicode internasional yang didukung resmi oleh Meta/Instagram.',
+    a: 'Umumnya aman. Karakter yang dihasilkan merupakan simbol standar Unicode internasional yang didukung oleh Instagram dan sistem operasi modern.',
   },
   {
     q: 'Mengapa teks estetis di bio Instagram tidak bisa dicari di pencarian IG?',

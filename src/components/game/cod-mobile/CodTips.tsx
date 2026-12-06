@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, ShieldCheck, AlignLeft, Users, Lightbulb } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, AlignLeft, Users, Lightbulb, Layers, Crosshair } from 'lucide-react';
 
 export const CodTips: React.FC = () => {
   const tips = [
@@ -19,7 +19,7 @@ export const CodTips: React.FC = () => {
     {
       title: 'Kompatibilitas Unicode & Activision Client',
       icon: <ShieldCheck className="w-5 h-5 text-emerald-400" />,
-      desc: 'Seluruh simbol dan gaya font pada generator kami diuji secara langsung di Android & iOS client agar tidak memicu kotak putih (?) atau crash.',
+      desc: 'Seluruh simbol dan gaya font pada generator kami menggunakan karakter Unicode standar agar tampil baik di Android & iOS dan mengurangi risiko kotak putih (?) atau crash.',
     },
     {
       title: 'Keterbacaan Nama di Kill Feed & Scoreboard',
@@ -30,6 +30,16 @@ export const CodTips: React.FC = () => {
       title: 'Tips Ide Username Unik Bebas Pasaran',
       icon: <Lightbulb className="w-5 h-5 text-yellow-400" />,
       desc: 'Tambahkan simbol militer seperti tengkorak (💀), petir (⚡), atau kanji Jepang di awal/akhir nama agar akun Anda terlihat berbeda.',
+    },
+    {
+      title: 'Satu Nama untuk Multiplayer & Battle Royale',
+      icon: <Layers className="w-5 h-5 text-sky-400" />,
+      desc: 'Profil CODM memakai satu nama untuk semua mode. Pilih gaya yang terasa pas di keduanya — tegas untuk Multiplayer dan tetap terbaca di lobi Battle Royale yang ramai. Menghindari gaya yang terlalu spesifik pada satu mode membuat identitas Anda konsisten di mata semua rekan bermain.',
+    },
+    {
+      title: 'Singkatan Clan 3–4 Huruf Lebih Mudah Diingat',
+      icon: <Crosshair className="w-5 h-5 text-red-400" />,
+      desc: 'Tag clan yang pendek lebih cepat dibaca di kill feed dan mudah disebut saat koordinasi tim. Gunakan singkatan 3–4 huruf kapital di dalam kurung siku, misalnya 『ABC』, lalu lanjutkan dengan nickname Anda. Format ringkas ini juga menghemat sisa karakter untuk nama inti Anda.',
     },
   ];
 

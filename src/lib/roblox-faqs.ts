@@ -21,8 +21,8 @@ export const ROBLOX_FAQS: FAQItem[] = [
     a: 'Anda dapat mengganti Display Name di Roblox secara gratis setiap 7 hari sekali melalui menu Account Settings.',
   },
   {
-    q: 'Apakah font dan simbol Unicode aman dari sensor / filter Roblox?',
-    a: 'Sangat aman. Generator kami menggunakan karakter Unicode standar internasional yang didukung resmi oleh sistem render teks Roblox tanpa melanggar ketentuan filter komunitas.',
+    q: 'Apakah font dan simbol Unicode bisa digunakan di Roblox?',
+    a: 'Umumnya bisa. Generator kami menggunakan karakter Unicode standar internasional yang dirender sebagai teks biasa oleh Roblox. Meski begitu, Roblox memiliki filter komunitasnya sendiri, jadi gunakan kata yang tetap sopan agar tidak tersaring.',
   },
   {
     q: 'Apakah generator nama Roblox ini gratis?',
@@ -43,5 +43,13 @@ export const ROBLOX_FAQS: FAQItem[] = [
   {
     q: 'Apakah gaya nama ini bisa dipakai di game Roblox seperti Blox Fruits, Adopt Me, atau BrookHaven?',
     a: 'Bisa! Display Name yang Anda ubah akan langsung muncul di seluruh pengalaman game Roblox termasuk Blox Fruits, Adopt Me!, Brookhaven RP, Tower of Hell, dan King Legacy.',
+  },
+  {
+    q: 'Apakah mengubah Display Name memengaruhi username, Robux, atau data akun saya?',
+    a: 'Tidak. Display Name hanyalah nama tampilan yang muncul di atas karakter dan di leaderboard. Mengubahnya tidak memengaruhi username (@) untuk login, saldo Robux, item inventory, maupun progres Anda di semua pengalaman (experience). Anda dapat menggantinya kembali secara gratis setelah 7 hari jika ingin mencoba gaya lain.',
+  },
+  {
+    q: 'Mengapa font estetik tidak bisa dipakai pada username (@) Roblox?',
+    a: 'Username adalah ID login unik yang dibatasi Roblox pada huruf, angka, dan garis bawah (underscore) agar setiap akun dapat dikenali sistem secara pasti. Karena itu, huruf Unicode dan simbol estetik hanya dapat digunakan pada Display Name. Jika ingin nama login yang tetap keren, variasikan huruf kapital, angka, dan underscore pada username Anda.',
   },
 ];

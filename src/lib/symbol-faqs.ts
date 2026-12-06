@@ -26,7 +26,7 @@ export const SYMBOL_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah penggunaan simbol ini aman dan bebas dari masalah banned game?',
-    a: 'Sangat aman. Simbol yang kami sediakan murni berbasis pengkodean teks standar dunia (UTF-8) tanpa memicu cheat atau melanggar ketentuan filter platform.',
+    a: 'Umumnya aman. Simbol yang kami sediakan murni berbasis pengkodean teks standar dunia (UTF-8) — bukan cheat atau modifikasi aplikasi. Meski begitu, setiap platform dan game memiliki aturan nama dan filter masing-masing.',
   },
   {
     q: 'Kategori simbol apa saja yang tersedia di Simbol Keren Hub?',

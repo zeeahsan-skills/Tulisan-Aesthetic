@@ -214,6 +214,12 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
         <p>
           Kolom <strong>Info (Bio) WhatsApp</strong> menampung hingga 139 karakter. Anda dapat menggunakannya untuk menuliskan kutipan favorit, jam operasional bisnis, atau status ketersediaan (misalnya <em>&quot;Available on Call&quot;</em>).
         </p>
+        <p>
+          Hindari mengisi info dengan nomor telepon atau tautan dalam font Unicode. Nomor dan tautan harus bisa disalin persis oleh pelanggan, sedangkan karakter bergaya dapat berubah arti saat ditempel ke aplikasi lain. Gunakan font aesthetic hanya untuk kata pembuka atau pemisah, dan biarkan data kontak dalam teks standar.
+        </p>
+        <p>
+          Untuk akun bisnis, susun info seperti papan pengumuman mini: baris pertama layanan utama, baris kedua jam operasional, baris ketiga cara memesan. Contohnya: <strong>✦ ᴋᴜᴇ ʀᴜᴍᴀʜᴀɴ & ʜᴀᴍᴘᴇʀs ✦</strong> di baris nama, lalu info berisi "Buka Senin-Sabtu 08.00-17.00 • Order maks. H-1 • Cek katalog di foto profil". Pelanggan langsung memahami tiga hal terpenting tanpa perlu bertanya lebih dulu.
+        </p>
 
         <div className="my-6 p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex gap-3 text-xs sm:text-sm">
           <Lightbulb className="w-5 h-5 text-purple-400 shrink-0 mt-0.5" />
@@ -232,6 +238,12 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
         <p>
           Membuat pengumuman atau unggahan foto pada <strong>Status WhatsApp (Story)</strong> jadi lebih memikat perhatian kontak Anda jika dikombinasikan dengan teks bergaris tebal atau font miring murni.
         </p>
+        <p>
+          Untuk pengumuman jualan atau acara, letakkan kata terpenting di awal teks status — misalnya <strong>𝒫𝓇𝑜𝓂𝑜 𝒶𝓀𝒽𝒾𝓇 𝓅𝑒𝓀𝒶𝓃</strong> diikuti detail harga dan batas waktu dalam teks biasa. Kontak Anda hanya punya beberapa detik sebelum status berganti, jadi satu pesan inti per status jauh lebih efektif daripada paragraf panjang.
+        </p>
+        <p>
+          Ada dua jenis status yang perlu dibedakan. Pada status foto/video, teks tempelan Unicode dari generator bisa dipakai sebagai judul atau keterangan singkat. Pada status teks murni, WhatsApp menyediakan beberapa gaya huruf bawaannya sendiri yang berganti saat Anda mengetuk ikon huruf "T" — gaya bawaan ini menempel sebagai format tampilan, bukan karakter, sehingga tidak bisa disalin ke tempat lain.
+        </p>
       </section>
 
       {/* Section 7: Font untuk Pesan */}
@@ -242,6 +254,12 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
         <p>
           Dalam obrolan grup atau pesan pribadi, memberikan penekanan kata kunci penting menggunakan kombinasi <code>*bold*</code> dan font Unicode membuat isi pesan Anda lebih komunikatif dan cepat dipahami lawan bicara.
         </p>
+        <p>
+          Untuk pesan siaran (broadcast) bisnis, perlakukan font Unicode seperti bumbu: cukup pada salam pembuka atau nama promo. Isi penawaran, harga, dan instruksi pembayaran selalu tulis dengan teks standar agar tidak ada satu pun digit atau kata yang salah dibaca oleh penerima.
+        </p>
+        <p>
+          Pola yang rapi untuk pengumuman grup: judul dengan teks tebal, isi dengan daftar, dan tenggat waktu ditebalkan lagi di baris terakhir. Contohnya "*AGENDA RAPAT WARGA*" sebagai judul, daftar "- Laporan kas" dan "- Jadwal ronda" sebagai isi, lalu "Mohon hadir sebelum *19.30*" sebagai penutup. Struktur seperti ini membuat pesan panjang tetap mudah dipindai di layar kecil.
+        </p>
       </section>
 
       {/* Section 8: Apakah Semua Perangkat Mendukung? */}
@@ -251,10 +269,10 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
           <span>8. Apakah Semua Perangkat Mendukung?</span>
         </h2>
         <p>
-          Hampir 99% smartphone Android (Samsung, Xiaomi, Oppo, Vivo) dan Apple iOS (iPhone/iPad) mendukung seluruh karakter Unicode standar.
+          Hampir semua smartphone Android (Samsung, Xiaomi, Oppo, Vivo) dan Apple iOS (iPhone/iPad) keluaran beberapa tahun terakhir mendukung karakter Unicode standar.
         </p>
         <p>
-          Karakter kotak kosong <code>□</code> hanya muncul apabila HP penerima masih menggunakan versi Android 5.0 ke bawah atau belum diperbarui selama bertahun-tahun.
+          Karakter kotak kosong <code>□</code> umumnya hanya muncul apabila HP penerima menggunakan sistem operasi yang sudah sangat lama dan belum diperbarui selama bertahun-tahun.
         </p>
 
         {/* Compatibility Matrix Table */}
@@ -272,25 +290,25 @@ export const WhatsAppContentBody: React.FC<WhatsAppContentBodyProps> = ({ onCopy
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Small Caps</td>
                 <td className="p-3 font-mono text-emerald-300">ᴀᴇsᴛʜᴇᴛɪᴄ</td>
-                <td className="p-3 text-emerald-400 font-semibold">100% Didukung</td>
+                <td className="p-3 text-emerald-400 font-semibold">Didukung Luas</td>
                 <td className="p-3 text-emerald-400">Sangat Jelas</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Double Struck</td>
                 <td className="p-3 font-mono text-emerald-300">𝕒𝕖𝕤𝕥ⓗ𝕖𝕥𝕚𝕔</td>
-                <td className="p-3 text-emerald-400 font-semibold">99% Didukung</td>
+                <td className="p-3 text-emerald-400 font-semibold">Didukung Luas</td>
                 <td className="p-3 text-emerald-400">Modern &amp; Rapi</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Monospace</td>
                 <td className="p-3 font-mono text-emerald-300">𝚖𝚘𝚗𝚘𝚜𝚙𝚊𝚌𝚎</td>
-                <td className="p-3 text-emerald-400 font-semibold">100% Native WA</td>
+                <td className="p-3 text-emerald-400 font-semibold">Native WA</td>
                 <td className="p-3 text-emerald-400">Sangat Baik</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Gothic Fraktur</td>
                 <td className="p-3 font-mono text-emerald-300">𝔤𝔬𝔱𝔥𝔦𝔠</td>
-                <td className="p-3 text-amber-400 font-semibold">95% HP Modern</td>
+                <td className="p-3 text-amber-400 font-semibold">Sebagian Besar HP Modern</td>
                 <td className="p-3 text-amber-300">Klasik / Dekoratif</td>
               </tr>
             </tbody>

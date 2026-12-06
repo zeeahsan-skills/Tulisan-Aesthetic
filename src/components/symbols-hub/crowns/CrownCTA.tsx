@@ -27,7 +27,7 @@ export const CrownCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 150+ simbol mahkota & kekaisaran aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & nickname Anda.
+            Salin 98 simbol mahkota & kekaisaran aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & nickname Anda.
           </p>
 
           <Link

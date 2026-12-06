@@ -27,7 +27,7 @@ export const ArrowCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 200+ simbol panah & petunjuk arah aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & dokumen Anda.
+            Salin 180 simbol panah & petunjuk arah aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & dokumen Anda.
           </p>
 
           <Link

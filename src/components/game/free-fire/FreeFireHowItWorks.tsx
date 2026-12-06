@@ -43,7 +43,7 @@ export function FreeFireHowItWorks() {
             4 Langkah Membuat Nama Free Fire Keren
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400">
-            Proses kilat tanpa aplikasi tambahan, 100% aman, dan gratis selamanya.
+            Proses kilat tanpa aplikasi tambahan dan gratis selamanya.
           </p>
         </div>
 

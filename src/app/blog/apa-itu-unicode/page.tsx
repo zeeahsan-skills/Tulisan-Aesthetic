@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     'font aesthetic tiktok',
     'simbol unicode',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
-    authors: ['Tulisan Aesthetic Editorial Team'],
+    authors: ['Ahsan Malik'],
   },
   twitter: {
     card: 'summary_large_image',
@@ -73,9 +73,9 @@ export default function UnicodeArticlePage() {
       'Panduan lengkap Unicode: cara kerja, sejarah, perbedaan dengan ASCII, dan mengapa dipakai untuk membuat tulisan aesthetic.',
     url: 'https://www.tulisanaesthethic.site/blog/apa-itu-unicode',
     author: {
-      '@type': 'Organization',
-      name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://www.tulisanaesthethic.site',
+      '@type': 'Person',
+      name: 'Ahsan Malik',
+      url: 'https://www.tulisanaesthethic.site/about',
     },
     publisher: {
       '@type': 'Organization',
@@ -91,18 +91,6 @@ export default function UnicodeArticlePage() {
     },
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: UNICODE_ARTICLE_FAQS.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
 
   return (
     <>
@@ -113,10 +101,6 @@ export default function UnicodeArticlePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <UnicodeArticleClientPage />
     </>

@@ -62,7 +62,7 @@ export function HurufKerenExamples({ onCopy }: HurufKerenExamplesProps) {
       icon: Smile,
       styles: [
         { label: 'Bubble Outline', text: 'ⓗⓤⓡⓤⓕ ⓚⓔⓡⓔⓝ' },
-        { label: 'Dark Square Box', text: '🅰🅷🆂🅰🅽' },
+        { label: 'Dark Square Box', text: '🅷🆄🆁🆄🅵 🅺🅴🆁🅴🅽' },
         { label: 'Superscript Mini', text: 'ᴴᵘʳᵘᶠ ᴷᵉʳᵉⁿ' },
       ],
     },

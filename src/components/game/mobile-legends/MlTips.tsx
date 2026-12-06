@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, ShieldCheck, AlignLeft, Users, Lightbulb } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, AlignLeft, Users, Lightbulb, Swords, Share2 } from 'lucide-react';
 
 export const MlTips: React.FC = () => {
   const tips = [
@@ -14,7 +14,7 @@ export const MlTips: React.FC = () => {
     {
       title: 'Kompatibilitas Unicode & Moonton Engine',
       icon: <ShieldCheck className="w-5 h-5 text-emerald-400" />,
-      desc: 'Seluruh simbol dan gaya font pada generator kami diuji secara langsung di Android & iOS client agar tidak memicu kotak putih (?) di papan skor atau layar Draft Pick.',
+      desc: 'Seluruh simbol dan gaya font pada generator kami menggunakan karakter Unicode standar agar tampil baik di Android & iOS dan mengurangi risiko kotak putih (?) di papan skor atau layar Draft Pick.',
     },
     {
       title: 'Gaya Teks Yang Mudah Dibaca (Legibility)',
@@ -30,6 +30,16 @@ export const MlTips: React.FC = () => {
       title: 'Tips Membuat Nama Unik Tanpa Kembar',
       icon: <Lightbulb className="w-5 h-5 text-amber-400" />,
       desc: 'Jika nama favorit Anda sudah dipakai pemain lain, tambahkan kanji Jepang (乂, 帝) atau mahkota kecil di awal/akhir nama agar akun Anda tetap unik.',
+    },
+    {
+      title: 'Sesuaikan Gaya dengan Role Hero Andalan',
+      icon: <Swords className="w-5 h-5 text-rose-400" />,
+      desc: 'User tank dan fighter sering memakai gaya Bold atau Gothic yang terasa kokoh, sedangkan assassin dan marksman cocok dengan gaya Small Caps yang gesit dan clean. Menyelaraskan gaya huruf dengan role andalan membuat nickname Anda bercerita sebelum pertandingan dimulai — lawan langsung tahu gaya bermain yang akan mereka hadapi.',
+    },
+    {
+      title: 'Satu Nama untuk Game & Media Sosial',
+      icon: <Share2 className="w-5 h-5 text-sky-400" />,
+      desc: 'Banyak pemain MLBB juga membuat konten di TikTok dan Instagram. Memakai nickname yang sama persis dengan nama akun media sosial memudahkan penonton menemukan dan mengikuti Anda setelah menonton pertandingan atau highlight. Konsistensi nama di semua platform adalah langkah sederhana membangun identitas sebagai pemain atau kreator.',
     },
   ];
 

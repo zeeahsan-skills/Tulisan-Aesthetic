@@ -8,6 +8,7 @@ import {
   BookOpen,
   Gamepad2,
   Hash,
+  Info,
   LayoutGrid,
   Search,
   SearchX,
@@ -29,6 +30,7 @@ const CATEGORY_ICONS: Record<SearchCategory, LucideIcon> = {
   Simbol: Hash,
   Alat: Wrench,
   Blog: BookOpen,
+  Info: Info,
 };
 
 /** Render a title with the first query occurrence highlighted. */

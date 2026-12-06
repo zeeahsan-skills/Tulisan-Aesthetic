@@ -19,7 +19,7 @@ export function InstagramTips() {
     {
       icon: ShieldCheck,
       title: '3. Kompatibilitas Unicode Antar Perangkat',
-      desc: 'Generator kami menggunakan standar Unicode resmi yang kompatibel 100% pada semua perangkat Android, iPhone, iPad, Mac, dan PC tanpa memicu kotak kosong (tanda kotak silang atau pembaca layar bermasalah).',
+      desc: 'Generator kami menggunakan standar Unicode yang kompatibel di berbagai perangkat Android, iPhone, iPad, Mac, dan PC modern.',
     },
     {
       icon: AlignLeft,

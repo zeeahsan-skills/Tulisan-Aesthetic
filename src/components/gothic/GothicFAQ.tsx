@@ -36,7 +36,7 @@ export function GothicFAQ() {
     },
     {
       q: 'Apakah penggunaan font Gothic di game bisa menyebabkan akun di-banned?',
-      a: 'Tidak. Menggunakan font Gothic Unicode 100% aman karena Anda tidak mengubah file game atau menggunakan cheat/hack apa pun. Teks hanya memanfaatkan standar Unicode alfabet resmi.',
+      a: 'Umumnya tidak. Menggunakan font Gothic Unicode aman karena Anda tidak mengubah file game atau menggunakan cheat/hack apa pun — teks hanya memanfaatkan standar Unicode. Meski begitu, setiap game memiliki aturan nama masing-masing.',
     },
     {
       q: 'Apakah generator font Gothic ini 100% gratis digunakan?',

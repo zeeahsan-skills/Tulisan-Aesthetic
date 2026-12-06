@@ -24,7 +24,7 @@ export function HurufKerenFAQ() {
     },
     {
       q: 'Apakah huruf keren aman dipakai untuk Nickname Game (FF, MLBB, PUBG)?',
-      a: 'Ya, 100% aman. Karena teks yang dihasilkan murni berbasis simbol Unicode standar (bukan cheat atau modifikasi file), penggunaan font keren tidak melanggar aturan game apa pun.',
+      a: 'Umumnya aman. Teks yang dihasilkan murni berbasis simbol Unicode standar (bukan cheat atau modifikasi file). Meski begitu, setiap game memiliki aturan nama masing-masing yang tetap perlu dipatuhi.',
     },
     {
       q: 'Mengapa sebagian huruf keren kadang muncul sebagai tanda kotak (☒) atau tanda tanya?',

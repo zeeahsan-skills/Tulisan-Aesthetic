@@ -13,8 +13,8 @@ export const ML_FAQS: FAQItem[] = [
     a: 'Batas maksimal panjang nickname di Mobile Legends: Bang Bang adalah 20 karakter. Anda dapat mengombinasikan huruf, angka, simbol Unicode, dan karakter spasi transparan.',
   },
   {
-    q: 'Apakah font dan simbol Unicode aman digunakan di Mobile Legends (tidak dibanned)?',
-    a: 'Sangat aman. Semua gaya font dan simbol yang dihasilkan oleh generator kami bersumber dari standar Unicode internasional yang didukung secara resmi oleh engine game Moonton tanpa melanggar Syarat & Ketentuan Layanan MLBB.',
+    q: 'Apakah font dan simbol Unicode aman digunakan di Mobile Legends?',
+    a: 'Umumnya aman. Semua gaya font dan simbol yang dihasilkan oleh generator kami bersumber dari standar Unicode internasional — bukan cheat atau modifikasi game. Meski begitu, tetap patuhi Syarat & Ketentuan Layanan MLBB dan aturan nama yang berlaku.',
   },
   {
     q: 'Bagaimana cara membuat spasi transparan di Nickname Mobile Legends?',
@@ -43,5 +43,13 @@ export const ML_FAQS: FAQItem[] = [
   {
     q: 'Apa yang harus dilakukan jika nama yang diinginkan sudah dipakai player lain?',
     a: 'Anda bisa menambahkan karakter spasi transparan, mengganti variasi font Unicode (misalnya Small Caps atau Gothic), atau menambahkan simbol mahkota/bintang kecil agar nama tetap terlihat unik.',
+  },
+  {
+    q: 'Apakah mengganti nickname dengan font Unicode memengaruhi rank atau data akun MLBB saya?',
+    a: 'Tidak. Mengganti nickname hanya mengubah tampilan nama profil Anda. Rank, hero, skin, battle point, dan riwayat pertandingan tetap sama karena semuanya terikat pada ID akun, bukan pada nama. Anda bebas bereksperimen dengan gaya huruf baru setiap kali memiliki Kartu Ganti Nama atau kesempatan ganti nama gratis.',
+  },
+  {
+    q: 'Bisakah nickname MLBB memakai huruf Jepang atau aksen anime?',
+    a: 'Bisa. Karakter katakana dan kanji populer seperti 乂, ツ, dan ジ sering dipakai pemain MLBB untuk memberi nuansa anime pada nickname. Padukan satu atau dua karakter Jepang dengan gaya huruf Small Caps atau Gothic agar nama tetap seimbang: aksen anime terasa, tetapi nama inti Anda tetap mudah dibaca oleh rekan satu tim.',
   },
 ];

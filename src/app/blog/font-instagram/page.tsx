@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'generator font ig',
     'font miring bio ig',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/blog/font-instagram',
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
-    authors: ['Tulisan Aesthetic Editorial Team'],
+    authors: ['Ahsan Malik'],
   },
   twitter: {
     card: 'summary_large_image',
@@ -72,9 +72,9 @@ export default function InstagramArticlePage() {
       'Pelajari cara membuat tulisan Instagram yang keren untuk bio, username, caption, komentar, dan Story menggunakan Unicode font generator 100% gratis.',
     url: 'https://www.tulisanaesthethic.site/blog/font-instagram',
     author: {
-      '@type': 'Organization',
-      name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://www.tulisanaesthethic.site',
+      '@type': 'Person',
+      name: 'Ahsan Malik',
+      url: 'https://www.tulisanaesthethic.site/about',
     },
     publisher: {
       '@type': 'Organization',
@@ -90,18 +90,6 @@ export default function InstagramArticlePage() {
     },
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: INSTAGRAM_ARTICLE_FAQS.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
 
   return (
     <>
@@ -112,10 +100,6 @@ export default function InstagramArticlePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <IGArticleClientPage />
     </>

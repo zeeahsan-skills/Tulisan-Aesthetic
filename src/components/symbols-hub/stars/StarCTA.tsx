@@ -27,7 +27,7 @@ export const StarCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 150+ simbol bintang aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & nickname Anda.
+            Salin 106 simbol bintang aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & nickname Anda.
           </p>
 
           <Link

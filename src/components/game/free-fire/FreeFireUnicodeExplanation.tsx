@@ -16,7 +16,7 @@ export function FreeFireUnicodeExplanation() {
             Mengapa Unicode Berhasil di Free Fire?
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400">
-            Ketahui bagaimana mesin game Garena membaca simbol dan font estetik tanpa risiko akun terbanned.
+            Ketahui bagaimana mesin game Garena membaca simbol dan font estetik berbasis karakter Unicode standar.
           </p>
         </div>
 
@@ -70,7 +70,7 @@ export function FreeFireUnicodeExplanation() {
               Catatan Kompatibilitas HP & Emulator
             </h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Hasil nama yang disalin kompatibel 100% baik saat Anda memainkan Free Fire di HP Android, iPhone, iPad, maupun PC/Laptop melalui emulator resmi seperti BlueStacks dan LDPlayer.
+              Hasil nama yang disalin umumnya kompatibel baik saat Anda memainkan Free Fire di HP Android, iPhone, iPad, maupun PC/Laptop melalui emulator resmi seperti BlueStacks dan LDPlayer.
             </p>
           </motion.div>
         </div>

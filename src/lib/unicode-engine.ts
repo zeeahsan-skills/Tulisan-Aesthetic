@@ -28,10 +28,11 @@ function createCharMap(upperTarget: string[], lowerTarget: string[]): Record<str
   return map;
 }
 
-// 1. Small Caps
+// 1. Small Caps (uppercase input renders as small caps too — the style is case-insensitive;
+// 'x' has no Unicode small-capital form, so it falls back to plain 'x')
 const SMALL_CAPS_MAP = createCharMap(
-  ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'],
-  ['ᴀ', 'ʙ', 'ᴄ', 'ᴅ', 'ᴇ', 'ғ', 'ɢ', 'ʜ', 'ɪ', 'ᴊ', 'ᴋ', 'ʟ', 'ᴍ', 'ɴ', 'ᴏ', 'ᴘ', 'ǫ', 'ʀ', 's', 'ᴛ', 'ᴜ', 'ᴠ', 'ᴡ', 'x', 'ʏ', 'ᴢ']
+  ['ᴀ', 'ʙ', 'ᴄ', 'ᴅ', 'ᴇ', 'ғ', 'ɢ', 'ʜ', 'ɪ', 'ᴊ', 'ᴋ', 'ʟ', 'ᴍ', 'ɴ', 'ᴏ', 'ᴘ', 'ǫ', 'ʀ', 'ꜱ', 'ᴛ', 'ᴜ', 'ᴠ', 'ᴡ', 'x', 'ʏ', 'ᴢ'],
+  ['ᴀ', 'ʙ', 'ᴄ', 'ᴅ', 'ᴇ', 'ғ', 'ɢ', 'ʜ', 'ɪ', 'ᴊ', 'ᴋ', 'ʟ', 'ᴍ', 'ɴ', 'ᴏ', 'ᴘ', 'ǫ', 'ʀ', 'ꜱ', 'ᴛ', 'ᴜ', 'ᴠ', 'ᴡ', 'x', 'ʏ', 'ᴢ']
 );
 
 // 2. Bubble / Circled (Outline)
@@ -64,10 +65,10 @@ const CURSIVE_MAP = createCharMap(
   ['𝒶', '𝒷', '𝒸', '𝒹', 'ℯ', '𝒻', 'ℊ', '𝒽', '𝒾', '𝒿', '𝓀', '𝓁', '𝓂', '𝓃', 'ℴ', '𝓅', '𝓆', '𝓇', '𝓈', '𝓉', '𝓊', '𝓋', '𝓌', '𝓍', '𝓎', '𝓏']
 );
 
-// 5b. Bold Cursive / Script
+// 5b. Bold Cursive / Script (lowercase = Mathematical Bold Script smalls U+1D4EA–U+1D503)
 const BOLD_CURSIVE_MAP = createCharMap(
   ['𝓐', '𝓑', '𝓒', '𝓓', '𝓔', '𝓕', '𝓖', '𝓗', '𝓘', '𝓙', '𝓚', '𝓛', '𝓜', '𝓝', '𝓞', '𝓟', '𝓠', '𝓡', '𝓢', '𝓣', '𝓤', '𝓥', '𝓦', '𝓧', '𝓨', '𝓩'],
-  ['𝒶', '𝒷', '𝒸', '𝒹', 'ℯ', '𝒻', 'ℊ', '𝒽', '𝒾', '𝒿', '𝓀', '𝓁', '𝓂', '𝓃', 'ℴ', '𝓅', '𝓆', '𝓇', '𝓈', '𝓉', '𝓊', '𝓋', '𝓌', '𝓍', '𝓎', '𝓏']
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D4EA + i))
 );
 
 // 6. Bold Sans
@@ -93,6 +94,12 @@ const SQUARE_MAP = createCharMap(
 const DARK_SQUARE_MAP = createCharMap(
   Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1F170 + i)),
   Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1F170 + i))
+);
+
+// 8c. Squared Small Caps (squared capitals for uppercase, small caps for lowercase)
+const SQUARED_SMALL_CAPS_MAP = createCharMap(
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1F130 + i)),
+  ['ᴀ', 'ʙ', 'ᴄ', 'ᴅ', 'ᴇ', 'ғ', 'ɢ', 'ʜ', 'ɪ', 'ᴊ', 'ᴋ', 'ʟ', 'ᴍ', 'ɴ', 'ᴏ', 'ᴘ', 'ǫ', 'ʀ', 'ꜱ', 'ᴛ', 'ᴜ', 'ᴠ', 'ᴡ', 'x', 'ʏ', 'ᴢ']
 );
 
 // 9. Fullwidth / Vaporwave
@@ -131,16 +138,16 @@ const BOLD_ITALIC_SERIF_MAP = createCharMap(
   Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D482 + i))
 );
 
-// 14. Sans Italic
+// 14. Sans Italic (capitals U+1D608–U+1D621, smalls U+1D622–U+1D63B)
 const SANS_ITALIC_MAP = createCharMap(
-  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D622 + i)),
-  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D63C + i))
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D608 + i)),
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D622 + i))
 );
 
-// 15. Sans Bold Italic
+// 15. Sans Bold Italic (capitals U+1D63C–U+1D655, smalls U+1D656–U+1D66F)
 const SANS_BOLD_ITALIC_MAP = createCharMap(
-  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D656 + i)),
-  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D670 + i))
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D63C + i)),
+  Array.from({ length: 26 }, (_, i) => String.fromCodePoint(0x1D656 + i))
 );
 
 // 16. Monospace
@@ -193,11 +200,13 @@ export function slashStrike(text: string): string {
 // Number Digit Maps
 const CIRCLED_DIGIT_MAP: Record<string, string> = { '0':'⓪', '1':'①', '2':'②', '3':'③', '4':'④', '5':'⑤', '6':'⑥', '7':'⑦', '8':'⑧', '9':'⑨' };
 const DARK_CIRCLED_DIGIT_MAP: Record<string, string> = { '0':'⓿', '1':'❶', '2':'❷', '3':'❸', '4':'❹', '5':'❺', '6':'❻', '7':'❼', '8':'❽', '9':'❾' };
-const DOUBLE_CIRCLED_DIGIT_MAP: Record<string, string> = { '0':'⓿', '1':'⓵', '2':'⓶', '3':'⓷', '4':'⓸', '5':'⓹', '6':'⓺', '7':'⓻', '8':'⓼', '9':'⓽' };
+// No double-circled zero exists in Unicode — '0' falls back to the plain digit
+const DOUBLE_CIRCLED_DIGIT_MAP: Record<string, string> = { '1':'⓵', '2':'⓶', '3':'⓷', '4':'⓸', '5':'⓹', '6':'⓺', '7':'⓻', '8':'⓼', '9':'⓽' };
 const DOUBLE_STRUCK_DIGIT_MAP: Record<string, string> = { '0':'𝟘', '1':'𝟙', '2':'𝟚', '3':'𝟛', '4':'𝟜', '5':'𝟝', '6':'𝟞', '7':'𝟟', '8':'𝟠', '9':'𝟡' };
 const BOLD_DIGIT_MAP: Record<string, string> = { '0':'𝟬', '1':'𝟭', '2':'𝟮', '3':'𝟯', '4':'𝟰', '5':'𝟱', '6':'𝟲', '7':'𝟳', '8':'𝟴', '9':'𝟵' };
 const MONOSPACE_DIGIT_MAP: Record<string, string> = { '0':'𝟶', '1':'𝟷', '2':'𝟸', '3':'𝟹', '4':'𝟺', '5':'𝟻', '6':'𝟼', '7':'𝟽', '8':'𝟾', '9':'𝟿' };
-const PARENTHESIZED_DIGIT_MAP: Record<string, string> = { '0':'⓪', '1':'⑴', '2':'⑵', '3':'⑶', '4':'⑷', '5':'⑸', '6':'⑹', '7':'⑺', '8':'⑻', '9':'⑼' };
+// No parenthesized zero exists in Unicode — '0' falls back to the plain digit
+const PARENTHESIZED_DIGIT_MAP: Record<string, string> = { '1':'⑴', '2':'⑵', '3':'⑶', '4':'⑷', '5':'⑸', '6':'⑹', '7':'⑺', '8':'⑻', '9':'⑼' };
 const SUPERSCRIPT_DIGIT_MAP: Record<string, string> = { '0':'⁰', '1':'¹', '2':'²', '3':'³', '4':'⁴', '5':'⁵', '6':'⁶', '7':'⁷', '8':'⁸', '9':'⁹' };
 const SUBSCRIPT_DIGIT_MAP: Record<string, string> = { '0':'₀', '1':'₁', '2':'₂', '3':'₃', '4':'₄', '5':'₅', '6':'₆', '7':'₇', '8':'₈', '9':'₉' };
 const FULLWIDTH_DIGIT_MAP: Record<string, string> = { '0':'０', '1':'１', '2':'２', '3':'３', '4':'４', '5':'５', '6':'６', '7':'７', '8':'８', '9':'９' };
@@ -613,49 +622,49 @@ export const CONNECTED_FONT_STYLES: FontStyle[] = [
 export const SQUARE_FONT_STYLES: FontStyle[] = [
   {
     id: 'square-outline',
-    name: 'Square Outline 🄰🄷🅂🄰🄽',
+    name: 'Square Outline 🄰🄱🄲',
     category: 'Popular',
     transform: (t) => mapChars(t, SQUARE_MAP),
   },
   {
     id: 'dark-square',
-    name: 'Dark Box 🅰🅷🆂🅰🅽',
+    name: 'Dark Box 🅰🅱🅲',
     category: 'Popular',
     transform: (t) => mapChars(t, DARK_SQUARE_MAP),
   },
   {
     id: 'squared-small-caps',
-    name: 'Squared Small Caps 🄰ʜsᴀɴ',
+    name: 'Squared Small Caps 🄰ʙᴄ',
     category: 'Fancy',
-    transform: (t) => mapChars(t, SQUARE_MAP),
+    transform: (t) => mapChars(t, SQUARED_SMALL_CAPS_MAP),
   },
   {
     id: 'square-wings',
-    name: 'Square Wings ꧁༺ 🄰🄷🅂🄰🄽 ༻꧂',
+    name: 'Square Wings ꧁༺ 🄰🄱🄲 ༻꧂',
     category: 'Gaming',
     transform: (t) => `꧁༺ ${mapChars(t, SQUARE_MAP)} ༻꧂`,
   },
   {
     id: 'square-hearts',
-    name: 'Square Hearts ♡ 🄰🄷🅂🄰🄽 ♡',
+    name: 'Square Hearts ♡ 🄰🄱🄲 ♡',
     category: 'Cute',
     transform: (t) => `♡ ${mapChars(t, SQUARE_MAP)} ♡`,
   },
   {
     id: 'square-sparkles',
-    name: 'Square Sparkle ✧ 🄰🄷🅂🄰🄽 ✧',
+    name: 'Square Sparkle ✧ 🄰🄱🄲 ✧',
     category: 'Cute',
     transform: (t) => `✧ ${mapChars(t, SQUARE_MAP)} ✧`,
   },
   {
     id: 'square-stars',
-    name: 'Square Stars ★彡 🄰🄷🅂🄰🄽 彡★',
+    name: 'Square Stars ★彡 🄰🄱🄲 彡★',
     category: 'Gaming',
     transform: (t) => `★彡 ${mapChars(t, SQUARE_MAP)} 彡★`,
   },
   {
     id: 'square-japanese',
-    name: 'Square Japanese 『 🄰🄷🅂🄰🄽 』',
+    name: 'Square Japanese 『 🄰🄱🄲 』',
     category: 'Fancy',
     transform: (t) => `『 ${mapChars(t, SQUARE_MAP)} 』`,
   },
@@ -667,7 +676,7 @@ export const SQUARE_FONT_STYLES: FontStyle[] = [
   },
   {
     id: 'square-crosses',
-    name: 'Square Crosses ⚔️ 🄰🄷🅂🄰🄽 ⚔️',
+    name: 'Square Crosses ⚔️ 🄰🄱🄲 ⚔️',
     category: 'Gaming',
     transform: (t) => `⚔️ ${mapChars(t, SQUARE_MAP)} ⚔️`,
   },
@@ -735,6 +744,22 @@ export const NUMBER_FONT_STYLES: FontStyle[] = [
     transform: (t) => mapDigits(t, FULLWIDTH_DIGIT_MAP),
   },
 ];
+
+export const NUMBER_STYLE_IDS: ReadonlySet<string> = new Set(
+  NUMBER_FONT_STYLES.map((style) => style.id)
+);
+
+/**
+ * Number-only styles transform digits exclusively, so a sample text without
+ * digits renders identically for all of them. Append "123" to the preview
+ * sample of number styles (only when the sample has no digit yet) so each
+ * number style is visibly distinct in catalog previews.
+ */
+export function sampleForStyle(style: FontStyle, sample: string): string {
+  return NUMBER_STYLE_IDS.has(style.id) && !/\d/.test(sample)
+    ? `${sample} 123`
+    : sample;
+}
 
 // Strikethrough Combining Functions
 function strikethroughText(text: string): string {

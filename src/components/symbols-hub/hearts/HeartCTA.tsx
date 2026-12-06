@@ -28,7 +28,7 @@ export const HeartCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-400 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 150+ simbol hati, kaomoji cinta, dan ornamen border manis gratis dalam 1-klik untuk WhatsApp, Instagram, TikTok, dan game favoritmu.
+            Salin 106 simbol hati, kaomoji cinta, dan ornamen border manis gratis dalam 1-klik untuk WhatsApp, Instagram, TikTok, dan game favoritmu.
           </p>
 
           <button

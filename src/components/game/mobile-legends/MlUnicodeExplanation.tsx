@@ -50,7 +50,7 @@ export const MlUnicodeExplanation: React.FC = () => {
               Kompatibilitas Rendah Crash
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Moonton menggunakan sistem render teks berbasis UTF-8 yang memproses ribuan karakter khusus tanpa memicu masalah teknis (banned atau crash) karena karakter tersebut merupakan standar pengkodean teks global resmi.
+              Moonton menggunakan sistem render teks berbasis UTF-8 yang memproses ribuan karakter khusus karena karakter tersebut merupakan standar pengkodean teks global.
             </p>
           </motion.div>
 
@@ -68,7 +68,7 @@ export const MlUnicodeExplanation: React.FC = () => {
               Dukungan Ornamen & Simbol Dekoratif
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Karakter dekoratif seperti kanji Jepang (乂, 帝), mahkota (👑), dan pembatas garis tidak memengaruhi sistem Matchmaking atau registrasi akun MLBB, sehingga akun Anda 100% aman digunakan.
+              Karakter dekoratif seperti kanji Jepang (乂, 帝), mahkota (👑), dan pembatas garis tidak memengaruhi sistem Matchmaking atau registrasi akun MLBB, sehingga umumnya aman digunakan.
             </p>
           </motion.div>
         </div>

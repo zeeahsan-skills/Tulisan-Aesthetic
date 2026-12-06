@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import GarisClientPage from './GarisClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Garis Generator - Converter Tulisan Coret Strikethrough',
+  title: 'Font Garis Coret - Strikethrough & Underline',
   description:
-    'Strikethrough generator: tambah garis coret pada teks untuk gaya unik di bio & chat.',
+    'Font garis: tambahkan garis coret (strikethrough), garis bawah, tilde & slash pada teksmu — hurufnya tetap, garisnya yang ditambah. Untuk bio & chat.',
   keywords: [
     'font garis generator',
     'tulisan coret unicode',
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/garis',
   },
   openGraph: {
-    title: 'Font Garis Generator - Converter Tulisan Coret Strikethrough',
+    title: 'Font Garis Coret - Strikethrough & Underline',
     description:
-      'Strikethrough generator: tambah garis coret pada teks untuk gaya unik di bio & chat.',
+      'Font garis: tambahkan garis coret (strikethrough), garis bawah, tilde & slash pada teksmu — hurufnya tetap, garisnya yang ditambah. Untuk bio & chat.',
     url: 'https://www.tulisanaesthethic.site/font/garis',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Garis Generator - Converter Tulisan Coret Strikethrough',
+    title: 'Font Garis Coret - Strikethrough & Underline',
     description:
-      'Strikethrough generator: tambah garis coret pada teks untuk gaya unik di bio & chat.',
+      'Font garis: tambahkan garis coret (strikethrough), garis bawah, tilde & slash pada teksmu — hurufnya tetap, garisnya yang ditambah. Untuk bio & chat.',
   },
   robots: 'index, follow',
 };

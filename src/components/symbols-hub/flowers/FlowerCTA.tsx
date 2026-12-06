@@ -27,7 +27,7 @@ export const FlowerCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 150+ simbol bunga & flora aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & dekorasi Anda.
+            Salin 92 simbol bunga & flora aesthetic dan jelajahi ribuan kategori simbol unik lainnya untuk bio & dekorasi Anda.
           </p>
 
           <Link

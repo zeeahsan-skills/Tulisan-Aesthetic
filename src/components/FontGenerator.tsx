@@ -211,7 +211,7 @@ export function FontGenerator({
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-xs sm:text-sm font-bold text-purple-700 dark:text-pink-300"
           >
             <Sparkles className="w-4 h-4 text-pink-500 animate-pulse" />
-            <span>EXACTLY 50 UNIQUE STYLES</span>
+            <span>50 GAYA FONT UNIK</span>
           </motion.div>
 
           {isH1 ? (

@@ -4,7 +4,7 @@ import EmojiClientPage from './EmojiClientPage';
 export const metadata: Metadata = {
   title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
   description:
-    'Koleksi ribuan emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
+    'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
   keywords: [
     'emoji collection',
     'simbol emoji',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
     description:
-      'Koleksi ribuan emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
+      'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
     url: 'https://www.tulisanaesthethic.site/simbol/emoji',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
     description:
-      'Koleksi ribuan emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
+      'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
   },
   robots: 'index, follow',
 };

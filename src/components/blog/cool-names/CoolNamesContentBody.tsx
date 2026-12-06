@@ -69,6 +69,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           <li><strong>Gabungkan Dua Kata Kontras:</strong> Contoh kombinasi unik: <em>Frostfire</em>, <em>ShadowRose</em>, atau <em>SilentViper</em>.</li>
           <li><strong>Sesuaikan Persona:</strong> Pilih gaya manis (cute/uwu) untuk konten kasual, atau gaya intimidatif (gothic/fraktur) untuk turnamen game competitive.</li>
         </ul>
+        <p>
+          Lakukan dua uji cepat sebelum menetapkan nama. Pertama, <strong>uji ucap</strong>: bacakan nama dengan suara keras — jika teman Anda bisa mengulanginya dengan benar setelah sekali dengar, nama itu lolos. Kedua, <strong>uji ketik</strong>: minta teman mengetik nama Anda dari ingatan; nama yang ejaannya membingungkan akan sulit dicari dan di-tag oleh orang lain.
+        </p>
       </section>
 
       {/* 4. Menggunakan Unicode untuk membuat nama aesthetic */}
@@ -78,6 +81,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
         </h2>
         <p>
           Standar pengodean Unicode menyediakan ribuan karakter alternatif bergaya huruf kuno, abjad melingkar, dan huruf kecil subscript/superscript.
+        </p>
+        <p>
+          Satu batasan teknis yang perlu diketahui: tidak semua gaya memiliki padanan untuk semua huruf dan angka. Beberapa blok gaya tidak menyediakan huruf tertentu (misalnya huruf besar tertentu atau angka), sehingga generator biasanya membiarkan karakter tersebut apa adanya atau menggantinya dengan gaya terdekat. Jika nama Anda mengandung huruf yang tidak berubah, coba gaya lain yang blok karakternya lebih lengkap seperti Bold Sans atau Small Caps.
         </p>
 
         {/* Sample Copy Box */}
@@ -118,6 +124,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
         <p>
           Simbol dekoratif bekerja paling baik sebagai bingkai pembuka dan penutup nama (seperti <code>★Nama★</code> atau <code>꧁Nama꧂</code>).
         </p>
+        <p>
+          Hindari menyisipkan simbol di tengah kata, karena otak pembaca memproses nama sebagai satu kesatuan bentuk. Simbol di tengah memecah bentuk kata dan membuat nama terasa seperti dua nama berbeda. Jika ingin variasi, pisahkan bagian nama dengan spasi dan satu simbol pemisah yang konsisten, misalnya <strong>✦ Kaiser • ID ✦</strong>.
+        </p>
 
         <div className="my-6 p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex gap-3 text-xs sm:text-sm">
           <Lightbulb className="w-5 h-5 text-purple-400 shrink-0 mt-0.5" />
@@ -134,6 +143,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           6. Ide Nama untuk Instagram
         </h2>
         <p>Gunakan nama estetik berkesan lembut untuk bio dan display name profil Instagram:</p>
+        <p>
+          Di Instagram, yang bisa dihias adalah kolom Nama, bukan username. Karena kolom Nama ikut muncul di hasil pencarian, gabungkan gaya huruf dengan kata kunci yang benar-benar dicari orang — misalnya nama bergaya diikuti profesi dan kota dalam huruf biasa. Dengan begitu nama Anda tetap estetik sekaligus tetap ditemukan calon pengikut dan pelanggan.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['✦ ᴀᴇsᴛʜᴇᴛɪᴄ ᴠɪʙᴇs ✦', '🌸 𝓬𝓱𝓮𝓻𝓻𝔂.𝓫𝓵𝓸𝓼𝓼𝓸𝓶 🌸', '✨ 𝓼𝓽𝔞𝔯𝔯𝓎.𝔫𝔦𝔤𝔥𝔱 ✨'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -152,6 +164,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           7. Ide Nama untuk TikTok
         </h2>
         <p>Gunakan nama trendy dan mudah diingat oleh penonton FYP TikTok:</p>
+        <p>
+          Nama tampilan TikTok muncul di samping setiap komentar dan sesi live Anda, jadi pilih nama yang tetap terbaca dalam ukuran kecil di layar HP. Nama yang terlalu panjang akan terpotong di kolom komentar, jadi utamakan 1-2 kata bergaya ditambah satu emoji atau simbol pembuka yang konsisten sebagai ciri khas.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['🔥 ᴛʀᴇɴᴅʏ.ᴄʀᴇᴀᴛᴏʀ 🔥', '💫 𝓿𝓲𝓻𝓪𝓵.𝓬𝓸𝓷𝓽𝓮𝓷𝓽 💫', '💖 𝓬𝓾𝓽𝓮.𝓰𝓲𝔯𝓵.𝓿𝓲𝓫𝓮𝓼 💖'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -170,6 +185,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           8. Ide Nama untuk Discord
         </h2>
         <p>Gunakan nama misterius atau gaya gothic untuk server Discord:</p>
+        <p>
+          Keunggulan Discord adalah nickname bisa diatur berbeda di setiap server, jadi Anda dapat menyesuaikan gaya nama dengan tema komunitasnya — gothic untuk server game, bersih dan profesional untuk server belajar atau kerja. Nama bawaan akun (display name global) sebaiknya dibuat netral agar cocok di semua server.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['⚔️ 𝔖𝔥𝔞𝔡𝔬𝔮𝔎𝔉𝔦𝔤𝔥𝔱𝔢𝔯 ⚔️', '🔮 𝕸𝖞𝖘𝖙𝖎𝖈.𝕸𝖆𝖌𝖊 🔮', '👑 𝓚𝓲𝓷𝓰𝓞𝓯𝓓𝓲𝓼𝓬𝓸𝓻𝓭 👑'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -189,6 +207,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           <span>9. Ide Nama untuk Free Fire (FF)</span>
         </h2>
         <p>Nickname pro player Free Fire lengkap dengan simbol mahkota dan bintang:</p>
+        <p>
+          Nickname Free Fire umumnya dibatasi sekitar 12 karakter, dan setiap simbol serta spasi ikut terhitung. Susun nama dari yang terpenting: kata inti dulu, baru bingkai simbol jika ruang masih tersisa. Mengganti nickname di FF juga memerlukan item kartu ganti nama, jadi periksa ejaan dan jumlah karakter di generator sebelum menempelkannya ke game.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['꧁ ঔşş►FF-PRO◄şş  ꧂', '👑 𝔉𝔉-𝔎ℑ𝔄𝔊 👑', '★ 𝓕F_𝓢𝓝𝓘𝓟𝓔𝓡 ★'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -207,6 +228,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           10. Ide Nama untuk PUBG Mobile (PUBGM)
         </h2>
         <p>Nickname PUBG Mobile taktis dengan simbol panah dan petir:</p>
+        <p>
+          PUBG Mobile memberi ruang nama hingga 14 karakter dan menerapkan filter nama yang cukup ketat. Jika satu squad ingin tampil seragam, sepakati format tag klan yang sama di depan nama (misalnya 『ABC』・Nama) agar kesatuan tim terlihat di lobi dan Kill Feed, dan siapkan Rename Card sebelum mengganti nama bersama-sama.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['➜ 𝑷𝑼𝑩𝑮_𝑲𝑰𝑳𝑳𝑬𝑹 ➜', '⚡ 𝖄𝖀𝖄𝕵𝕬_𝕻𝖀𝕭𝕲 ⚡', '🏹 𝓞𝓷𝓮𝓢𝓱𝓸𝓽_𝓚𝓲𝓵𝓵 🏹'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -225,6 +249,9 @@ export const CoolNamesContentBody: React.FC<CoolNamesContentBodyProps> = ({ onCo
           11. Ide Nama untuk Mobile Legends (MLBB)
         </h2>
         <p>Nickname MLBB squad pro player berpangkat Mythical Glory:</p>
+        <p>
+          Di Mobile Legends, nama tampil di layar loading dan papan skor yang serba cepat, sehingga kontras dan keringkasan lebih penting daripada banyaknya ornamen. Perhatikan juga batas karakter nama di dalam game dan sisakan ruang untuk simbol — nama yang terpotong di tengah terlihat jauh lebih buruk daripada nama pendek yang utuh.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 my-4 font-mono text-xs">
           {['🏆 𝕸𝕷_𝕸𝖞𝖙𝖍𝖎𝖈 🏆', '⚔️ 𝓜𝓛_𝓗𝓮𝓻𝓸 ⚔️', '✦ ᴍʟ_ꜱᴀᴠᴀɢᴇ ✦'].map((name) => (
             <div key={name} className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">

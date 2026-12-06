@@ -6,7 +6,7 @@ export interface FAQItem {
 export const EMOJI_FAQS: FAQItem[] = [
   {
     q: 'Apa itu Emoji Collection Hub?',
-    a: 'Emoji Collection Hub adalah direktori ribuan emoji Unicode berwarna (seperti 😀, ❤️, 🔥, ✨, 🎮, 🌸, 👑) yang disusun berdasarkan 9 kategori utama & 10 koleksi populer yang dapat dicopy-paste secara instan untuk Instagram, TikTok, WA, Discord, dan game.',
+    a: 'Emoji Collection Hub adalah direktori 300+ emoji Unicode berwarna (seperti 😀, ❤️, 🔥, ✨, 🎮, 🌸, 👑) yang disusun berdasarkan 9 kategori utama & 10 koleksi populer yang dapat dicopy-paste secara instan untuk Instagram, TikTok, WA, Discord, dan game.',
   },
   {
     q: 'Apa perbedaan antara emoji dan simbol Unicode teks?',

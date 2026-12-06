@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ShieldCheck, Eye, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ShieldCheck, Eye, Sparkles, CheckCircle2, Users, Crosshair } from 'lucide-react';
 
 export function FreeFireTips() {
   const tipsList = [
@@ -25,6 +25,16 @@ export function FreeFireTips() {
       title: 'Gunakan Spasi Transparan FF',
       icon: CheckCircle2,
       desc: 'Game Free Fire tidak mengizinkan spasi keyboard biasa. Manfaatkan karakter spasi transparan khusus dari generator kami untuk memisahkan kata pada nickname FF Anda.',
+    },
+    {
+      title: 'Samakan Gaya dengan Nama Guild',
+      icon: Users,
+      desc: 'Jika Anda bermain dalam guild, sepakati satu pola nama untuk semua anggota: tag guild yang sama di depan, gaya huruf yang sama, dan satu simbol penutup yang sama. Pola yang seragam membuat guild Anda terlihat kompak dan profesional di daftar anggota, turnamen komunitas, dan tangkapan layar hasil pertandingan.',
+    },
+    {
+      title: 'Sesuaikan Gaya dengan Role Bermain',
+      icon: Crosshair,
+      desc: 'Rusher biasanya cocok dengan gaya Bold yang tegas, sniper dengan gaya clean minimalis, dan support dengan gaya Small Caps yang rapi. Menyesuaikan gaya huruf dengan role membuat nickname terasa lebih personal dan mudah diingat oleh rekan satu tim maupun lawan yang sering bertemu Anda di pertandingan.',
     },
   ];
 

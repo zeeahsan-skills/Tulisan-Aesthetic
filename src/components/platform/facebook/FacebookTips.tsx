@@ -29,7 +29,7 @@ export function FacebookTips() {
     {
       title: 'Tips untuk Kolom Komentar',
       icon: CheckCircle2,
-      desc: 'Penggunaan font Bubble atau Cursive miring di kolom komentar postingan publik terbukti efektif menarik perhatian pembuat konten dan netizen lainnya untuk membalas tanggapan Anda.',
+      desc: 'Penggunaan font Bubble atau Cursive miring di kolom komentar postingan publik dapat membantu menarik perhatian pembuat konten dan netizen lainnya untuk membalas tanggapan Anda.',
     },
     {
       title: 'Batas Karakter & Optimasi Teks',

@@ -13,7 +13,7 @@ export const WHATSAPP_FAQS = [
   },
   {
     q: 'Apakah aman menggunakannya pada WhatsApp Business?',
-    a: 'Ya, 100% aman. Karakter yang dihasilkan adalah teks Unicode standar internasional dan tidak melanggar Ketentuan Layanan WhatsApp maupun Kebijakan WhatsApp Business.',
+    a: 'Umumnya aman. Karakter yang dihasilkan adalah teks Unicode standar internasional. Selama penggunaannya mematuhi Ketentuan Layanan WhatsApp dan Kebijakan WhatsApp Business, karakter ini umumnya tidak bermasalah.',
   },
   {
     q: 'Berapa batas karakter untuk Nama Profil dan Info WhatsApp?',
@@ -37,6 +37,6 @@ export const WHATSAPP_FAQS = [
   },
   {
     q: 'Bagaimana jika teks yang saya tempel muncul sebagai simbol kotak kosong?',
-    a: 'Semua font di Tulisan Aesthetic dirancang dengan standar kompatibilitas tinggi. Jika penerima menggunakan HP versi sangat lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh 99.9% sistem operasi seluler.',
+    a: 'Semua font di Tulisan Aesthetic dirancang dengan standar kompatibilitas tinggi. Jika penerima menggunakan HP versi sangat lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh sebagian besar sistem operasi seluler modern.',
   },
 ];

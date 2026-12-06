@@ -17,7 +17,7 @@ export const PLATFORM_PILLAR_FAQS: FAQItem[] = [
   {
     question: 'Apakah penggunaan font aesthetic di bio Instagram aman dan tidak melanggar aturan?',
     answer:
-      'Sangat aman. Menggunakan karakter Unicode di bio atau nama profil Instagram 100% legal dan tidak akan menyebabkan pembatasan akun (shadowban) karena karakter yang dihasilkan merupakan simbol standar resmi internet.',
+      'Umumnya aman. Menggunakan karakter Unicode di bio atau nama profil Instagram adalah hal yang wajar karena karakter yang dihasilkan merupakan simbol standar internet. Meski begitu, setiap platform memiliki kebijakan konten masing-masing.',
   },
   {
     question: 'Mengapa sebagian font aesthetic terlihat sebagai kotak kosong atau tanda tanya (□)?',

@@ -65,7 +65,7 @@ export function ValorantUnicodeExplanation() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-bold text-slate-900 dark:text-slate-100 mb-2">
-              100% Aman dari Vanguard
+              Aman Digunakan di Valorant
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
               Mengubah nama via Riot ID resmi sepenuhnya mematuhi ToS Riot Games. Tidak ada modifikasi software atau file game, sehingga akun Anda tetap aman.

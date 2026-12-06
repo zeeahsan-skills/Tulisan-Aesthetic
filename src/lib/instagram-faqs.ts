@@ -37,6 +37,6 @@ export const INSTAGRAM_FAQS = [
   },
   {
     q: 'Bagaimana jika teks yang saya salin muncul sebagai kotak kosong (tanda silang)?',
-    a: 'Semua font di Tulisan Aesthetic telah diuji kompatibilitasnya. Jika ada perangkat yang sangat lama belum memperbarui sistem operasinya, gunakan variasi font Small Caps atau Bold Sans yang didukung oleh 99.9% sistem.',
+    a: 'Semua font di Tulisan Aesthetic telah diuji kompatibilitasnya. Jika ada perangkat yang sangat lama belum memperbarui sistem operasinya, gunakan variasi font Small Caps atau Bold Sans yang didukung oleh sebagian besar sistem modern.',
   },
 ];

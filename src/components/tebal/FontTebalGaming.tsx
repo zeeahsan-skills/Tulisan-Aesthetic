@@ -50,7 +50,7 @@ export function FontTebalGaming() {
               Memiliki <strong>Nickname Game Bergaris Tebal</strong> memberikan kesan kuat, percaya diri, dan berkarakter di dalam arena esport. Teks bold terlihat jelas bahkan dalam resolusi grafis game yang tinggi.
             </p>
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              Semua variasi bold Unicode yang dihasilkan generator kami 100% aman digunakan untuk mengganti nama akun game tanpa khawatir banned.
+              Semua variasi bold Unicode yang dihasilkan generator kami umumnya aman digunakan untuk mengganti nama akun game.
             </p>
           </motion.div>
 

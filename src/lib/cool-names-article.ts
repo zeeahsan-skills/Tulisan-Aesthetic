@@ -29,7 +29,7 @@ export const COOL_NAMES_ARTICLE_META = {
   subtitle:
     'Panduan lengkap membuat nama keren untuk Instagram, TikTok, WhatsApp, Discord, Free Fire, PUBG Mobile, Mobile Legends, Roblox, dan platform lainnya.',
   category: 'Gaming & Social Media Guide',
-  author: 'Tulisan Aesthetic Editorial Team',
+  author: 'Ahsan Malik',
   coverGradient: 'from-pink-600 via-purple-600 to-indigo-700',
   slug: 'cara-membuat-nama-keren',
 };

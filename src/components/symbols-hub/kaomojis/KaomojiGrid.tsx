@@ -2,8 +2,10 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Copy, Heart, Share2, Check } from 'lucide-react';
+import { Copy, Heart, Share2, Check, ChevronDown } from 'lucide-react';
 import { KAOMOJI_SYMBOLS_DATA, KaomojiSymbolItem } from '@/lib/kaomoji-symbols';
+
+const INITIAL_ITEM_COUNT = 60;
 
 interface KaomojiGridProps {
   searchQuery: string;
@@ -18,6 +20,12 @@ export const KaomojiGrid: React.FC<KaomojiGridProps> = ({
 }) => {
   const [favorites, setFavorites] = useState<string[]>([]);
   const [copiedSymbol, setCopiedSymbol] = useState<string | null>(null);
+  const [showAll, setShowAll] = useState(false);
+
+  // Reset the expanded state whenever the active filter changes
+  useEffect(() => {
+    setShowAll(false);
+  }, [searchQuery, activeCategory]);
 
   useEffect(() => {
     try {
@@ -84,6 +92,10 @@ export const KaomojiGrid: React.FC<KaomojiGridProps> = ({
     );
   });
 
+  const visibleItems = showAll
+    ? filteredItems
+    : filteredItems.slice(0, INITIAL_ITEM_COUNT);
+
   return (
     <section className="py-12 bg-slate-50/50 dark:bg-slate-950/50 relative border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
@@ -104,7 +116,7 @@ export const KaomojiGrid: React.FC<KaomojiGridProps> = ({
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {filteredItems.map((item, idx) => {
+            {visibleItems.map((item, idx) => {
               const isFav = favorites.includes(item.symbol);
               const isCopied = copiedSymbol === item.symbol;
 
@@ -176,6 +188,23 @@ export const KaomojiGrid: React.FC<KaomojiGridProps> = ({
                 </motion.div>
               );
             })}
+          </div>
+        )}
+
+        {filteredItems.length > INITIAL_ITEM_COUNT && (
+          <div className="mt-10 text-center">
+            <button
+              onClick={() => setShowAll((prev) => !prev)}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-teal-500 hover:bg-teal-400 text-slate-950 shadow-teal-500/20 text-sm font-bold shadow-md transition"
+              aria-expanded={showAll}
+            >
+              {showAll
+                ? 'Lihat Lebih Sedikit'
+                : `Lihat Lebih Banyak (${filteredItems.length - INITIAL_ITEM_COUNT} lagi)`}
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-300 ${showAll ? 'rotate-180' : ''}`}
+              />
+            </button>
           </div>
         )}
       </div>

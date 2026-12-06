@@ -51,7 +51,7 @@ export function Navbar() {
                 Tulisan <span className="bg-gradient-to-r from-purple-600 via-purple-500 to-pink-500 bg-clip-text text-transparent">Aesthetic</span>
               </span>
               <span className="text-[10px] uppercase tracking-widest font-semibold text-purple-600 dark:text-purple-400">
-                AI Unicode Generator
+                Unicode Generator
               </span>
             </div>
           </Link>

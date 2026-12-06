@@ -32,7 +32,7 @@ export function FontTebalFAQ() {
     },
     {
       q: 'Apakah Font Tebal aman dipakai untuk Nickname Game (FF, MLBB, PUBG)?',
-      a: 'Ya, 100% aman. Karakter tebal kami dipetakan dari standar Unicode internasional yang aman dan dikenali oleh engine game online.',
+      a: 'Umumnya aman. Karakter tebal kami dipetakan dari standar Unicode internasional yang dikenali oleh engine game online.',
     },
     {
       q: 'Apa perbedaan antara Bold Sans dan Bold Serif?',

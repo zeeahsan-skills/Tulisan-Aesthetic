@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import BerkilauClientPage from './BerkilauClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Berkilau - Simbol Bintang & Cahaya',
+  title: 'Font Berkilau - Ornamen Bintang & Kilau Cahaya',
   description:
-    'Font berkilau dengan simbol bintang & cahaya ✨. Buat tulisan aesthetic bercahaya untuk caption & bio.',
+    'Font berkilau: ornamen bintang & cahaya besar ✨ ★ ♡ yang tegas dan mencolok untuk caption, bio & nickname. Copy paste gratis.',
   keywords: [
     'font berkilau',
     'font bintang aesthetic',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/berkilau',
   },
   openGraph: {
-    title: 'Font Berkilau - Simbol Bintang & Cahaya',
+    title: 'Font Berkilau - Ornamen Bintang & Kilau Cahaya',
     description:
-      'Font berkilau dengan simbol bintang & cahaya ✨. Buat tulisan aesthetic bercahaya untuk caption & bio.',
+      'Font berkilau: ornamen bintang & cahaya besar ✨ ★ ♡ yang tegas dan mencolok untuk caption, bio & nickname. Copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/font/berkilau',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Berkilau - Simbol Bintang & Cahaya',
+    title: 'Font Berkilau - Ornamen Bintang & Kilau Cahaya',
     description:
-      'Font berkilau dengan simbol bintang & cahaya ✨. Buat tulisan aesthetic bercahaya untuk caption & bio.',
+      'Font berkilau: ornamen bintang & cahaya besar ✨ ★ ♡ yang tegas dan mencolok untuk caption, bio & nickname. Copy paste gratis.',
   },
   robots: 'index, follow',
 };

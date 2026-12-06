@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'font miring bio tiktok',
     'font username tiktok',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
     type: 'article',
-    authors: ['Tulisan Aesthetic Editorial Team'],
+    authors: ['Ahsan Malik'],
   },
   twitter: {
     card: 'summary_large_image',
@@ -72,9 +72,9 @@ export default function TikTokArticlePage() {
       'Pelajari cara menggunakan font TikTok dengan Unicode untuk membuat profil, username, bio, caption, dan komentar menjadi lebih menarik.',
     url: 'https://www.tulisanaesthethic.site/blog/font-tiktok',
     author: {
-      '@type': 'Organization',
-      name: 'Tulisan Aesthetic Editorial Team',
-      url: 'https://www.tulisanaesthethic.site',
+      '@type': 'Person',
+      name: 'Ahsan Malik',
+      url: 'https://www.tulisanaesthethic.site/about',
     },
     publisher: {
       '@type': 'Organization',
@@ -90,18 +90,6 @@ export default function TikTokArticlePage() {
     },
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: TIKTOK_ARTICLE_FAQS.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
 
   return (
     <>
@@ -112,10 +100,6 @@ export default function TikTokArticlePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <TikTokArticleClientPage />
     </>

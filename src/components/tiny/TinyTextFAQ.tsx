@@ -52,11 +52,11 @@ export function TinyTextFAQ() {
     },
     {
       q: 'Apakah tulisan kecil aman bagi akun media sosial?',
-      a: 'Ya, 100% aman karena teks yang dihasilkan sepenuhnya menggunakan standar karakter Unicode internasional resmi.',
+      a: 'Umumnya aman karena teks yang dihasilkan sepenuhnya menggunakan standar karakter Unicode internasional.',
     },
     {
       q: 'Apakah tersedia pilihan huruf kecil berbingkai kotak?',
-      a: 'Ya, kami menyediakan preset Squared Small Caps (🄰ʜsᴀɴ) yang menggabungkan huruf kecil kapital dengan bingkai kotak.',
+      a: 'Ya, kami menyediakan preset Squared Small Caps (🄽ᴀᴍᴀ) yang menggabungkan huruf kecil kapital dengan bingkai kotak.',
     },
   ];
 

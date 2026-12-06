@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import HeartClientPage from './HeartClientPage';
 
 export const metadata: Metadata = {
-  title: 'Simbol Hati Aesthetic - Copy Paste 150+',
+  title: 'Simbol Hati Aesthetic - Copy Paste 106 Simbol',
   description:
-    '150+ simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
+    '106 simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
   keywords: [
     'simbol hati',
     'simbol hati aesthetic',
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/hati',
   },
   openGraph: {
-    title: 'Simbol Hati Aesthetic - Copy Paste 150+',
+    title: 'Simbol Hati Aesthetic - Copy Paste 106 Simbol',
     description:
-      '150+ simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
+      '106 simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
     url: 'https://www.tulisanaesthethic.site/simbol/hati',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Simbol Hati Aesthetic - Copy Paste 150+',
+    title: 'Simbol Hati Aesthetic - Copy Paste 106 Simbol',
     description:
-      '150+ simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
+      '106 simbol hati aesthetic ♡ ♥ untuk bio & caption. Klik simbol untuk menyalin langsung ke clipboard.',
   },
   robots: 'index, follow',
 };

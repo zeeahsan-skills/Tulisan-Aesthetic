@@ -22,7 +22,7 @@ export const EmojiRelatedPages: React.FC = () => {
     {
       title: 'Star Symbols (Simbol Bintang)',
       path: '/simbol/bintang',
-      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 150+ variasi.',
+      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 100+ variasi.',
       icon: <Star className="w-5 h-5 text-amber-400" />,
     },
     {
@@ -33,7 +33,7 @@ export const EmojiRelatedPages: React.FC = () => {
     },
     {
       title: 'Kaomoji (Emoticon Teks)',
-      path: '/simbol',
+      path: '/simbol/kaomoji',
       desc: 'Koleksi emotikon teks jepang kaomoji estetik.',
       icon: <Smile className="w-5 h-5 text-teal-400" />,
     },

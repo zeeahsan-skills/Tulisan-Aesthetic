@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import MenakutkanClientPage from './MenakutkanClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Horor - Tulisan Seram & Glitch',
+  title: 'Font Menakutkan - Horor, Tengkorak & Zalgo Berat',
   description:
-    'Font horor menakutkan dengan efek glitch creepy untuk nickname game & bio Halloween.',
+    'Font menakutkan bertema horor: tengkorak 💀, tanduk setan, salib iblis & Zalgo berat untuk nickname game seram & bio Halloween. Copy paste gratis.',
   keywords: [
     'font menakutkan generator',
     'tulisan glitch unicode',
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/menakutkan',
   },
   openGraph: {
-    title: 'Font Horor - Tulisan Seram & Glitch',
+    title: 'Font Menakutkan - Horor, Tengkorak & Zalgo Berat',
     description:
-      'Font horor menakutkan dengan efek glitch creepy untuk nickname game & bio Halloween.',
+      'Font menakutkan bertema horor: tengkorak 💀, tanduk setan, salib iblis & Zalgo berat untuk nickname game seram & bio Halloween. Copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/font/menakutkan',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Horor - Tulisan Seram & Glitch',
+    title: 'Font Menakutkan - Horor, Tengkorak & Zalgo Berat',
     description:
-      'Font horor menakutkan dengan efek glitch creepy untuk nickname game & bio Halloween.',
+      'Font menakutkan bertema horor: tengkorak 💀, tanduk setan, salib iblis & Zalgo berat untuk nickname game seram & bio Halloween. Copy paste gratis.',
   },
   robots: 'index, follow',
 };

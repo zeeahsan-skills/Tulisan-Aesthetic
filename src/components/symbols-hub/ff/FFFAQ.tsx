@@ -20,7 +20,7 @@ export function FFFAQ() {
     },
     {
       q: 'Apakah simbol FF aman dan tidak menyebabkan banned?',
-      a: 'Aman. Semua simbol di halaman ini adalah karakter Unicode standar yang memang didukung kolom nickname Free Fire. Memakainya tidak membutuhkan aplikasi pihak ketiga, script, atau modifikasi game, sehingga tidak melanggar ketentuan layanan Garena.',
+      a: 'Umumnya aman. Semua simbol di halaman ini adalah karakter Unicode standar yang dapat dimasukkan pada kolom nickname Free Fire. Memakainya tidak membutuhkan aplikasi pihak ketiga, script, atau modifikasi game. Meski begitu, tetap patuhi ketentuan layanan dan aturan nama Garena.',
     },
     {
       q: 'Kenapa ada simbol yang tampil sebagai kotak di dalam game?',

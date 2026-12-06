@@ -178,7 +178,7 @@ export function FFRelated() {
     {
       title: 'Simbol Panah (Arrow)',
       path: '/simbol/panah',
-      desc: '200+ simbol panah untuk caption, bio, dan nickname.',
+      desc: '180 simbol panah untuk caption, bio, dan nickname.',
       sample: '➜ ➤ ➔ ➸',
     },
     {

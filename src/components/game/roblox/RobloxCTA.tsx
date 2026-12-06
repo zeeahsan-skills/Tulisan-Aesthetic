@@ -30,7 +30,7 @@ export const RobloxCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Buat Roblox Display Name estetik pilihan Anda sekarang juga. 100% Gratis, instan, dan bebas sensor!
+            Buat Roblox Display Name estetik pilihan Anda sekarang juga. 100% Gratis dan instan!
           </p>
 
           <button

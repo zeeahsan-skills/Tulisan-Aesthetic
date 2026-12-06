@@ -18,7 +18,7 @@ export const COD_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah font dan simbol Unicode aman digunakan di Call of Duty: Mobile?',
-    a: 'Sangat aman. Semua gaya font dan simbol yang dihasilkan oleh generator kami berasal dari standar Unicode internasional yang didukung resmi oleh engine game Activision/Timi tanpa risiko sanksi banned.',
+    a: 'Umumnya aman. Semua gaya font dan simbol yang dihasilkan oleh generator kami berasal dari standar Unicode internasional — bukan cheat atau modifikasi game. Meski begitu, setiap game memiliki aturan nama masing-masing, jadi gunakan nama yang tetap sesuai ketentuan Call of Duty: Mobile.',
   },
   {
     q: 'Bagaimana cara membuat Tag Clan berformat unik di COD Mobile?',
@@ -43,5 +43,13 @@ export const COD_FAQS: FAQItem[] = [
   {
     q: 'Apa yang harus dilakukan jika nama yang diinginkan sudah dipakai pemain lain?',
     a: 'Anda dapat mengombinasikan karakter Small Caps, menambahkan tag clan (seperti 『TAG』), atau menggunakan simbol tengkorak/petir agar nama Anda tetap unik.',
+  },
+  {
+    q: 'Apakah satu nickname CODM berlaku untuk mode Multiplayer dan Battle Royale?',
+    a: 'Ya. Call of Duty: Mobile menggunakan satu nama profil untuk semua mode, jadi nickname yang Anda buat di halaman ini akan tampil sama di Multiplayer, Battle Royale, maupun mode lainnya. Pilih gaya yang tegas dan mudah dibaca agar nama Anda konsisten dikenal oleh rekan satu tim di semua mode permainan.',
+  },
+  {
+    q: 'Bagaimana cara membuat nama clan CODM yang terlihat profesional?',
+    a: 'Gunakan format yang sama untuk semua anggota: singkatan clan 3–4 huruf di dalam kurung siku (misalnya 『ABC』), diikuti nickname bergaya Small Caps atau Bold yang seragam. Format yang konsisten membuat daftar anggota clan terlihat rapi dan mudah dikenali lawan saat pertandingan clan war maupun turnamen komunitas.',
   },
 ];

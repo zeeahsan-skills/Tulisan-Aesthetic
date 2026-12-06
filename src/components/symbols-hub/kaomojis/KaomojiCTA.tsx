@@ -27,7 +27,7 @@ export const KaomojiCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Salin 500+ emotikon teks Jepang Kaomoji (◕‿◕) dan jelajahi ribuan kategori simbol unik lainnya untuk bio & obrolan Anda.
+            Salin 136 emotikon teks Jepang Kaomoji (◕‿◕) dan jelajahi ribuan kategori simbol unik lainnya untuk bio & obrolan Anda.
           </p>
 
           <Link

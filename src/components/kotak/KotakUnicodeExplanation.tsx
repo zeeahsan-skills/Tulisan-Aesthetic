@@ -91,7 +91,7 @@ export function KotakUnicodeExplanation() {
               </h3>
             </div>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-base">
-              Karakter Enclosed Squared Unicode didukung resmi oleh semua perangkat modern termasuk Android, iPhone (iOS), Windows, macOS, serta platform media sosial & game seperti Free Fire, Mobile Legends, Discord, TikTok, WhatsApp, dan Facebook.
+              Karakter Enclosed Squared Unicode didukung oleh berbagai perangkat modern termasuk Android, iPhone (iOS), Windows, macOS, serta platform media sosial & game seperti Free Fire, Mobile Legends, Discord, TikTok, WhatsApp, dan Facebook.
             </p>
           </motion.div>
 

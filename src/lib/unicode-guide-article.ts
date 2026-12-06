@@ -28,7 +28,7 @@ export const UNICODE_ARTICLE_META = {
   subtitle:
     'Panduan lengkap mengenai Unicode, cara kerjanya, manfaatnya, dan mengapa Unicode digunakan untuk membuat tulisan aesthetic di Instagram, TikTok, WhatsApp, dan Game.',
   category: 'Unicode Guide',
-  author: 'Tulisan Aesthetic Editorial Team',
+  author: 'Ahsan Malik',
   coverGradient: 'from-purple-600 via-pink-600 to-indigo-700',
   slug: 'apa-itu-unicode',
 };
@@ -48,7 +48,7 @@ export const UNICODE_ARTICLE_FAQS: FAQItem[] = [
   },
   {
     q: 'Apakah aman menggunakan font Unicode di bio Instagram dan akun TikTok?',
-    a: 'Sangat aman! Media sosial utama seperti Instagram, TikTok, WhatsApp, dan Facebook mendukung standar Unicode secara penuh sehingga akun Anda tidak akan terkena sanksi atau banned.',
+    a: 'Umumnya aman. Media sosial utama seperti Instagram, TikTok, WhatsApp, dan Facebook mendukung standar Unicode, dan karakter yang dihasilkan hanyalah teks standar — bukan modifikasi aplikasi. Meski begitu, setiap platform memiliki kebijakan konten masing-masing.',
   },
   {
     q: 'Bagaimana cara konversi teks biasa menjadi karakter Unicode aesthetic?',

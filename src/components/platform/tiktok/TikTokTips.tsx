@@ -8,7 +8,7 @@ export function TikTokTips() {
   const tips = [
     {
       title: 'Pilih Font Berkompatibilitas Tinggi',
-      desc: 'Small Caps, Bold Sans, dan Circled Bubble memiliki tingkat kompatibilitas 99.9% di seluruh sistem iOS, Android, dan web TikTok.',
+      desc: 'Small Caps, Bold Sans, dan Circled Bubble umumnya tampil dengan baik di iOS, Android, dan web TikTok.',
       icon: ShieldCheck,
       color: 'text-cyan-500 bg-cyan-500/10',
     },
@@ -32,7 +32,7 @@ export function TikTokTips() {
     },
     {
       title: 'Kompatibilitas Lintas Perangkat',
-      desc: 'Sistem Unicode Tulisan Aesthetic diuji secara berkala di iOS terbaru dan Android versi 8 hingga 16 untuk menjamin tampilan sempurna.',
+      desc: 'Sistem Unicode Tulisan Aesthetic diuji secara berkala di iOS terbaru dan Android versi 8 hingga 16 agar tampil konsisten.',
       icon: Smartphone,
       color: 'text-emerald-500 bg-emerald-500/10',
     },

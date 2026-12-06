@@ -16,7 +16,8 @@ export type SearchCategory =
   | 'Game'
   | 'Simbol'
   | 'Alat'
-  | 'Blog';
+  | 'Blog'
+  | 'Info';
 
 export interface SearchIndexEntry {
   /** Display title (from the page's real metadata/H1). */
@@ -413,5 +414,13 @@ export const SEARCH_INDEX: SearchIndexEntry[] = [
     url: '/',
     category: 'Generator',
     keywords: ['generator', 'font aesthetic', 'tulisan aesthetic', 'teks keren', 'generator font', 'beranda'],
+  },
+
+  // ------------------------------------------------------------------- Info
+  {
+    title: 'Tentang Kami — Tulisan Aesthetic',
+    url: '/about',
+    category: 'Info',
+    keywords: ['tentang', 'tentang kami', 'about', 'siapa', 'pemilik', 'pengelola', 'ahsan malik', 'profil situs'],
   },
 ];

@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import NamaKerenClientPage from './NamaKerenClientPage';
 
 export const metadata: Metadata = {
-  title: 'Nama Keren Generator - Stylish Name',
+  title: 'Generator Nama Keren - Nickname & Nama Display Aesthetic',
   description:
-    'Generator nama keren & stylish untuk profil IG, TikTok & WA. Kombinasi font aesthetic + simbol unik.',
+    'Generator nama keren: rangkai nickname & nama display jadi dengan bingkai sayap ꧁༺ ༻꧂, mahkota, dan ornamen font aesthetic untuk game & sosmed.',
   keywords: [
     'generator nama keren',
     'stylish name generator',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/nama-keren',
   },
   openGraph: {
-    title: 'Nama Keren Generator - Stylish Name',
+    title: 'Generator Nama Keren - Nickname & Nama Display Aesthetic',
     description:
-      'Generator nama keren & stylish untuk profil IG, TikTok & WA. Kombinasi font aesthetic + simbol unik.',
+      'Generator nama keren: rangkai nickname & nama display jadi dengan bingkai sayap ꧁༺ ༻꧂, mahkota, dan ornamen font aesthetic untuk game & sosmed.',
     url: 'https://www.tulisanaesthethic.site/font/nama-keren',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Nama Keren Generator - Stylish Name',
+    title: 'Generator Nama Keren - Nickname & Nama Display Aesthetic',
     description:
-      'Generator nama keren & stylish untuk profil IG, TikTok & WA. Kombinasi font aesthetic + simbol unik.',
+      'Generator nama keren: rangkai nickname & nama display jadi dengan bingkai sayap ꧁༺ ༻꧂, mahkota, dan ornamen font aesthetic untuk game & sosmed.',
   },
   robots: 'index, follow',
 };

@@ -18,7 +18,7 @@ export function TinyTextExamples({ onCopy }: TinyTextExamplesProps) {
       styles: [
         { label: 'Small Caps Standard', text: 'ʜᴜʀᴜғ ᴋᴇᴄɪʟ ᴀᴇsᴛʜᴇᴛɪᴄ' },
         { label: 'Small Caps Wings Border', text: '꧁༺ ʜᴜʀᴜғ ᴋᴇᴄɪʟ ༻꧂' },
-        { label: 'Squared Small Caps', text: '🄰ʜsᴀɴ ᴋᴇᴄɪʟ' },
+        { label: 'Squared Small Caps', text: '🄽ᴀᴍᴀ ᴋᴇᴄɪʟ' },
       ],
     },
     {

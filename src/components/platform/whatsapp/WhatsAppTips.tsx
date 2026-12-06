@@ -8,7 +8,7 @@ export function WhatsAppTips() {
   const tips = [
     {
       title: 'Kompatibilitas Lintas Perangkat & Sistem',
-      desc: 'Standar Unicode internasional menjamin teks estetik yang Anda kirimkan dapat dibaca 100% di HP Android, iPhone, WhatsApp Web, dan WhatsApp Desktop.',
+      desc: 'Standar Unicode internasional membuat teks estetik yang Anda kirimkan umumnya dapat dibaca di HP Android, iPhone, WhatsApp Web, dan WhatsApp Desktop.',
       icon: ShieldCheck,
       color: 'text-emerald-500 bg-emerald-500/10',
     },

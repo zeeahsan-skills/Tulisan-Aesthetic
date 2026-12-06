@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'nama gaming keren',
     'tutorial kaomoji',
   ],
-  authors: [{ name: 'Tulisan Aesthetic Editorial Team' }],
+  authors: [{ name: 'Ahsan Malik' }],
   alternates: {
     canonical: 'https://www.tulisanaesthethic.site/blog',
   },

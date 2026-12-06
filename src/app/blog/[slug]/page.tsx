@@ -99,9 +99,9 @@ export default async function DynamicBlogArticlePage({ params }: PageProps) {
     description: post.description,
     url: `https://www.tulisanaesthethic.site/blog/${post.slug}`,
     author: {
-      '@type': 'Organization',
+      '@type': 'Person',
       name: post.author,
-      url: 'https://www.tulisanaesthethic.site',
+      url: 'https://www.tulisanaesthethic.site/about',
     },
     publisher: {
       '@type': 'Organization',

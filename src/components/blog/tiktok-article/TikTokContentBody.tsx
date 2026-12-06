@@ -42,7 +42,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
               </span>
               <h3 className="text-lg font-bold text-white">Profil Aesthetic Tingkatkan Impression</h3>
               <p className="text-xs text-slate-400 max-w-md">
-                Profil TikTok dengan font unik 3x lebih cepat memikat pengikut baru saat mereka mengunjungi halaman profil Anda setelah melihat video viral.
+                Profil TikTok dengan font unik lebih cepat menarik perhatian pengunjung baru saat mereka membuka halaman profil Anda setelah melihat video Anda.
               </p>
             </div>
             <div className="w-full sm:w-auto flex-shrink-0 bg-slate-50 dark:bg-slate-950 p-4 rounded-xl border border-slate-200 dark:border-slate-800 font-mono text-xs space-y-2">
@@ -207,6 +207,9 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
             <strong>ID Username (@username):</strong> Digunakan untuk login dan tag akun. Disarankan tetap menggunakan karakter Latin standar agar mudah ditemukan orang lain saat diketik di kolom Search.
           </li>
         </ul>
+        <p>
+          Perlu diingat, Nama Tampilan umumnya hanya bisa diganti secara berkala (ada masa tunggu antar penggantian), sedangkan username memiliki aturan yang lebih ketat lagi. Karena itu, putuskan gaya nama Anda sekali dengan matang: uji dulu tampilannya di generator, periksa keterbacaannya, baru simpan sebagai nama permanen.
+        </p>
 
         <div className="my-6 p-4 rounded-2xl bg-purple-950/40 border border-purple-500/30 flex gap-3 text-xs sm:text-sm">
           <Lightbulb className="w-5 h-5 text-purple-400 shrink-0 mt-0.5" />
@@ -243,6 +246,12 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
         <p>
           Kolom komentar TikTok yang ramai sering kali dipenuhi ribuan teks biasa. Dengan menyisipkan gaya tulisan berbingkai atau kombinasi Kaomoji lucu seperti <code>(◕‿◕✿)</code>, komentar Anda berpeluang besar berada di urutan atas (Top Comment) dan mendapatkan banyak <em>Likes</em> dari pengguna lain.
         </p>
+        <p>
+          Hindari menempel komentar bergaya yang sama persis di banyak video berbeda. Pola berulang seperti itu mudah terbaca sebagai spam oleh penonton maupun sistem, dan dapat membuat komentar Anda disembunyikan. Variasikan isi komentar mengikuti isi videonya, dan simpan gaya huruf untuk akun kreator yang memang Anda ikuti dengan serius.
+        </p>
+        <p>
+          Strategi yang lebih realistis: gunakan gaya tulisan hanya pada satu frasa pendek di awal komentar, lalu lanjutkan isi komentar dengan teks biasa. Komentar yang isinya genuinely membantu atau lucu tetap menjadi faktor utama ia disukai banyak orang — gaya huruf hanya membantu mata berhenti pada komentar Anda di antara ratusan komentar lain.
+        </p>
       </section>
 
       {/* Section 8: Apakah Semua Font Didukung? */}
@@ -251,7 +260,7 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
           8. Apakah Semua Font Didukung?
         </h2>
         <p>
-          Sebagian besar gaya font Unicode populer didukung oleh 99% smartphone iOS dan Android modern. Namun, beberapa karakter khusus dari rentang Unicode kuno atau sangat baru mungkin muncul sebagai simbol kotak kosong <code>□</code> (dikenal sebagai <em>Tofu character</em>) pada perangkat dengan OS lawas.
+          Sebagian besar gaya font Unicode populer didukung oleh smartphone iOS dan Android modern. Namun, beberapa karakter khusus dari rentang Unicode kuno atau sangat baru mungkin muncul sebagai simbol kotak kosong <code>□</code> (dikenal sebagai <em>Tofu character</em>) pada perangkat dengan OS lawas.
         </p>
 
         {/* Compatibility Matrix Table */}
@@ -269,25 +278,25 @@ export const TikTokContentBody: React.FC<TikTokContentBodyProps> = ({ onCopy }) 
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Small Caps</td>
                 <td className="p-3 font-mono text-cyan-300">ᴀᴇsᴛʜᴇᴛɪᴄ</td>
-                <td className="p-3 text-emerald-400 font-semibold">100% Sangat Baik</td>
+                <td className="p-3 text-emerald-400 font-semibold">Sangat Baik</td>
                 <td className="p-3 text-emerald-400">Mudah Dibaca</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Double Struck</td>
                 <td className="p-3 font-mono text-cyan-300">𝕒𝕖𝕤𝕥ⓗ𝕖𝕥𝕚𝕔</td>
-                <td className="p-3 text-emerald-400 font-semibold">99% Didukung</td>
+                <td className="p-3 text-emerald-400 font-semibold">Didukung Luas</td>
                 <td className="p-3 text-emerald-400">Tampak Modern</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Circle Bubble</td>
                 <td className="p-3 font-mono text-cyan-300">ⓐⓔⓢⓣⓗⓔⓣⓘⓒ</td>
-                <td className="p-3 text-emerald-400 font-semibold">99% Didukung</td>
+                <td className="p-3 text-emerald-400 font-semibold">Didukung Luas</td>
                 <td className="p-3 text-emerald-400">Unik &amp; Cute</td>
               </tr>
               <tr>
                 <td className="p-3 font-semibold text-slate-800 dark:text-slate-200">Gothic Fraktur</td>
                 <td className="p-3 font-mono text-cyan-300">𝔤𝔬𝔱𝔥𝔦𝔠</td>
-                <td className="p-3 text-amber-400 font-semibold">95% HP Modern</td>
+                <td className="p-3 text-amber-400 font-semibold">Sebagian Besar HP Modern</td>
                 <td className="p-3 text-amber-300">Artistik / Klasik</td>
               </tr>
             </tbody>

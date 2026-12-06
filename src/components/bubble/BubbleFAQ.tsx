@@ -40,7 +40,7 @@ export function BubbleFAQ() {
     },
     {
       q: 'Apakah font gelembung bisa dipakai untuk nickname game seperti Roblox & MLBB?',
-      a: 'Bisa! Karakter lingkaran Unicode didukung secara resmi oleh mesin game Roblox, Free Fire, PUBG Mobile, dan Mobile Legends.',
+      a: 'Bisa! Karakter lingkaran Unicode umumnya didukung oleh mesin game Roblox, Free Fire, PUBG Mobile, dan Mobile Legends.',
     },
     {
       q: 'Apakah alat ini dapat diakses langsung dari HP Android & iOS?',

@@ -77,7 +77,7 @@ export function PopularBubbleStyles({ onCopy }: PopularBubbleStylesProps) {
             Gaya Font Gelembung (Bubble) Populer
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400">
-            Pilih ragam variasi huruf lingkaran dan gelembung Unicode yang imut dan 100% terbaca.
+            Pilih ragam variasi huruf lingkaran dan gelembung Unicode yang imut dan mudah terbaca.
           </p>
         </div>
 

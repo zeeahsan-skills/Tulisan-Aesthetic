@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import GlitchClientPage from './GlitchClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Glitch dan Zalgo - Converter Tulisan Distorted',
+  title: 'Font Glitch Cyber - Teks Distorsi Digital & Matrix',
   description:
-    'Glitch & Zalgo text generator: efek teks rusak cyber aesthetic untuk nickname gamer & bio edgy.',
+    'Font glitch cyber: teks distorsi digital ala matrix, terminal & sinyal rusak ░▒▓ untuk nickname gamer & bio edgy. Copy paste gratis.',
   keywords: [
     'font glitch',
     'tulisan glitch',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/glitch',
   },
   openGraph: {
-    title: 'Font Glitch dan Zalgo - Converter Tulisan Distorted',
+    title: 'Font Glitch Cyber - Teks Distorsi Digital & Matrix',
     description:
-      'Glitch & Zalgo text generator: efek teks rusak cyber aesthetic untuk nickname gamer & bio edgy.',
+      'Font glitch cyber: teks distorsi digital ala matrix, terminal & sinyal rusak ░▒▓ untuk nickname gamer & bio edgy. Copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/font/glitch',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Glitch dan Zalgo - Converter Tulisan Distorted',
+    title: 'Font Glitch Cyber - Teks Distorsi Digital & Matrix',
     description:
-      'Glitch & Zalgo text generator: efek teks rusak cyber aesthetic untuk nickname gamer & bio edgy.',
+      'Font glitch cyber: teks distorsi digital ala matrix, terminal & sinyal rusak ░▒▓ untuk nickname gamer & bio edgy. Copy paste gratis.',
   },
   robots: 'index, follow',
 };

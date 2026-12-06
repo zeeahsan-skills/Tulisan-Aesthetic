@@ -22,7 +22,7 @@ export const HeartRelatedPages: React.FC = () => {
     {
       title: 'Star Symbols (Simbol Bintang)',
       path: '/simbol/bintang',
-      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 150+ variasi Unicode.',
+      desc: 'Koleksi simbol bintang ★ ☆ ✦ ✨ 🌟 100+ variasi Unicode.',
       icon: <Star className="w-5 h-5 text-amber-400" />,
     },
     {

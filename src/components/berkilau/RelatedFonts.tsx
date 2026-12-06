@@ -8,7 +8,7 @@ export function RelatedFonts() {
   const relatedList = [
     {
       title: 'Huruf Keren (Small Caps)',
-      href: '/#popular-fonts',
+      href: '/font/huruf-keren',
       preview: 'ᵀᵁᴸᴵˢᴬᴺ ᴬᴱᵀᴴᴱᵀᴵᶜ',
       desc: 'Huruf kapital mini superscript yang rapi dan profesional.',
       icon: Sparkles,
@@ -24,7 +24,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Font Kursif (Cursive)',
-      href: '/#popular-fonts',
+      href: '/font/miring-kursif',
       preview: '𝒯𝓊𝓁𝒾𝓈𝒶𝓃 𝒜ℯ𝓈𝓉𝒽ℯ𝓉𝒾𝒸',
       desc: 'Tulisan tangan halus yang feminin dan anggun.',
       icon: PenTool,
@@ -32,7 +32,7 @@ export function RelatedFonts() {
     },
     {
       title: 'Font Tebal (Bold Sans)',
-      href: '/#popular-fonts',
+      href: '/font/tebal',
       preview: '𝗧𝘂𝗹𝗶𝘀𝗮𝗻 𝗔𝗲𝘀𝘁𝗵𝗲𝘁𝗶𝗰',
       desc: 'Teks tebal sans-serif untuk penekanan caption & judul.',
       icon: Type,

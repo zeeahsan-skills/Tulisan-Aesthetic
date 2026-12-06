@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import ArrowClientPage from './ArrowClientPage';
 
 export const metadata: Metadata = {
-  title: 'Simbol Panah Aesthetic - Copy Paste 200+',
+  title: 'Simbol Panah Aesthetic - Copy Paste 180 Simbol',
   description:
-    '200+ simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
+    '180 simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
   keywords: [
     'arrow symbols',
     'simbol panah',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/panah',
   },
   openGraph: {
-    title: 'Simbol Panah Aesthetic - Copy Paste 200+',
+    title: 'Simbol Panah Aesthetic - Copy Paste 180 Simbol',
     description:
-      '200+ simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
+      '180 simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
     url: 'https://www.tulisanaesthethic.site/simbol/panah',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Simbol Panah Aesthetic - Copy Paste 200+',
+    title: 'Simbol Panah Aesthetic - Copy Paste 180 Simbol',
     description:
-      '200+ simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
+      '180 simbol panah aesthetic ➜ ➤ untuk nickname & bio. Klik untuk menyalin langsung.',
   },
   robots: 'index, follow',
 };

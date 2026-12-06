@@ -6,7 +6,7 @@ export interface FAQItem {
 export const DISCORD_FAQS: FAQItem[] = [
   {
     q: 'Apa itu Discord Font Generator?',
-    a: 'Discord Font Generator adalah generator teks gratis berbasis Unicode yang mengonversi teks biasa menjadi puluhan variasi font estetik (seperti Gothic, Small Caps, Glitch/Zalgo, Tebal, dan Cursive) yang 100% kompatibel di Discord untuk nama akun, nickname server, nama role, channel, serta pesan obrolan.',
+    a: 'Discord Font Generator adalah generator teks gratis berbasis Unicode yang mengonversi teks biasa menjadi puluhan variasi font estetik (seperti Gothic, Small Caps, Glitch/Zalgo, Tebal, dan Cursive) yang kompatibel di Discord untuk nama akun, nickname server, nama role, channel, serta pesan obrolan.',
   },
   {
     q: 'Apakah font estetik ini dapat digunakan untuk Discord Username & Display Name?',

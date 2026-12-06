@@ -14,7 +14,7 @@ export function PubgRelatedPages() {
   const relatedLinks = [
     {
       title: 'Huruf Keren Aesthetic',
-      path: '/font/berkilau',
+      path: '/font/huruf-keren',
       desc: 'Konversi teks huruf kecil superscript paling estetik.',
       icon: Sparkles,
       color: 'from-purple-500 to-indigo-600',

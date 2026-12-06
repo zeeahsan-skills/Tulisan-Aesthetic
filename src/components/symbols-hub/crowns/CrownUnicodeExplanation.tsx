@@ -13,7 +13,7 @@ export const CrownUnicodeExplanation: React.FC = () => {
             Memahami Simbol Mahkota & Kekaisaran Unicode
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            Penjelasan teknis tentang pengkodean simbol mahkota Unicode vs emoji serta garansi kompatibilitas perangkat.
+            Penjelasan teknis tentang pengkodean simbol mahkota Unicode vs emoji serta kompatibilitas perangkat.
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export const CrownUnicodeExplanation: React.FC = () => {
               Kompatibilitas Lintas Perangkat
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Seluruh 150+ simbol mahkota dan kekaisaran di halaman ini dapat dirender dengan sempurna di Android, iOS, Windows, macOS, serta aplikasi media sosial dan game (FF, MLBB, PUBG, Roblox).
+              Seluruh 98 simbol mahkota dan kekaisaran di halaman ini dapat dirender dengan sempurna di Android, iOS, Windows, macOS, serta aplikasi media sosial dan game (FF, MLBB, PUBG, Roblox).
             </p>
           </motion.div>
         </div>

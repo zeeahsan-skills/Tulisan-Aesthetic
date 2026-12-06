@@ -50,7 +50,7 @@ export const RobloxUnicodeExplanation: React.FC = () => {
               Dukungan UTF-8 & Sensor Chat
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Roblox menggunakan standar render UTF-8 yang memproses ribuan karakter Unicode internasional. Generator kami dikurasi khusus agar terbebas dari sistem sensor kata otomatis (#).
+              Roblox menggunakan standar render UTF-8 yang memproses ribuan karakter Unicode internasional. Generator kami menggunakan karakter Unicode standar internasional sebagai teks biasa.
             </p>
           </motion.div>
 

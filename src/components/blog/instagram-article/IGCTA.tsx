@@ -27,7 +27,7 @@ export const IGCTA: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
-            Ubah teks bio, nama tampilan, dan caption Instagram Anda menjadi tulisan aesthetic keren dengan 100+ gaya font Unicode 1-klik copy gratis.
+            Ubah teks bio, nama tampilan, dan caption Instagram Anda menjadi tulisan aesthetic keren dengan 50 gaya font Unicode 1-klik copy gratis.
           </p>
 
           <Link

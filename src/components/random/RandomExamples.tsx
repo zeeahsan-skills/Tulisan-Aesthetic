@@ -24,7 +24,7 @@ export function RandomExamples({ onCopy }: RandomExamplesProps) {
     },
     {
       title: 'Mix Square & Dark Box',
-      text: '🄰🄷🅂🄰🄽 🅰🅷🆂🅰🅽',
+      text: '🄽🄰🄼🄰 🅽🅰🅼🅰',
       category: 'Square Mix',
     },
     {

@@ -13,7 +13,7 @@ export function BubbleHero({ onCopy }: BubbleHeroProps) {
       <FontGenerator
         title="Bubble Font Generator - Tulisan Gelembung Unicode"
         subtitle="Ubah teks biasa menjadi font gelembung melingkar (bubble outline, solid, dan 50 gaya font Unicode aesthetic lainnya) secara instan."
-        defaultText="Ahsan Stylish"
+        defaultText="Nama Keren"
         presetCategory="Cute"
         isH1={true}
         pageSlug="gelembung"

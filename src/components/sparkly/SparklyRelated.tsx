@@ -34,7 +34,7 @@ export function SparklyRelated() {
     {
       title: 'Simbol Bintang (Stars)',
       path: '/simbol/bintang',
-      desc: 'Koleksi 150+ simbol bintang Unicode ★ ☆ ✦ ✨ 🌟.',
+      desc: 'Koleksi 106 simbol bintang Unicode ★ ☆ ✦ ✨ 🌟.',
       icon: <Star className="w-5 h-5 text-yellow-400" />,
     },
     {

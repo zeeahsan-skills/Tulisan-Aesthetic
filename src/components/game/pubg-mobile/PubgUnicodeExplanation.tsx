@@ -16,7 +16,7 @@ export function PubgUnicodeExplanation() {
             Mengapa Unicode Berhasil di PUBG Mobile?
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400">
-            Ketahui bagaimana arsitektur game PUBG Mobile mengenali simbol dan gaya huruf estetik tanpa risiko akun ter-banned.
+            Ketahui bagaimana arsitektur game PUBG Mobile mengenali simbol dan gaya huruf estetik berbasis karakter Unicode standar.
           </p>
         </div>
 

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ShieldCheck, Eye, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ShieldCheck, Eye, Sparkles, CheckCircle2, Users, Mic } from 'lucide-react';
 
 export function PubgTips() {
   const tipsList = [
@@ -25,6 +25,16 @@ export function PubgTips() {
       title: 'Spasi Transparan Khas PUBG',
       icon: CheckCircle2,
       desc: 'Karena spasi keyboard biasa ditolak oleh PUBG Mobile, gunakan karakter spasi transparan khusus dari generator kami untuk memberikan jarak antar kata.',
+    },
+    {
+      title: 'Satu Format untuk Seluruh Clan',
+      icon: Users,
+      desc: 'Clan yang solid memakai format nama yang sama untuk semua anggota: tag clan di depan, diikuti nama panggilan dengan gaya huruf yang seragam. Format yang konsisten memudahkan penonton dan komentator mengenali squad Anda saat turnamen, dan membuat daftar roster terlihat rapi seperti tim profesional.',
+    },
+    {
+      title: 'Nama Pendek, Mudah Dipanggil',
+      icon: Mic,
+      desc: 'Di tengah baku tembak, rekan satu tim akan memanggil nama Anda lewat voice chat. Nama yang pendek dan jelas ejaannya — maksimal dua kata tanpa simbol berlebihan — jauh lebih mudah dipanggil dan didengar dibandingkan nama panjang yang penuh ornamen. Simpan simbol cukup untuk satu atau dua aksen saja.',
     },
   ];
 

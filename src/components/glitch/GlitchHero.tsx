@@ -12,7 +12,7 @@ export function GlitchHero({ onCopy }: GlitchHeroProps) {
     <div id="hero">
       <FontGenerator
         title="Font Glitch & Zalgo Generator"
-        subtitle="Ubah teks biasa menjadi tulisan distorted, Zalgo cyber, horror creepy, dan 50 gaya font Unicode aesthetic lainnya secara instan."
+        subtitle="Ubah teks biasa menjadi tulisan distorsi digital: efek matrix, kode biner, terminal, dan noise sinyal ░▒▓ khas dunia cyber — plus sentuhan Zalgo ringan — dalam 50 gaya font Unicode secara instan. Berbeda dari Font Menakutkan yang bertema horor, Glitch di sini murni distorsi digital cyber."
         defaultText="Zalgo Cyber"
         presetCategory="Gaming"
         pageSlug="glitch"

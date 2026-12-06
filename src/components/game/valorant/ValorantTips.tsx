@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, AlertTriangle, ShieldCheck, Zap } from 'lucide-react';
+import { CheckCircle2, AlertTriangle, ShieldCheck, Zap, UserPlus, Hash } from 'lucide-react';
 
 export function ValorantTips() {
   const tips = [
@@ -25,6 +25,16 @@ export function ValorantTips() {
       title: 'Gunakan Simbol yang Terbaca Jelas',
       desc: 'Simbol seperti //, ╳, ⚡, 亗, dan huruf katakana terbaca sangat tajam di killfeed dan papan skor tanpa bug karakter kotak-kotak.',
       icon: <ShieldCheck className="w-5 h-5 text-rose-400" />,
+    },
+    {
+      title: 'Game Name yang Mudah Dicari Teman',
+      desc: 'Teman yang ingin menambahkan Anda harus mengetik Game Name dan Tagline dengan tepat. Huruf Unicode yang terlalu rumit membuat Riot ID sulit diketik ulang di kolom pencarian teman. Jika Anda sering bermain bersama teman baru, pilih gaya yang bersih atau siapkan versi teks biasa dari nama Anda.',
+      icon: <UserPlus className="w-5 h-5 text-sky-400" />,
+    },
+    {
+      title: 'Tagline sebagai Ciri Khas Pribadi',
+      desc: 'Karena Game Name yang sama boleh dipakai banyak pemain, Tagline adalah pembeda utama identitas Anda. Gunakan angka atau singkatan yang mudah Anda ingat — misalnya kode daerah, angka favorit, atau inisial clan — agar kombinasi nama dan Tagline terasa personal dan tidak tertukar dengan pemain lain.',
+      icon: <Hash className="w-5 h-5 text-purple-400" />,
     },
   ];
 

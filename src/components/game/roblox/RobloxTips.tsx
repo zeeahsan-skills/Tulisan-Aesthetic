@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, ShieldCheck, AlignLeft, Sparkles, Lightbulb } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, AlignLeft, Sparkles, Lightbulb, Globe, Star } from 'lucide-react';
 
 export const RobloxTips: React.FC = () => {
   const tips = [
@@ -19,7 +19,7 @@ export const RobloxTips: React.FC = () => {
     {
       title: 'Kompatibilitas Font Unicode di Game Engine',
       icon: <ShieldCheck className="w-5 h-5 text-cyan-400" />,
-      desc: 'Gunakan variasi font Unicode standar (seperti Small Caps & Gothic) agar nama Anda tampil sempurna di seluruh game Roblox tanpa memicu tanda sensor (###).',
+      desc: 'Gunakan variasi font Unicode standar (seperti Small Caps & Gothic) agar nama Anda tampil baik di berbagai game Roblox dan lebih jarang memicu tanda sensor (###).',
     },
     {
       title: 'Keterbacaan Nama di Leaderboard & Chat Window',
@@ -31,6 +31,16 @@ export const RobloxTips: React.FC = () => {
       icon: <Lightbulb className="w-5 h-5 text-amber-400" />,
       desc: 'Kombinasikan kata favorit dengan kanji Jepang (乂, 帝) atau mahkota kecil di awal & akhir nama agar tampilan akun Anda lebih berkelas.',
     },
+    {
+      title: 'Satu Display Name untuk Semua Experience',
+      icon: <Globe className="w-5 h-5 text-teal-400" />,
+      desc: 'Display Name yang Anda atur akan tampil sama di semua pengalaman Roblox — Blox Fruits, Brookhaven RP, Adopt Me!, dan lainnya. Karena satu nama mewakili Anda di mana-mana, pilih gaya yang netral dan cocok untuk semua jenis game, bukan hanya satu permainan favorit Anda saat ini.',
+    },
+    {
+      title: 'Nama yang Mudah Ditemukan Teman',
+      icon: <Star className="w-5 h-5 text-yellow-400" />,
+      desc: 'Teman bermain akan mengetik nama Anda di kolom pencarian pemain. Display Name yang terlalu penuh simbol memang terlihat mencolok, tetapi sulit diketik ulang. Seimbangkan keduanya: gunakan huruf yang jelas sebagai nama inti, lalu tambahkan maksimal dua simbol sebagai aksen agar tetap mudah ditemukan.',
+    },
   ];
 
   return (
@@ -41,7 +51,7 @@ export const RobloxTips: React.FC = () => {
             Tips Membuat Roblox Display Name Keren
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            Panduan lengkap agar Roblox Display Name Anda terlihat unik, tidak kena sensor filter, dan mudah diingat oleh pemain lain.
+            Panduan lengkap agar Roblox Display Name Anda terlihat unik, tampil bersih, dan mudah diingat oleh pemain lain.
           </p>
         </div>
 

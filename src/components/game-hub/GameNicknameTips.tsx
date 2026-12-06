@@ -39,7 +39,7 @@ export function GameNicknameTips() {
             Trik Membuat Nickname Pro Esports
           </h2>
           <p className="mt-4 text-base text-slate-600 dark:text-slate-400">
-            Tips praktis menyusun nama akun game agar terkesan garang, mudah diingat, dan lolos verifikasi sistem game.
+            Tips praktis menyusun nama akun game agar terkesan garang, mudah diingat, dan sesuai ketentuan nama di game.
           </p>
         </div>
 

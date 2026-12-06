@@ -20,21 +20,21 @@ export function FacebookRelatedPages() {
   const relatedLinks = [
     {
       title: 'Huruf Keren Aesthetic',
-      path: '/font/berkilau',
+      path: '/font/huruf-keren',
       desc: 'Konversi teks huruf kecil superscript paling estetik.',
       icon: Sparkles,
       color: 'from-purple-500 to-indigo-600',
     },
     {
       title: 'Font Tebal / Bold',
-      path: '/font/kotak',
+      path: '/font/tebal',
       desc: 'Teks tebal sans-serif penarik perhatian penonton.',
       icon: Type,
       color: 'from-blue-500 to-cyan-600',
     },
     {
       title: 'Font Miring Cursive',
-      path: '/font/terhubung',
+      path: '/font/miring-kursif',
       desc: 'Tulisan tangan halus dan anggun berkelas.',
       icon: PenTool,
       color: 'from-fuchsia-500 to-purple-600',

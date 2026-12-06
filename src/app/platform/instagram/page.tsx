@@ -5,7 +5,7 @@ import { INSTAGRAM_FAQS } from '@/lib/instagram-faqs';
 export const metadata: Metadata = {
   title: 'Font Instagram Aesthetic - Bio & Caption Keren',
   description:
-    'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang 100% terbaca.',
+    'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang mudah terbaca.',
   keywords: [
     'instagram font generator',
     'font bio instagram aesthetic',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Font Instagram Aesthetic - Bio & Caption Keren',
     description:
-      'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang 100% terbaca.',
+      'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang mudah terbaca.',
     url: 'https://www.tulisanaesthethic.site/platform/instagram',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Font Instagram Aesthetic - Bio & Caption Keren',
     description:
-      'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang 100% terbaca.',
+      'Generator font aesthetic untuk Instagram: bio, caption & story highlight. Copy paste font Unicode yang mudah terbaca.',
   },
   robots: 'index, follow',
 };
