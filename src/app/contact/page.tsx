@@ -2,7 +2,18 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
-import { Mail, MessageSquare, Send, ArrowLeft } from 'lucide-react';
+import {
+  Mail,
+  Send,
+  ArrowLeft,
+  User,
+  Bug,
+  Sparkles,
+  Gamepad2,
+  Briefcase,
+  CheckCircle2,
+} from 'lucide-react';
+import { ContactFAQ } from '@/components/contact/ContactFAQ';
 
 export const metadata: Metadata = {
   title: 'Hubungi Kami - Tulisan Aesthetic',
@@ -75,7 +86,7 @@ export default function ContactPage() {
                 Hubungi Kami
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Punya pertanyaan, masukan, atau saran fitur baru? Hubungi kami melalui email.
+                Punya pertanyaan, masukan, atau saran fitur baru? Kirimkan langsung ke email saya.
               </p>
             </div>
           </div>
@@ -86,7 +97,9 @@ export default function ContactPage() {
                 Kontak Informasi
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Punya pertanyaan, masukan, atau saran fitur baru? Hubungi kami melalui email.
+                Tulisan Aesthetic saya kelola sendiri, dan semua email yang masuk ke alamat di bawah
+                ini saya baca sendiri. Sampaikan pertanyaan, laporan masalah, atau usulan Anda lewat
+                email tersebut — tidak perlu melalui perantara apa pun.
               </p>
 
               <div className="space-y-4">
@@ -104,10 +117,10 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
-                  <MessageSquare className="w-5 h-5 text-emerald-500 shrink-0" />
+                  <User className="w-5 h-5 text-emerald-500 shrink-0" />
                   <div>
-                    <p className="text-xs font-semibold text-slate-400">Jam Operasional</p>
-                    <p className="text-sm font-medium text-slate-800 dark:text-slate-200">Senin - Minggu (24/7 Response)</p>
+                    <p className="text-xs font-semibold text-slate-400">Pengelola Situs</p>
+                    <p className="text-sm font-medium text-slate-800 dark:text-slate-200">Ahsan Malik — saya mengelola situs ini sendiri</p>
                   </div>
                 </div>
               </div>
@@ -125,10 +138,111 @@ export default function ContactPage() {
                 className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-bold text-sm shadow-lg shadow-purple-500/25 flex items-center justify-center gap-2 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
               >
                 <Send className="w-4 h-4" />
-                <span>Email Kami (infoahsan665@gmail.com)</span>
+                <span>Kirim Email (infoahsan665@gmail.com)</span>
               </a>
             </div>
           </div>
+
+          <section className="space-y-4 border-t border-slate-100 dark:border-slate-800 pt-8">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
+              Alasan Menghubungi Saya
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Halaman ini adalah satu-satunya jalur kontak resmi Tulisan Aesthetic. Saya membaca
+              sendiri setiap email yang masuk, dan sebagian besar pesan yang saya terima termasuk
+              dalam empat kelompok berikut.
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800 space-y-2">
+                <h3 className="flex items-center gap-2.5 text-sm font-bold text-slate-900 dark:text-white font-poppins">
+                  <Bug className="w-5 h-5 text-purple-600 dark:text-pink-400 shrink-0" />
+                  Laporkan Karakter Rusak
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Menemukan gaya yang tampil sebagai kotak kosong, tanda tanya di dalam kotak, atau
+                  karakter yang hilang? Beri tahu saya nama gaya dan halaman tempat Anda
+                  menemukannya, supaya bisa saya periksa dan perbaiki petanya.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800 space-y-2">
+                <h3 className="flex items-center gap-2.5 text-sm font-bold text-slate-900 dark:text-white font-poppins">
+                  <Sparkles className="w-5 h-5 text-purple-600 dark:text-pink-400 shrink-0" />
+                  Minta Gaya Font Baru
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Belum menemukan gaya tulisan yang Anda cari? Usulkan gaya font, variasi simbol,
+                  atau dekorasi nama yang Anda butuhkan. Usulan yang masuk akan saya pertimbangkan
+                  dan uji sebelum ditambahkan ke koleksi.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800 space-y-2">
+                <h3 className="flex items-center gap-2.5 text-sm font-bold text-slate-900 dark:text-white font-poppins">
+                  <Gamepad2 className="w-5 h-5 text-purple-600 dark:text-pink-400 shrink-0" />
+                  Tanya Cara Pakai di Game atau Aplikasi
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Bingung cara memakai hasil salinan sebagai nickname Free Fire, Mobile Legends,
+                  PUBG Mobile, atau bio Instagram dan WhatsApp? Tanyakan lewat email, dan saya akan
+                  jelaskan langkahnya sesuai aplikasi yang Anda pakai.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800 space-y-2">
+                <h3 className="flex items-center gap-2.5 text-sm font-bold text-slate-900 dark:text-white font-poppins">
+                  <Briefcase className="w-5 h-5 text-purple-600 dark:text-pink-400 shrink-0" />
+                  Kerja Sama dan Bisnis
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Untuk keperluan kerja sama, pertanyaan seputar konten, atau hal lain di luar
+                  penggunaan alat, silakan kirim email dengan penjelasan singkat mengenai maksud
+                  dan tujuan Anda menghubungi saya.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section className="space-y-4 border-t border-slate-100 dark:border-slate-800 pt-8">
+            <h2 className="text-xl font-bold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
+              Informasi yang Perlu Disertakan
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Supaya saya bisa langsung memeriksa laporan atau menjawab pertanyaan Anda tanpa perlu
+              bertanya balik, sertakan informasi berikut di dalam email Anda:
+            </p>
+            <ul className="space-y-2.5">
+              <li className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" />
+                <span>Perangkat yang Anda pakai (misalnya Android, iPhone, atau Windows) beserta versi aplikasinya bila tahu.</span>
+              </li>
+              <li className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" />
+                <span>Nama aplikasi atau game tempat teks tersebut akan ditempel.</span>
+              </li>
+              <li className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" />
+                <span>Nama gaya font atau simbol yang Anda maksud, persis seperti yang tertulis di situs.</span>
+              </li>
+              <li className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" />
+                <span>Teks asli yang Anda ketik di generator sebelum menekan tombol salin.</span>
+              </li>
+              <li className="flex items-start gap-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" />
+                <span>Penjelasan singkat tentang hasil yang Anda lihat, atau tangkapan layar (screenshot) bila memungkinkan.</span>
+              </li>
+            </ul>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Semakin lengkap informasinya, semakin mudah bagi saya menemukan sumber masalahnya.
+              Anda tidak perlu menulis panjang — poin-poin singkat pun sudah sangat membantu.
+            </p>
+          </section>
+
+          <section className="border-t border-slate-100 dark:border-slate-800 pt-8">
+            <ContactFAQ />
+          </section>
         </div>
       </main>
 
