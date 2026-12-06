@@ -108,9 +108,14 @@
    (no JS loops), disabled under prefers-reduced-motion.
    ============================================================ */
 
-/* Two-layer position sweep (sheen layer + base gradient layer).
-   Driven with ease-in-out + alternate so the light drifts back
-   and forth like a slow tide — no wrap jump, no conveyor belt. */
+/* Two-layer "rope" sweep (sheen layer + base gradient layer).
+   Both layers are periodic: at background-size 200% each image
+   holds two identical colour periods, so animating
+   background-position 0% -> 100% shifts the image by exactly
+   one element width = one full period. Played linearly with
+   no alternate, the colours travel continuously from the
+   first letter to the last letter and the loop wraps with
+   no jump — colour flowing along a rope. */
 @keyframes heading-gradient-flow {
   from {
     background-position: 0% 50%, 0% 50%;
@@ -120,7 +125,8 @@
   }
 }
 
-/* Single-layer variant for the subtler H2 treatment. */
+/* Single-layer variant for the subtler H2 treatment — same
+   periodic construction, gentler pace. */
 @keyframes heading-gradient-drift {
   from {
     background-position: 0% 50%;
@@ -144,33 +150,42 @@
 /* Flowing gradient heading for pages whose hero sits on the
    normal page background (light in light mode, dark in dark
    mode — stops deepen/brighten per mode to stay readable).
-   Two background layers: a soft white sheen band that sweeps
-   through the letters at its own rate, over a mirrored
-   multi-stop base gradient. Every light-mode stop is >= 4.6:1
+   Two background layers: a soft white sheen band travelling
+   with the colour flow (the braided highlight on the rope),
+   over a periodic multi-stop base gradient — violet -> indigo
+   -> purple -> fuchsia -> pink, then back to violet so the
+   tile repeats seamlessly. Every light-mode stop is >= 4.6:1
    on white; every dark-mode stop is >= 6.5:1 on slate-950. */
 .heading-gradient-flow {
   background-image:
     linear-gradient(
       100deg,
-      rgb(255 255 255 / 0) 38%,
-      rgb(255 255 255 / 0.16) 50%,
-      rgb(255 255 255 / 0) 62%
+      rgb(255 255 255 / 0) 13%,
+      rgb(255 255 255 / 0.16) 25%,
+      rgb(255 255 255 / 0) 37%,
+      rgb(255 255 255 / 0) 63%,
+      rgb(255 255 255 / 0.16) 75%,
+      rgb(255 255 255 / 0) 87%
     ),
     linear-gradient(
       100deg,
       #7c3aed 0%,
-      #9333ea 22%,
-      #c026d3 42%,
-      #db2777 58%,
-      #c026d3 74%,
-      #9333ea 88%,
+      #4f46e5 10%,
+      #9333ea 20%,
+      #c026d3 30%,
+      #db2777 40%,
+      #7c3aed 50%,
+      #4f46e5 60%,
+      #9333ea 70%,
+      #c026d3 80%,
+      #db2777 90%,
       #7c3aed 100%
     );
-  background-size: 250% auto, 200% auto;
+  background-size: 200% auto, 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: heading-gradient-flow 16s ease-in-out infinite alternate;
+  animation: heading-gradient-flow 8s linear infinite;
   text-wrap: balance;
   letter-spacing: -0.02em;
   line-height: 1.12;
@@ -183,18 +198,25 @@
   background-image:
     linear-gradient(
       100deg,
-      rgb(255 255 255 / 0) 38%,
-      rgb(255 255 255 / 0.2) 50%,
-      rgb(255 255 255 / 0) 62%
+      rgb(255 255 255 / 0) 13%,
+      rgb(255 255 255 / 0.2) 25%,
+      rgb(255 255 255 / 0) 37%,
+      rgb(255 255 255 / 0) 63%,
+      rgb(255 255 255 / 0.2) 75%,
+      rgb(255 255 255 / 0) 87%
     ),
     linear-gradient(
       100deg,
       #a78bfa 0%,
-      #c084fc 22%,
-      #e879f9 42%,
-      #f472b6 58%,
-      #e879f9 74%,
-      #c084fc 88%,
+      #818cf8 10%,
+      #c084fc 20%,
+      #e879f9 30%,
+      #f472b6 40%,
+      #a78bfa 50%,
+      #818cf8 60%,
+      #c084fc 70%,
+      #e879f9 80%,
+      #f472b6 90%,
       #a78bfa 100%
     );
   filter:
@@ -204,30 +226,37 @@
 
 /* Bright variant for headings on always-dark hero surfaces
    (blog hub, blog articles, Simbol FF) in both modes.
-   Every stop is >= 9.6:1 on slate-900. */
+   Every stop is >= 8.9:1 on slate-900. */
 .heading-gradient-flow-bright {
   background-image:
     linear-gradient(
       100deg,
-      rgb(255 255 255 / 0) 38%,
-      rgb(255 255 255 / 0.18) 50%,
-      rgb(255 255 255 / 0) 62%
+      rgb(255 255 255 / 0) 13%,
+      rgb(255 255 255 / 0.18) 25%,
+      rgb(255 255 255 / 0) 37%,
+      rgb(255 255 255 / 0) 63%,
+      rgb(255 255 255 / 0.18) 75%,
+      rgb(255 255 255 / 0) 87%
     ),
     linear-gradient(
       100deg,
       #c4b5fd 0%,
-      #d8b4fe 22%,
-      #f0abfc 42%,
-      #f9a8d4 58%,
-      #f0abfc 74%,
-      #d8b4fe 88%,
+      #a5b4fc 10%,
+      #d8b4fe 20%,
+      #f0abfc 30%,
+      #f9a8d4 40%,
+      #c4b5fd 50%,
+      #a5b4fc 60%,
+      #d8b4fe 70%,
+      #f0abfc 80%,
+      #f9a8d4 90%,
       #c4b5fd 100%
     );
-  background-size: 250% auto, 200% auto;
+  background-size: 200% auto, 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: heading-gradient-flow 16s ease-in-out infinite alternate;
+  animation: heading-gradient-flow 8s linear infinite;
   text-wrap: balance;
   letter-spacing: -0.02em;
   line-height: 1.12;
@@ -236,25 +265,31 @@
     drop-shadow(0 12px 34px rgb(240 171 252 / 0.22));
 }
 
-/* Subtler sibling treatment for section H2s: same hue family,
-   single layer (no sheen), a slower 24s drift and a single
-   faint glow, so H2s sit one level below the H1 treatment.
-   Light-mode stops are deeper (>= 5.7:1 on white). */
+/* Subtler sibling treatment for section H2s: same hue family
+   and same periodic rope travel, single layer (no sheen), a
+   gentler 12s sweep and a single faint glow, so H2s sit one
+   level below the H1 treatment. Light-mode stops are deeper
+   (>= 5.7:1 on white). */
 .heading-gradient-soft {
   background-image: linear-gradient(
     100deg,
     #6d28d9 0%,
-    #7c3aed 28%,
-    #a21caf 52%,
-    #be185d 76%,
-    #7c3aed 90%,
+    #4338ca 10%,
+    #7c3aed 20%,
+    #a21caf 30%,
+    #be185d 40%,
+    #6d28d9 50%,
+    #4338ca 60%,
+    #7c3aed 70%,
+    #a21caf 80%,
+    #be185d 90%,
     #6d28d9 100%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: heading-gradient-drift 24s ease-in-out infinite alternate;
+  animation: heading-gradient-drift 12s linear infinite;
   text-wrap: balance;
   letter-spacing: -0.015em;
   line-height: 1.2;
@@ -265,10 +300,15 @@
   background-image: linear-gradient(
     100deg,
     #a78bfa 0%,
-    #c084fc 28%,
-    #e879f9 52%,
-    #f472b6 76%,
-    #c084fc 90%,
+    #818cf8 10%,
+    #c084fc 20%,
+    #e879f9 30%,
+    #f472b6 40%,
+    #a78bfa 50%,
+    #818cf8 60%,
+    #c084fc 70%,
+    #e879f9 80%,
+    #f472b6 90%,
     #a78bfa 100%
   );
   filter: drop-shadow(0 8px 24px rgb(192 38 211 / 0.14));
@@ -280,17 +320,22 @@
   background-image: linear-gradient(
     100deg,
     #c4b5fd 0%,
-    #d8b4fe 28%,
-    #f0abfc 52%,
-    #f9a8d4 76%,
-    #d8b4fe 90%,
+    #a5b4fc 10%,
+    #d8b4fe 20%,
+    #f0abfc 30%,
+    #f9a8d4 40%,
+    #c4b5fd 50%,
+    #a5b4fc 60%,
+    #d8b4fe 70%,
+    #f0abfc 80%,
+    #f9a8d4 90%,
     #c4b5fd 100%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: heading-gradient-drift 24s ease-in-out infinite alternate;
+  animation: heading-gradient-drift 12s linear infinite;
   text-wrap: balance;
   letter-spacing: -0.015em;
   line-height: 1.2;
