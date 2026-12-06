@@ -15,7 +15,7 @@ import { MobileNavAccordion } from '@/components/navigation/MobileNavAccordion';
 
 export function Navbar() {
   const { theme, toggleTheme } = useTheme();
-  const { lang, setLang, t } = useLanguage();
+  const { lang, t } = useLanguage();
   const { playSelect } = useSound();
 
   const handleToggleTheme = () => {
@@ -23,10 +23,6 @@ export function Navbar() {
     playSelect();
   };
 
-  const handleSetLang = (newLang: 'id' | 'en') => {
-    setLang(newLang);
-    playSelect();
-  };
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mounted, setMounted] = React.useState(false);
   const pathname = usePathname();
@@ -70,30 +66,6 @@ export function Navbar() {
 
           {/* Right Controls */}
           <div className="hidden md:flex items-center gap-3">
-            {/* Language Switcher */}
-            <div className="flex items-center p-1 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-              <button
-                onClick={() => handleSetLang('id')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg transition-all ${
-                  lang === 'id'
-                    ? 'bg-purple-600 text-white shadow-sm'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                }`}
-              >
-                🇮🇩 ID
-              </button>
-              <button
-                onClick={() => handleSetLang('en')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg transition-all ${
-                  lang === 'en'
-                    ? 'bg-purple-600 text-white shadow-sm'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                }`}
-              >
-                🇬🇧 EN
-              </button>
-            </div>
-
             {/* Dark Mode Toggle */}
             <button
               onClick={handleToggleTheme}
@@ -158,28 +130,6 @@ export function Navbar() {
                   onCloseMobileMenu={() => setMobileMenuOpen(false)}
                 />
               ))}
-            </div>
-
-            <div className="pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-              <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Bahasa:</span>
-              <div className="flex gap-2">
-                <button
-                  onClick={() => handleSetLang('id')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
-                    lang === 'id' ? 'bg-purple-600 text-white' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
-                  }`}
-                >
-                  🇮🇩 ID
-                </button>
-                <button
-                  onClick={() => handleSetLang('en')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${
-                    lang === 'en' ? 'bg-purple-600 text-white' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
-                  }`}
-                >
-                  🇬🇧 EN
-                </button>
-              </div>
             </div>
           </motion.div>
         )}
