@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import EmojiClientPage from './EmojiClientPage';
 
 export const metadata: Metadata = {
-  title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
+  title: 'Koleksi Emoji Aesthetic - Copy Paste 300+ Emoji',
   description:
     'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/simbol/emoji',
   },
   openGraph: {
-    title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
+    title: 'Koleksi Emoji Aesthetic - Copy Paste 300+ Emoji',
     description:
       'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
     url: 'https://www.tulisanaesthethic.site/simbol/emoji',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Koleksi Emoji Aesthetic - Copy Paste Ribuan Emoji',
+    title: 'Koleksi Emoji Aesthetic - Copy Paste 300+ Emoji',
     description:
       'Koleksi 300+ emoji 😀 🔥 untuk copy paste ke bio, caption & chat. Cari dan salin dalam sekali klik.',
   },
