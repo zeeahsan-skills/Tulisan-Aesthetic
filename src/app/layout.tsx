@@ -102,6 +102,19 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8256437900661368"
           crossOrigin="anonymous"
         />
+        {/* Google Analytics 4 (added 2026-12-11 on owner's approval) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-F9WFZP7ENY"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-F9WFZP7ENY');`,
+          }}
+        />
       </head>
       <body
         className={`${inter.variable} ${poppins.variable} antialiased bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen selection:bg-purple-500 selection:text-white`}
