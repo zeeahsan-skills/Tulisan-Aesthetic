@@ -59,6 +59,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const toolRoutes = ['copas-font', 'penghitung-kata'];
 
+  // Short landing routes that already receive Google impressions.
+  const landingRoutes = [
+    'teks-kosong',
+    'tiktok',
+    'vintage',
+    'whatsapp',
+    'classic',
+    'huruf-tebal',
+    'keren',
+    'bio-ig',
+    'font-kecil',
+  ];
+
   const staticArticleRoutes = [
     'apa-itu-unicode',
     'cara-membuat-nama-keren',
@@ -112,6 +125,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/${route}`,
   }));
 
+  const landingEntries: MetadataRoute.Sitemap = landingRoutes.map((route) => ({
+    url: `${baseUrl}/${route}`,
+  }));
+
   return [
     {
       url: baseUrl,
@@ -123,5 +140,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogArticleEntries,
     ...toolEntries,
     ...mainHubEntries,
+    ...landingEntries,
   ];
 }
