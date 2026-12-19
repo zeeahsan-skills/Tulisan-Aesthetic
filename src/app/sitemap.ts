@@ -70,6 +70,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'keren',
     'bio-ig',
     'font-kecil',
+    'font-whatsapp',
+    'font-vintage',
+    'font-classic',
+    'font-tiktok',
   ];
 
   const staticArticleRoutes = [
