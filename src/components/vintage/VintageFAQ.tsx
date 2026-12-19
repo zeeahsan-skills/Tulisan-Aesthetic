@@ -23,8 +23,8 @@ export function VintageFAQ() {
       a: 'Sangat bisa. Karakter Unicode vintage dapat disalin dan ditempel langsung ke profil Instagram, status WhatsApp, TikTok, dan Bio Twitter.',
     },
     {
-      q: 'Apakah generator Font Vintage ini 100% gratis?',
-      a: 'Ya, 100% gratis tanpa perlu registrasi akun atau langganan.',
+      q: 'Apakah generator Font Vintage ini gratis?',
+      a: 'Ya, gratis tanpa perlu registrasi akun atau langganan.',
     },
     {
       q: 'Bagaimana cara menggunakan font vintage untuk Nickname Game?',
@@ -53,6 +53,10 @@ export function VintageFAQ() {
     {
       q: 'Apakah ada batas panjang kata yang bisa diubah?',
       a: 'Tidak ada batas dari generator kami, namun platform tujuan memiliki batas karakter tersendiri (seperti Bio IG max 150 karakter).',
+    },
+    {
+      q: 'Apa bedanya font vintage dan tulisan classic?',
+      a: 'Font vintage menonjolkan nuansa zaman dulu seperti mesin ketik dan huruf Victorian, sedangkan tulisan classic memakai gaya serif elegan yang lebih rapi dan mudah dibaca untuk nama dan bio sehari-hari.',
     },
     {
       q: 'Bisakah saya mengombinasikan font vintage dengan mahkota kerajaan?',

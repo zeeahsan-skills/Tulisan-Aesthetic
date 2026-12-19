@@ -36,6 +36,27 @@ export function VintageRelated() {
       preview: 'ᵀᵘˡⁱˢᵃⁿ ᴷᵉᶜⁱˡ',
     },
     {
+      title: 'Tulisan Classic Elegan',
+      url: '/classic',
+      desc: 'Font klasik elegan yang rapi untuk nama, bio & caption.',
+      icon: Type,
+      preview: '𝐓𝐮𝐥𝐢𝐬𝐚𝐧 𝐂𝐥𝐚𝐬𝐬𝐢𝐜',
+    },
+    {
+      title: 'Font WhatsApp Keren',
+      url: '/platform/whatsapp',
+      desc: 'Teks tebal, miring & monospace untuk chat dan status WhatsApp.',
+      icon: Bold,
+      preview: '𝗙𝗼𝗻𝘁 𝗪𝗵𝗮𝘁𝘀𝗔𝗽𝗽',
+    },
+    {
+      title: 'Font TikTok Aesthetic',
+      url: '/platform/tiktok',
+      desc: 'Font aesthetic untuk bio, nama tampilan & caption TikTok.',
+      icon: Sparkles,
+      preview: 'ꜰᴏɴᴛ ᴛɪᴋᴛᴏᴋ',
+    },
+    {
       title: 'Font Berkilau',
       url: '/font/berkilau',
       desc: 'Ornamen bintang ✨ dan kilauan glitter estetik.',

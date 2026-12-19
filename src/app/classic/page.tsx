@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import VintageClientPage from '@/app/font/vintage/VintageClientPage';
 
 export const metadata: Metadata = {
-  title: 'Tulisan Classic - Font Klasik Elegan Copy Paste',
+  title: 'Tulisan Classic: Font Klasik Elegan Copy Paste Gratis',
   description:
-    'Generator tulisan classic dengan font klasik elegan untuk nama, bio, dan caption. Gaya huruf serif lama yang rapi dan mudah dibaca, siap copy paste gratis.',
+    'Ubah nama, bio & caption jadi tulisan classic dengan font klasik elegan gaya serif lama yang rapi dan mudah dibaca. Siap copy paste gratis, tanpa aplikasi.',
   keywords: [
     'tulisan classic',
     'tulisan klasik',
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/classic',
   },
   openGraph: {
-    title: 'Tulisan Classic - Font Klasik Elegan Copy Paste',
+    title: 'Tulisan Classic: Font Klasik Elegan Copy Paste Gratis',
     description:
-      'Generator tulisan classic dengan font klasik elegan untuk nama, bio, dan caption. Gaya huruf serif lama yang rapi dan mudah dibaca, siap copy paste gratis.',
+      'Ubah nama, bio & caption jadi tulisan classic dengan font klasik elegan gaya serif lama yang rapi dan mudah dibaca. Siap copy paste gratis, tanpa aplikasi.',
     url: 'https://www.tulisanaesthethic.site/classic',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tulisan Classic - Font Klasik Elegan Copy Paste',
+    title: 'Tulisan Classic: Font Klasik Elegan Copy Paste Gratis',
     description:
-      'Generator tulisan classic dengan font klasik elegan untuk nama, bio, dan caption. Gaya huruf serif lama yang rapi dan mudah dibaca, siap copy paste gratis.',
+      'Ubah nama, bio & caption jadi tulisan classic dengan font klasik elegan gaya serif lama yang rapi dan mudah dibaca. Siap copy paste gratis, tanpa aplikasi.',
   },
   robots: 'index, follow',
 };

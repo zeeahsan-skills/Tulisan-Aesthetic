@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import VintageClientPage from './VintageClientPage';
 
 export const metadata: Metadata = {
-  title: 'Font Vintage Klasik - Serif Lama & Mesin Ketik',
+  title: 'Font Vintage Klasik: Huruf Mesin Ketik Copy Paste Gratis',
   description:
-    'Font vintage klasik: serif zaman dulu, huruf Victorian & mesin ketik untuk kutipan, puisi & bio bernuansa nostalgia. Copy paste gratis.',
+    'Ubah teks jadi font vintage klasik gaya serif lama, Victorian & mesin ketik untuk bio, kutipan & caption nostalgia. Ketik, pilih gaya, copy paste gratis.',
   keywords: [
     'font vintage',
     'tulisan vintage',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/font/vintage',
   },
   openGraph: {
-    title: 'Font Vintage Klasik - Serif Lama & Mesin Ketik',
+    title: 'Font Vintage Klasik: Huruf Mesin Ketik Copy Paste Gratis',
     description:
-      'Font vintage klasik: serif zaman dulu, huruf Victorian & mesin ketik untuk kutipan, puisi & bio bernuansa nostalgia. Copy paste gratis.',
+      'Ubah teks jadi font vintage klasik gaya serif lama, Victorian & mesin ketik untuk bio, kutipan & caption nostalgia. Ketik, pilih gaya, copy paste gratis.',
     url: 'https://www.tulisanaesthethic.site/font/vintage',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font Vintage Klasik - Serif Lama & Mesin Ketik',
+    title: 'Font Vintage Klasik: Huruf Mesin Ketik Copy Paste Gratis',
     description:
-      'Font vintage klasik: serif zaman dulu, huruf Victorian & mesin ketik untuk kutipan, puisi & bio bernuansa nostalgia. Copy paste gratis.',
+      'Ubah teks jadi font vintage klasik gaya serif lama, Victorian & mesin ketik untuk bio, kutipan & caption nostalgia. Ketik, pilih gaya, copy paste gratis.',
   },
   robots: 'index, follow',
 };

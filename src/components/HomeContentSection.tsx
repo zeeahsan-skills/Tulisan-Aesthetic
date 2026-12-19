@@ -244,6 +244,29 @@ export function HomeContentSection() {
               </div>
             ))}
           </div>
+
+          <div className="mt-12">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white font-poppins heading-gradient-soft">
+              Generator Font Paling Sering Dicari
+            </h2>
+            <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Mulai dari halaman yang paling banyak dipakai pengunjung: font untuk WhatsApp dan TikTok,
+              serta gaya klasik vintage dan classic yang rapi untuk bio dan caption.
+            </p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                { href: '/platform/whatsapp', label: 'Font WhatsApp Keren — Tebal, Miring & Monospace', desc: 'Untuk chat, status, nama profil, dan info WhatsApp.' },
+                { href: '/platform/tiktok', label: 'Font TikTok Aesthetic — Bio & Caption Keren', desc: 'Untuk nama tampilan, bio, caption, dan komentar TikTok.' },
+                { href: '/font/vintage', label: 'Font Vintage Klasik — Huruf Mesin Ketik', desc: 'Gaya serif lama dan Victorian untuk kutipan bernuansa nostalgia.' },
+                { href: '/classic', label: 'Tulisan Classic — Font Klasik Elegan', desc: 'Huruf klasik yang rapi dan mudah dibaca untuk nama dan bio.' },
+              ].map((item) => (
+                <Link key={item.href} href={item.href} className="p-5 rounded-3xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-purple-900/30 hover:border-purple-500/50 transition-all group">
+                  <span className="text-base font-bold text-slate-900 dark:text-white font-poppins group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{item.label}</span>
+                  <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{item.desc}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
 
       </div>

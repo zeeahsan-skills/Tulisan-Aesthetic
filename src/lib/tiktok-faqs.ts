@@ -25,7 +25,7 @@ export const TIKTOK_FAQS = [
   },
   {
     q: 'Apakah generator font TikTok di Tulisan Aesthetic ini gratis?',
-    a: '100% gratis selamanya! Tanpa perlu daftar akun, bayar langganan, ataupun mengunduh aplikasi pihak ketiga.',
+    a: 'Gratis tanpa perlu daftar akun, bayar langganan, ataupun mengunduh aplikasi pihak ketiga.',
   },
   {
     q: 'Apa saja gaya font TikTok yang sedang viral dan tren di saat ini?',
@@ -33,10 +33,14 @@ export const TIKTOK_FAQS = [
   },
   {
     q: 'Apakah font estetik ini bisa dipakai di caption video dan komentar TikTok?',
-    a: 'Bisa banget! Menambahkan font estetik pada kalimat pertama caption video TikTok dapat meningkatkan CTR (click-through rate) dan daya tarik visual penonton untuk membaca caption.',
+    a: 'Bisa banget! Menambahkan font estetik pada kalimat pertama caption video TikTok membuat kalimat pembuka lebih menonjol sehingga caption lebih mudah diperhatikan penonton.',
   },
   {
     q: 'Bagaimana jika teks yang saya tempel terlihat berupa simbol kotak kosong (tanda silang)?',
     a: 'Semua gaya font di Tulisan Aesthetic telah diuji untuk kompatibilitas tinggi. Jika menggunakan HP versi lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh sebagian besar perangkat seluler modern.',
+  },
+  {
+    q: 'Font TikTok apa yang cocok untuk bio agar tetap mudah dibaca?',
+    a: 'Small caps dan teks tebal adalah pilihan paling rapi untuk bio karena tetap terbaca jelas di layar kecil. Gunakan gaya script atau gothic hanya untuk nama tampilan atau satu baris penekanan.',
   },
 ];

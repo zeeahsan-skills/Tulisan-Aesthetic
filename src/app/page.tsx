@@ -3,9 +3,9 @@ import HomeClientPage from './HomeClientPage';
 import { HomeContentSection } from '@/components/HomeContentSection';
 
 export const metadata: Metadata = {
-  title: 'Tulisan Aesthetic — Generator Font Aesthetic & Teks Keren',
+  title: 'Tulisan Aesthetic: Generator Font Keren Copy Paste Gratis',
   description:
-    'Generator teks aesthetic gratis: ubah font aesthetic jadi tulisan keren Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Copy paste!',
+    'Ubah teks jadi tulisan aesthetic dengan 50 gaya font Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Ketik, pilih gaya, lalu copy paste — gratis, tanpa aplikasi.',
   keywords: [
     'tulisan aesthetic',
     'font aesthetic',
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site',
   },
   openGraph: {
-    title: 'Tulisan Aesthetic — Generator Font Aesthetic & Teks Keren',
+    title: 'Tulisan Aesthetic: Generator Font Keren Copy Paste Gratis',
     description:
-      'Generator teks aesthetic gratis: ubah font aesthetic jadi tulisan keren Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Copy paste!',
+      'Ubah teks jadi tulisan aesthetic dengan 50 gaya font Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Ketik, pilih gaya, lalu copy paste — gratis, tanpa aplikasi.',
     url: 'https://www.tulisanaesthethic.site',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tulisan Aesthetic — Generator Font Aesthetic & Teks Keren',
+    title: 'Tulisan Aesthetic: Generator Font Keren Copy Paste Gratis',
     description:
-      'Generator teks aesthetic gratis: ubah font aesthetic jadi tulisan keren Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Copy paste!',
+      'Ubah teks jadi tulisan aesthetic dengan 50 gaya font Unicode untuk bio Instagram, TikTok, WhatsApp & nickname game. Ketik, pilih gaya, lalu copy paste — gratis, tanpa aplikasi.',
   },
   robots: 'index, follow',
 };

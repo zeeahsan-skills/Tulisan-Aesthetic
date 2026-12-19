@@ -43,6 +43,20 @@ export function WhatsAppRelatedPages() {
       color: 'from-purple-600 to-pink-500',
     },
     {
+      title: 'Font Vintage Klasik',
+      desc: 'Huruf klasik gaya mesin ketik & serif lama untuk bio dan kutipan nostalgia.',
+      href: '/font/vintage',
+      icon: Type,
+      color: 'from-amber-500 to-orange-500',
+    },
+    {
+      title: 'Tulisan Classic Elegan',
+      desc: 'Font klasik elegan yang rapi dan mudah dibaca untuk nama, bio & caption.',
+      href: '/classic',
+      icon: Italic,
+      color: 'from-yellow-500 to-amber-600',
+    },
+    {
       title: 'TikTok Font Generator',
       desc: 'Ubah teks bio, nama tampilan & caption video TikTok menjadi estetik.',
       href: '/platform/tiktok',

@@ -3,9 +3,9 @@ import WhatsAppClientPage from './WhatsAppClientPage';
 import { WHATSAPP_FAQS } from '@/lib/whatsapp-faqs';
 
 export const metadata: Metadata = {
-  title: 'Font WhatsApp - Teks Tebal, Miring & Monospace',
+  title: 'Font WhatsApp Keren: Tebal, Miring & Monospace Copy Paste',
   description:
-    'Percantik chat & status WhatsApp dengan font tebal, miring & monospace. Tanpa aplikasi, langsung copy paste.',
+    'Buat chat, status & nama WhatsApp lebih menarik dengan teks tebal, miring, coret & monospace siap copy paste. Gratis, tanpa aplikasi tambahan.',
   keywords: [
     'whatsapp font generator',
     'font nama whatsapp aesthetic',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/platform/whatsapp',
   },
   openGraph: {
-    title: 'Font WhatsApp - Teks Tebal, Miring & Monospace',
+    title: 'Font WhatsApp Keren: Tebal, Miring & Monospace Copy Paste',
     description:
-      'Percantik chat & status WhatsApp dengan font tebal, miring & monospace. Tanpa aplikasi, langsung copy paste.',
+      'Buat chat, status & nama WhatsApp lebih menarik dengan teks tebal, miring, coret & monospace siap copy paste. Gratis, tanpa aplikasi tambahan.',
     url: 'https://www.tulisanaesthethic.site/platform/whatsapp',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font WhatsApp - Teks Tebal, Miring & Monospace',
+    title: 'Font WhatsApp Keren: Tebal, Miring & Monospace Copy Paste',
     description:
-      'Percantik chat & status WhatsApp dengan font tebal, miring & monospace. Tanpa aplikasi, langsung copy paste.',
+      'Buat chat, status & nama WhatsApp lebih menarik dengan teks tebal, miring, coret & monospace siap copy paste. Gratis, tanpa aplikasi tambahan.',
   },
   robots: 'index, follow',
 };

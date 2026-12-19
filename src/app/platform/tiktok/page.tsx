@@ -3,9 +3,9 @@ import TikTokClientPage from './TikTokClientPage';
 import { TIKTOK_FAQS } from '@/lib/tiktok-faqs';
 
 export const metadata: Metadata = {
-  title: 'Font TikTok Aesthetic - Caption & Bio FYP',
+  title: 'Font TikTok Aesthetic: Bio & Caption Keren Copy Paste',
   description:
-    'Buat caption & bio TikTok aesthetic dengan font Unicode keren. Tingkatkan tampilan profil agar FYP-ready.',
+    'Buat bio, nama tampilan & caption TikTok lebih menarik dengan font aesthetic Unicode siap copy paste. Gratis, tanpa aplikasi tambahan.',
   keywords: [
     'tiktok font generator',
     'font bio tiktok aesthetic',
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tulisanaesthethic.site/platform/tiktok',
   },
   openGraph: {
-    title: 'Font TikTok Aesthetic - Caption & Bio FYP',
+    title: 'Font TikTok Aesthetic: Bio & Caption Keren Copy Paste',
     description:
-      'Buat caption & bio TikTok aesthetic dengan font Unicode keren. Tingkatkan tampilan profil agar FYP-ready.',
+      'Buat bio, nama tampilan & caption TikTok lebih menarik dengan font aesthetic Unicode siap copy paste. Gratis, tanpa aplikasi tambahan.',
     url: 'https://www.tulisanaesthethic.site/platform/tiktok',
     siteName: 'Tulisan Aesthetic',
     locale: 'id_ID',
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Font TikTok Aesthetic - Caption & Bio FYP',
+    title: 'Font TikTok Aesthetic: Bio & Caption Keren Copy Paste',
     description:
-      'Buat caption & bio TikTok aesthetic dengan font Unicode keren. Tingkatkan tampilan profil agar FYP-ready.',
+      'Buat bio, nama tampilan & caption TikTok lebih menarik dengan font aesthetic Unicode siap copy paste. Gratis, tanpa aplikasi tambahan.',
   },
   robots: 'index, follow',
 };

@@ -36,6 +36,20 @@ export function TikTokRelatedPages() {
       color: 'from-amber-500 to-orange-500',
     },
     {
+      title: 'Font WhatsApp Keren',
+      desc: 'Teks tebal, miring & monospace untuk chat, status dan nama WhatsApp.',
+      href: '/platform/whatsapp',
+      icon: Share2,
+      color: 'from-emerald-500 to-teal-500',
+    },
+    {
+      title: 'Font Vintage Klasik',
+      desc: 'Huruf klasik gaya mesin ketik untuk bio dan caption bernuansa nostalgia.',
+      href: '/font/vintage',
+      icon: Type,
+      color: 'from-amber-500 to-orange-500',
+    },
+    {
       title: 'Instagram Font Generator',
       desc: 'Generator font aesthetic khusus untuk bio & caption Instagram.',
       href: '/platform/instagram',

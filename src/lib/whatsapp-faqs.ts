@@ -29,7 +29,7 @@ export const WHATSAPP_FAQS = [
   },
   {
     q: 'Apakah alat WhatsApp Font Generator di Tulisan Aesthetic ini gratis?',
-    a: '100% gratis selamanya tanpa pendaftaran akun, langganan berbayar, ataupun aplikasi tambahan.',
+    a: 'Gratis tanpa pendaftaran akun, langganan berbayar, ataupun aplikasi tambahan.',
   },
   {
     q: 'Apa saja gaya font WhatsApp yang paling populer saat ini?',
@@ -38,5 +38,13 @@ export const WHATSAPP_FAQS = [
   {
     q: 'Bagaimana jika teks yang saya tempel muncul sebagai simbol kotak kosong?',
     a: 'Semua font di Tulisan Aesthetic dirancang dengan standar kompatibilitas tinggi. Jika penerima menggunakan HP versi sangat lama, pilih gaya Small Caps atau Bold Sans yang didukung oleh sebagian besar sistem operasi seluler modern.',
+  },
+  {
+    q: 'Font WhatsApp apa yang paling mudah dibaca di semua HP?',
+    a: 'Teks tebal (bold) dan small caps adalah pilihan paling aman karena didukung hampir semua HP Android dan iPhone. Gunakan gaya yang lebih dekoratif hanya untuk nama atau status singkat agar tetap mudah dibaca.',
+  },
+  {
+    q: 'Bagaimana cara membuat tulisan miring di WhatsApp tanpa aplikasi?',
+    a: 'Ada dua cara: ketik _teks_ langsung di kolom chat WhatsApp untuk format miring bawaan, atau buat gaya miring Unicode di generator ini lalu salin dan tempel ke chat, status, atau info profil Anda.',
   },
 ];
