@@ -14,7 +14,14 @@ import { FontTebalRelated } from '@/components/tebal/FontTebalRelated';
 import { FontTebalFAQ } from '@/components/tebal/FontTebalFAQ';
 import { FontTebalCTA } from '@/components/tebal/FontTebalCTA';
 
-export default function FontTebalClientPage() {
+interface FontTebalClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function FontTebalClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: FontTebalClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -35,7 +42,7 @@ export default function FontTebalClientPage() {
 
       <main className="flex-1">
         {/* Section: Hero & Live 50-Style Bold Generator */}
-        <FontTebalHero onCopy={showToast} />
+        <FontTebalHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section: Contoh Font Tebal */}
         <FontTebalExamples onCopy={showToast} />
@@ -57,6 +64,7 @@ export default function FontTebalClientPage() {
 
         {/* Section: FAQ Font Tebal */}
         <FontTebalFAQ />
+        {children}
 
         {/* Section: Call to Action */}
         <FontTebalCTA />

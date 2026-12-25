@@ -13,7 +13,14 @@ import { VintageRelated } from '@/components/vintage/VintageRelated';
 import { VintageFAQ } from '@/components/vintage/VintageFAQ';
 import { VintageCTA } from '@/components/vintage/VintageCTA';
 
-export default function VintageClientPage() {
+interface VintageClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function VintageClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: VintageClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -34,7 +41,7 @@ export default function VintageClientPage() {
 
       <main className="flex-1">
         {/* Hero & Generator */}
-        <VintageHero onCopy={showToast} />
+        <VintageHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Examples */}
         <VintageExamples onCopy={showToast} />
@@ -53,6 +60,7 @@ export default function VintageClientPage() {
 
         {/* FAQ */}
         <VintageFAQ />
+        {children}
 
         {/* CTA */}
         <VintageCTA />

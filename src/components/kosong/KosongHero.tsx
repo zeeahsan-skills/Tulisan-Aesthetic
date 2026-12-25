@@ -6,6 +6,8 @@ import { Sparkles, Copy, Check, Eraser } from 'lucide-react';
 
 interface KosongHeroProps {
   onCopy: (msg: string) => void;
+  title?: string;
+  subtitle?: string;
 }
 
 const BLANK_CHARS = [
@@ -34,7 +36,7 @@ const BLANK_CHARS = [
 
 const QUICK_AMOUNTS = [1, 10, 50, 100, 250, 500];
 
-export function KosongHero({ onCopy }: KosongHeroProps) {
+export function KosongHero({ onCopy, title, subtitle }: KosongHeroProps) {
   const [charId, setCharId] = useState<string>('braille');
   const [amount, setAmount] = useState<number>(100);
   const [copied, setCopied] = useState<boolean>(false);
@@ -76,7 +78,7 @@ export function KosongHero({ onCopy }: KosongHeroProps) {
             transition={{ delay: 0.05 }}
             className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white font-poppins leading-tight heading-gradient-flow"
           >
-            Generator Tulisan Kosong (Blank Text)
+            {title ?? 'Generator Tulisan Kosong (Blank Text)'}
           </motion.h1>
 
           <motion.p
@@ -85,9 +87,8 @@ export function KosongHero({ onCopy }: KosongHeroProps) {
             transition={{ delay: 0.1 }}
             className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed"
           >
-            Buat tulisan kosong (teks kosong / blank text) dalam hitungan detik untuk pesan kosong
-            WhatsApp, nickname Free Fire tanpa nama, komentar kosong TikTok, dan bio minimalis.
-            Pilih jenis karakter, atur jumlahnya, lalu salin dengan 1 klik.
+            {subtitle ??
+              'Buat tulisan kosong (teks kosong / blank text) dalam hitungan detik untuk pesan kosong WhatsApp, nickname Free Fire tanpa nama, komentar kosong TikTok, dan bio minimalis. Pilih jenis karakter, atur jumlahnya, lalu salin dengan 1 klik.'}
           </motion.p>
         </div>
 

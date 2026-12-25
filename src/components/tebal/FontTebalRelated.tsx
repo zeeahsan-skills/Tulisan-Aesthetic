@@ -7,6 +7,8 @@ import { Type, Italic, Sparkles, Shield, Square, User, ArrowRight, Wand2 } from 
 
 export function FontTebalRelated() {
   const fontPages = [
+    // SEMANTIC-LINK
+    { title: 'Huruf Tebal Copy Paste', url: '/huruf-tebal', desc: 'Penekanan kata dengan huruf bold Unicode.', icon: Type, preview: 'Huruf Tebal' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

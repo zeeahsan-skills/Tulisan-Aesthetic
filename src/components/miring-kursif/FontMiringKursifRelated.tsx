@@ -7,6 +7,8 @@ import { Bold, Sparkles, Type, Shield, Square, User, ArrowRight, Wand2 } from 'l
 
 export function FontMiringKursifRelated() {
   const fontPages = [
+    // SEMANTIC-LINK
+    { title: 'Font Terhubung Sambung', url: '/font/terhubung', desc: 'Converter tulisan sambung cursive.', icon: Sparkles, preview: 'Font Sambung' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

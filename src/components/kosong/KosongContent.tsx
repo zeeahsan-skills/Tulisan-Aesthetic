@@ -283,6 +283,8 @@ export function KosongTutorial() {
 
 export function KosongRelated() {
   const pages = [
+    // SEMANTIC-LINK
+    { title: 'Teks Kosong Copy Paste', url: '/teks-kosong', desc: 'Pesan kosong, nama kosong & komentar kosong siap salin.', preview: '(kosong)' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

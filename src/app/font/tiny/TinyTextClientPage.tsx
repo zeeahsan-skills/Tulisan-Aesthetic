@@ -13,7 +13,14 @@ import { TinyTextRelated } from '@/components/tiny/TinyTextRelated';
 import { TinyTextFAQ } from '@/components/tiny/TinyTextFAQ';
 import { TinyTextCTA } from '@/components/tiny/TinyTextCTA';
 
-export default function TinyTextClientPage() {
+interface TinyTextClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function TinyTextClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: TinyTextClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -34,7 +41,7 @@ export default function TinyTextClientPage() {
 
       <main className="flex-1">
         {/* Section: Hero & Live 50-Style Small Text Generator */}
-        <TinyTextHero onCopy={showToast} />
+        <TinyTextHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section: Contoh Tiny Text */}
         <TinyTextExamples onCopy={showToast} />
@@ -53,6 +60,7 @@ export default function TinyTextClientPage() {
 
         {/* Section: FAQ Tiny Text */}
         <TinyTextFAQ />
+        {children}
 
         {/* Section: Call to Action */}
         <TinyTextCTA />

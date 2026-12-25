@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LandingContent } from '@/components/landing/LandingContent';
 import NamaKerenClientPage from '@/app/font/nama-keren/NamaKerenClientPage';
 
 export const metadata: Metadata = {
@@ -61,7 +62,27 @@ export default function KerenPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <NamaKerenClientPage />
+      <NamaKerenClientPage
+        heroTitle="Nama Keren Aesthetic"
+        heroSubtitle="Buat nama keren aesthetic untuk game dan media sosial dengan ornamen, mahkota, dan gaya huruf unik. Copy paste gratis."
+        heroDefaultText="Nama Keren"
+      >
+        <LandingContent
+          heading="Nama Keren yang Tetap Mudah Diingat"
+          intro={["Nama keren yang bagus punya dua sifat: terlihat unik di daftar pemain atau pengikut, dan tetap bisa dibaca serta diingat teman. Ornamen seperti bingkai dan mahkota memberi ciri khas, tetapi nama dasarnya harus tetap jelas.", "Halaman ini fokus pada susunan nama siap pakai untuk game dan media sosial. Mulai dari nama pendek, tambahkan satu ornamen, lalu periksa apakah hasilnya masih terbaca di ukuran kecil. Bila ragu, versi yang lebih sederhana hampir selalu terlihat lebih profesional."]}
+          useCases={[
+            { title: "Nickname Game", desc: "Bingkai dan mahkota membuat nama menonjol di lobi dan papan peringkat." },
+            { title: "Nama Media Sosial", desc: "Gaya huruf unik untuk nama tampilan tanpa mengubah nama asli sampai sulit dicari." },
+            { title: "Nama Guild & Squad", desc: "Satu pola ornamen yang sama untuk semua anggota membuat tim terlihat kompak." },
+          ]}
+          related={[
+            { href: "/font/nama-keren", label: "Generator Nama Keren", desc: "Halaman utama nickname dan nama display aesthetic." },
+            { href: "/game", label: "Generator Nickname Game", desc: "Nama keren untuk FF, PUBG, ML, dan Valorant." },
+            { href: "/simbol/mahkota", label: "Simbol Mahkota", desc: "Koleksi mahkota untuk menghias nama." },
+            { href: "/blog/cara-membuat-nama-keren", label: "Cara Membuat Nama Keren", desc: "Panduan menyusun nickname aesthetic langkah demi langkah." },
+          ]}
+        />
+      </NamaKerenClientPage>
     </>
   );
 }

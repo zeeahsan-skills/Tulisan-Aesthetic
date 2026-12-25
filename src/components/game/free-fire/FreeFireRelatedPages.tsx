@@ -12,6 +12,9 @@ const InstagramIcon = () => (
 
 export function FreeFireRelatedPages() {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Simbol FF Keren', path: '/simbol/ff', desc: 'Mahkota, bingkai & bintang siap salin untuk nickname FF.', icon: Flame, color: 'from-orange-500 to-red-600' },
+    { title: 'Nama Keren Aesthetic', path: '/keren', desc: 'Nickname siap pakai dengan ornamen untuk game.', icon: Gamepad2, color: 'from-amber-500 to-red-600' },
     {
       title: 'Huruf Keren Aesthetic',
       path: '/font/huruf-keren',

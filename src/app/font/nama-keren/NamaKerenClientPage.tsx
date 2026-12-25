@@ -15,7 +15,14 @@ import { RelatedBlogCallout } from '@/components/RelatedBlogCallout';
 import { NamaKerenFAQ } from '@/components/nama-keren/NamaKerenFAQ';
 import { NamaKerenCTA } from '@/components/nama-keren/NamaKerenCTA';
 
-export default function NamaKerenClientPage() {
+interface NamaKerenClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function NamaKerenClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: NamaKerenClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -36,7 +43,7 @@ export default function NamaKerenClientPage() {
 
       <main className="flex-1">
         {/* Section 1: Hero & Live Nama Keren Generator */}
-        <NamaKerenHero onCopy={showToast} />
+        <NamaKerenHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section 2: Popular Nama Keren Categories */}
         <PopularNamaKerenCategories onCopy={showToast} />
@@ -73,6 +80,7 @@ export default function NamaKerenClientPage() {
 
         {/* Section 8: Nama Keren Specific FAQs */}
         <NamaKerenFAQ />
+        {children}
 
         {/* Section 9: Call to Action */}
         <NamaKerenCTA />

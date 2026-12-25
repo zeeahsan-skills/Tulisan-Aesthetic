@@ -7,6 +7,9 @@ import { ArrowRight, BookOpen, Type, Camera, Video, MessageCircle, MessageSquare
 
 export const WhatsAppRelatedLinks: React.FC = () => {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Font WhatsApp Keren', path: '/whatsapp', desc: 'Chat & status WhatsApp dengan font aesthetic.', icon: <MessageCircle className="w-5 h-5 text-emerald-400" /> },
+    { title: 'Font WhatsApp Tebal Miring', path: '/font-whatsapp', desc: 'Format tebal, miring, coret & monospace.', icon: <Type className="w-5 h-5 text-teal-400" /> },
     {
       title: 'Font Instagram Guide',
       path: '/blog/font-instagram',

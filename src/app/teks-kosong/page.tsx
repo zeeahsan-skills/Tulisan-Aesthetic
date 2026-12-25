@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LandingContent } from '@/components/landing/LandingContent';
 import TulisanKosongClientPage from '@/app/font/tulisan-kosong/TulisanKosongClientPage';
 
 export const metadata: Metadata = {
@@ -63,7 +64,27 @@ export default function TeksKosongPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <TulisanKosongClientPage />
+      <TulisanKosongClientPage
+        heroTitle="Teks Kosong Copy Paste"
+        heroSubtitle="Generator teks kosong untuk pesan kosong WhatsApp, nama kosong, dan komentar kosong. Pilih jumlah karakter, salin, tempel."
+        heroDefaultText=""
+      >
+        <LandingContent
+          heading="Teks Kosong: Cara Kerja dan Batasnya"
+          intro={["Teks kosong bukan spasi biasa. Ia memakai karakter Unicode yang terlihat kosong tetapi dihitung sebagai karakter oleh aplikasi, sehingga pesan yang tampak kosong tetap bisa terkirim dan nama yang tampak kosong tetap diterima formulir.", "Halaman ini fokus pada pemakaian yang paling sering dicari: pesan kosong, nama kosong, dan komentar kosong. Perlu diingat tiap aplikasi berbeda — sebagian menyaring karakter tertentu. Bila satu jenis karakter ditolak, coba jenis lain di generator di atas, dan gunakan secukupnya agar tidak dianggap spam."]}
+          useCases={[
+            { title: "Pesan Kosong", desc: "Kirim pesan yang tampak kosong untuk candaan atau penanda di chat." },
+            { title: "Nama Kosong", desc: "Nickname tanpa huruf yang terlihat untuk game dan profil, bila aplikasi mengizinkannya." },
+            { title: "Komentar Kosong", desc: "Komentar tanpa teks yang terlihat, dipakai hemat agar tidak mengganggu." },
+          ]}
+          related={[
+            { href: "/font/tulisan-kosong", label: "Generator Tulisan Kosong", desc: "Panduan lengkap jenis karakter kosong dan kompatibilitasnya." },
+            { href: "/whatsapp", label: "Font WhatsApp Keren", desc: "Gaya tulisan lain untuk chat dan status." },
+            { href: "/free-fire", label: "Nama Free Fire Keren", desc: "Nickname FF dengan font dan simbol." },
+            { href: "/simbol/ff", label: "Simbol FF Keren", desc: "Mahkota dan bingkai untuk nickname Free Fire." },
+          ]}
+        />
+      </TulisanKosongClientPage>
     </>
   );
 }

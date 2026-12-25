@@ -7,6 +7,9 @@ import { ArrowRight, BookOpen, Type, Camera, MessageCircle, Video } from 'lucide
 
 export const TikTokRelatedLinks: React.FC = () => {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Font TikTok Keren', path: '/tiktok', desc: 'Generator bio & caption TikTok siap copy paste.', icon: <Video className="w-5 h-5 text-cyan-400" /> },
+    { title: 'Font TikTok Nama Profil', path: '/font-tiktok', desc: 'Nama tampilan unik yang tetap mudah dicari.', icon: <Type className="w-5 h-5 text-pink-400" /> },
     {
       title: 'Font Instagram Guide',
       path: '/blog/font-instagram',

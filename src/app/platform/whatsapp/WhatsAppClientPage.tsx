@@ -16,7 +16,14 @@ import { RelatedBlogCallout } from '@/components/RelatedBlogCallout';
 import { WhatsAppFAQ } from '@/components/platform/whatsapp/WhatsAppFAQ';
 import { WhatsAppCTA } from '@/components/platform/whatsapp/WhatsAppCTA';
 
-export default function WhatsAppClientPage() {
+interface WhatsAppClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function WhatsAppClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: WhatsAppClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -37,7 +44,7 @@ export default function WhatsAppClientPage() {
 
       <main className="flex-1">
         {/* Section 1: Hero & Live WhatsApp Converter */}
-        <WhatsAppHero onCopy={showToast} />
+        <WhatsAppHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section 2: Multiple WhatsApp Unicode Font Variations */}
         <WhatsAppFontStyles onCopy={showToast} />
@@ -84,6 +91,7 @@ export default function WhatsAppClientPage() {
 
         {/* Section 9: 10 Accordion FAQs */}
         <WhatsAppFAQ />
+        {children}
 
         {/* Section 10: Call To Action */}
         <WhatsAppCTA />

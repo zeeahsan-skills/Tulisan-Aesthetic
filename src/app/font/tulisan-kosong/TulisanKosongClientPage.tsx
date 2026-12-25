@@ -14,7 +14,14 @@ import {
 import { KosongFAQ } from '@/components/kosong/KosongFAQ';
 import { KosongCTA } from '@/components/kosong/KosongCTA';
 
-export default function TulisanKosongClientPage() {
+interface TulisanKosongClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function TulisanKosongClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: TulisanKosongClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -34,7 +41,7 @@ export default function TulisanKosongClientPage() {
 
       <main className="flex-1">
         {/* Section: Hero & Generator Tulisan Kosong */}
-        <KosongHero onCopy={showToast} />
+        <KosongHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} />
 
         {/* Section: Apa Itu Tulisan Kosong? */}
         <KosongAbout />
@@ -50,6 +57,7 @@ export default function TulisanKosongClientPage() {
 
         {/* Section: FAQ Tulisan Kosong */}
         <KosongFAQ />
+        {children}
 
         {/* Section: Call to Action */}
         <KosongCTA />

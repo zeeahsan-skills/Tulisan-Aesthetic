@@ -7,6 +7,9 @@ import { Bold, Italic, Type, Sparkles, Wand2, ArrowRight } from 'lucide-react';
 
 export function RandomRelated() {
   const fontPages = [
+    // SEMANTIC-LINK
+    { title: 'Font Terhubung Sambung', url: '/font/terhubung', desc: 'Tulisan sambung cursive yang elegan.', icon: Sparkles, preview: 'Font Sambung' },
+    { title: 'Font Memutar Terbalik', url: '/font/memutar', desc: 'Huruf upside down yang unik.', icon: Sparkles, preview: 'Tulisan Terbalik' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

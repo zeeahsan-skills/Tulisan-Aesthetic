@@ -7,6 +7,9 @@ import { ArrowRight, Type, Bold, Italic, User, Camera, Share2 } from 'lucide-rea
 
 export function TikTokRelatedPages() {
   const pages = [
+    // SEMANTIC-LINK
+    { title: 'Font TikTok Keren', desc: 'Bio dan caption TikTok yang terbaca sekilas.', href: '/tiktok', icon: Camera, color: 'from-cyan-500 to-blue-500' },
+    { title: 'Font TikTok Nama Profil', desc: 'Gaya unik untuk nama tampilan yang tetap mudah dicari.', href: '/font-tiktok', icon: User, color: 'from-pink-500 to-rose-500' },
     {
       title: 'Font Huruf Keren',
       desc: 'Generator huruf keren aesthetic serbaguna untuk postingan & pesan.',

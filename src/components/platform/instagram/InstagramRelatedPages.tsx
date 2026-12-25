@@ -7,6 +7,9 @@ import { Sparkles, ArrowRight, Type, Circle, Bold, Video, Share2 } from 'lucide-
 
 export function InstagramRelatedPages() {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Font Bio IG Aesthetic', desc: 'Bio Instagram rapi dengan satu gaya fokus.', path: '/bio-ig', icon: Video, color: 'from-pink-500 to-rose-500' },
+    { title: 'Font Twitter / X Aesthetic', desc: 'Display name dan bio X yang menonjol.', path: '/platform/twitter-x', icon: Share2, color: 'from-slate-500 to-slate-700' },
     {
       title: 'Font Huruf Keren',
       path: '/font/huruf-keren',

@@ -16,7 +16,14 @@ import { RelatedBlogCallout } from '@/components/RelatedBlogCallout';
 import { TikTokFAQ } from '@/components/platform/tiktok/TikTokFAQ';
 import { TikTokCTA } from '@/components/platform/tiktok/TikTokCTA';
 
-export default function TikTokClientPage() {
+interface TikTokClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function TikTokClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: TikTokClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -37,7 +44,7 @@ export default function TikTokClientPage() {
 
       <main className="flex-1">
         {/* Section 1: Hero & Live TikTok Converter */}
-        <TikTokHero onCopy={showToast} />
+        <TikTokHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section 2: Multiple TikTok Unicode Font Variations */}
         <TikTokFontStyles onCopy={showToast} />
@@ -84,6 +91,7 @@ export default function TikTokClientPage() {
 
         {/* Section 9: 10 Accordion FAQs */}
         <TikTokFAQ />
+        {children}
 
         {/* Section 10: Call To Action */}
         <TikTokCTA />

@@ -7,6 +7,8 @@ import { ArrowRight, BookOpen, Type, Sparkles, MessageCircle, Camera } from 'luc
 
 export const IGRelatedLinks: React.FC = () => {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Font Bio IG Aesthetic', path: '/bio-ig', desc: 'Bio Instagram rapi dengan font pilihan.', icon: <Camera className="w-5 h-5 text-pink-400" /> },
     {
       title: 'Apa Itu Unicode?',
       path: '/blog/apa-itu-unicode',

@@ -6,6 +6,8 @@ import { Sparkles, Circle, Skull, Type, PenTool, ArrowUpRight } from 'lucide-rea
 
 export function RelatedFonts() {
   const relatedList = [
+    // SEMANTIC-LINK
+    { title: 'Font Memutar Terbalik', href: '/font/memutar', preview: 'Tulisan Terbalik', desc: 'Huruf upside down 180 derajat yang unik.', icon: Sparkles, color: 'from-indigo-600 to-purple-700' },
     {
       title: 'Huruf Keren (Small Caps)',
       href: '/font/huruf-keren',

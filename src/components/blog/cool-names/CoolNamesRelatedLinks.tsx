@@ -7,6 +7,8 @@ import { ArrowRight, BookOpen, Type, Sparkles, MessageCircle } from 'lucide-reac
 
 export const CoolNamesRelatedLinks: React.FC = () => {
   const relatedLinks = [
+    // SEMANTIC-LINK
+    { title: 'Nama Keren Aesthetic', path: '/keren', desc: 'Nickname siap pakai untuk game & media sosial.', icon: <Sparkles className="w-5 h-5 text-purple-400" /> },
     {
       title: 'Apa Itu Unicode?',
       path: '/blog/apa-itu-unicode',

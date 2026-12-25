@@ -7,6 +7,10 @@ import { Bold, Italic, Type, Sparkles, Wand2, ArrowRight } from 'lucide-react';
 
 export function VintageRelated() {
   const fontPages = [
+    // SEMANTIC-LINK: landing pages vintage/classic
+    { title: 'Tulisan Vintage Zaman Dulu', url: '/vintage', desc: 'Nuansa nostalgia untuk kutipan, undangan & bio klasik.', icon: Type, preview: 'Tulisan Vintage' },
+    { title: 'Font Vintage Mesin Ketik', url: '/font-vintage', desc: 'Huruf klasik ala mesin ketik untuk caption retro.', icon: Type, preview: 'Mesin Ketik' },
+    { title: 'Font Classic Berkelas', url: '/font-classic', desc: 'Tulisan klasik elegan untuk bio, nama & caption.', icon: Sparkles, preview: 'Font Classic' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

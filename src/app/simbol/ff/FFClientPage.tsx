@@ -8,6 +8,7 @@ import { FFHero } from '@/components/symbols-hub/ff/FFHero';
 import { FFGrid } from '@/components/symbols-hub/ff/FFGrid';
 import { FFUses, FFExamples, FFRelated } from '@/components/symbols-hub/ff/FFContent';
 import { FFFAQ } from '@/components/symbols-hub/ff/FFFAQ';
+import { FFCompatibility } from '@/components/symbols-hub/ff/FFCompatibility';
 import { FFCTA } from '@/components/symbols-hub/ff/FFCTA';
 
 export default function FFClientPage() {
@@ -40,6 +41,9 @@ export default function FFClientPage() {
 
         {/* Section 4: Contoh Nickname FF Bersimbol */}
         <FFExamples onCopy={showToast} />
+
+        {/* Section: Tips Kompatibilitas Simbol FF */}
+        <FFCompatibility />
 
         {/* Section 5: Halaman Terkait */}
         <FFRelated />

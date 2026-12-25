@@ -491,6 +491,18 @@ export default function FontHubClientPage() {
               >
                 Katalog Simbol Keren →
               </Link>
+              <Link href="/copas-font" className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                Copas Font Online →
+              </Link>
+              <Link href="/penghitung-kata" className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                Penghitung Kata →
+              </Link>
+              <Link href="/font-kecil" className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                Font Kecil untuk Bio →
+              </Link>
+              <Link href="/huruf-tebal" className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs border border-slate-700 transition">
+                Huruf Tebal Copy Paste →
+              </Link>
             </div>
           </div>
         </section>

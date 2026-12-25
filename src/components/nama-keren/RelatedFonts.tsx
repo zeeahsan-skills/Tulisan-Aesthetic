@@ -6,6 +6,9 @@ import { Sparkles, Circle, Skull, Type, PenTool, Square, Binary, ArrowUpRight } 
 
 export function RelatedFonts() {
   const relatedList = [
+    // SEMANTIC-LINK
+    { title: 'Nama Keren Aesthetic', href: '/keren', preview: 'Nama Keren', desc: 'Nickname siap pakai untuk game & media sosial.', icon: Sparkles, color: 'from-violet-600 to-purple-700' },
+    { title: 'Font Random Acak', href: '/font/random', preview: 'Font Random', desc: 'Campuran gaya font acak untuk nama yang unik.', icon: Binary, color: 'from-blue-500 to-cyan-600' },
     {
       title: 'Huruf Keren (Small Caps)',
       href: '/font/huruf-keren',

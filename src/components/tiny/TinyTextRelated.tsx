@@ -3,10 +3,12 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Bold, Italic, Sparkles, Shield, Square, User, ArrowRight, Wand2 } from 'lucide-react';
+import { Bold, Italic, Type, Sparkles, Shield, Square, User, ArrowRight, Wand2 } from 'lucide-react';
 
 export function TinyTextRelated() {
   const fontPages = [
+    // SEMANTIC-LINK
+    { title: 'Font Kecil untuk Bio', url: '/font-kecil', desc: 'Small caps rapi untuk bio dan caption minimalis.', icon: Type, preview: 'font kecil' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

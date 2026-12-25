@@ -6,6 +6,8 @@ import { Sparkles, Skull, RefreshCw, Circle, Type, PenTool, ArrowUpRight } from 
 
 export function RelatedFonts() {
   const relatedList = [
+    // SEMANTIC-LINK
+    { title: 'Font Glitch & Zalgo', href: '/font/glitch', preview: 'Tulisan Glitch', desc: 'Teks distorsi digital untuk nama dan bio unik.', icon: Skull, color: 'from-purple-600 to-indigo-700' },
     {
       title: 'Font Gothic / Fraktur',
       href: '/font/gothic-fraktur',

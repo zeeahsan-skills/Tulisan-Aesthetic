@@ -6,6 +6,8 @@ import { Sparkles, Circle, Strikethrough, Type, PenTool, Hash, ArrowUpRight } fr
 
 export function RelatedFonts() {
   const relatedList = [
+    // SEMANTIC-LINK
+    { title: 'Font Random Acak', href: '/font/random', preview: 'Font Random', desc: 'Campuran gaya font acak dalam satu teks.', icon: Sparkles, color: 'from-indigo-600 to-purple-700' },
     {
       title: 'Font Garis (Strikethrough)',
       href: '/font/garis',

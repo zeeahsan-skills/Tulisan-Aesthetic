@@ -7,6 +7,8 @@ import { Bold, Italic, Type, Sparkles, Wand2, ArrowRight } from 'lucide-react';
 
 export function GlitchRelated() {
   const fontPages = [
+    // SEMANTIC-LINK
+    { title: 'Font Menakutkan Horor', url: '/font/menakutkan', desc: 'Horor, tengkorak & zalgo berat untuk nama seram.', icon: Sparkles, preview: 'Font Horor' },
     {
       title: 'Huruf Keren',
       url: '/font/huruf-keren',

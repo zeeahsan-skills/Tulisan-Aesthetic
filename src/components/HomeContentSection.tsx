@@ -259,6 +259,11 @@ export function HomeContentSection() {
                 { href: '/platform/tiktok', label: 'Font TikTok Aesthetic — Bio & Caption Keren', desc: 'Untuk nama tampilan, bio, caption, dan komentar TikTok.' },
                 { href: '/font/vintage', label: 'Font Vintage Klasik — Huruf Mesin Ketik', desc: 'Gaya serif lama dan Victorian untuk kutipan bernuansa nostalgia.' },
                 { href: '/classic', label: 'Tulisan Classic — Font Klasik Elegan', desc: 'Huruf klasik yang rapi dan mudah dibaca untuk nama dan bio.' },
+                { href: '/tiktok', label: 'Font TikTok Keren — Bio & Caption', desc: 'Gaya aesthetic yang terbaca sekilas untuk profil TikTok.' },
+                { href: '/whatsapp', label: 'Font WhatsApp Keren — Chat & Status', desc: 'Tulisan tebal, miring, dan gaya unik untuk WhatsApp.' },
+                { href: '/bio-ig', label: 'Font Bio IG Aesthetic', desc: 'Bio Instagram rapi dengan satu gaya fokus yang menonjol.' },
+                { href: '/penghitung-kata', label: 'Penghitung Kata Online', desc: 'Hitung kata dan karakter untuk caption, bio, dan tugas.' },
+                { href: '/copas-font', label: 'Copas Font Online', desc: 'Copy paste font aesthetic serbaguna untuk semua platform.' },
               ].map((item) => (
                 <Link key={item.href} href={item.href} className="p-5 rounded-3xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-purple-900/30 hover:border-purple-500/50 transition-all group">
                   <span className="text-base font-bold text-slate-900 dark:text-white font-poppins group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">{item.label}</span>

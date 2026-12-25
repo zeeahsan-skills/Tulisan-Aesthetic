@@ -16,7 +16,14 @@ import { RelatedBlogCallout } from '@/components/RelatedBlogCallout';
 import { InstagramFAQ } from '@/components/platform/instagram/InstagramFAQ';
 import { InstagramCTA } from '@/components/platform/instagram/InstagramCTA';
 
-export default function InstagramClientPage() {
+interface InstagramClientPageProps {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroDefaultText?: string;
+  children?: React.ReactNode;
+}
+
+export default function InstagramClientPage({ heroTitle, heroSubtitle, heroDefaultText, children }: InstagramClientPageProps) {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -37,7 +44,7 @@ export default function InstagramClientPage() {
 
       <main className="flex-1">
         {/* Section 1: Hero & Live Instagram Converter */}
-        <InstagramHero onCopy={showToast} />
+        <InstagramHero onCopy={showToast} title={heroTitle} subtitle={heroSubtitle} defaultText={heroDefaultText} />
 
         {/* Section 2: Multiple Instagram Unicode Font Variations */}
         <InstagramFontStyles onCopy={showToast} />
@@ -77,6 +84,7 @@ export default function InstagramClientPage() {
 
         {/* Section 9: 10 Accordion FAQs */}
         <InstagramFAQ />
+        {children}
 
         {/* Section 10: Call To Action */}
         <InstagramCTA />

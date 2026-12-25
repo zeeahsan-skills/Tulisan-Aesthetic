@@ -7,6 +7,9 @@ import { ArrowRight, Type, Bold, Italic, User, Camera, Video } from 'lucide-reac
 
 export function WhatsAppRelatedPages() {
   const pages = [
+    // SEMANTIC-LINK
+    { title: 'Font WhatsApp Keren', desc: 'Chat dan status WhatsApp dengan gaya aesthetic.', href: '/whatsapp', icon: Type, color: 'from-emerald-500 to-teal-500' },
+    { title: 'Font WhatsApp Tebal Miring', desc: 'Format tebal, miring, coret & monospace yang rapi.', href: '/font-whatsapp', icon: Bold, color: 'from-teal-500 to-cyan-500' },
     {
       title: 'Font Huruf Keren',
       desc: 'Generator huruf keren aesthetic serbaguna untuk postingan & pesan.',
